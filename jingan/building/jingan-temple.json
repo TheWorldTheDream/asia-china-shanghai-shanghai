@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310106-jingan-temple",
+  "slug": "jingan-temple",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/jingan",
+  "adcode": "310106",
+  "name": "静安寺",
+  "nameEn": "Jing'an Temple",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.4406555,
+    "lat": 31.2254134,
+    "baseAltM": 3.12,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      1246090668,
+      1246090669,
+      1246090670,
+      1246090671,
+      1246090672,
+      1246090673,
+      1246090674,
+      1246090675,
+      1246090676,
+      1246090677,
+      1246090678,
+      1246090679,
+      1246090680,
+      1246090681,
+      1246090682,
+      1246090683,
+      1246090684,
+      1246090685,
+      1246090686,
+      1246090687,
+      1246090688
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "静安寺",
+    "officialNameEn": "Jing'an Temple",
+    "architecturalHeightM": 48,
+    "structuralHeightM": null,
+    "floors": 7,
+    "structuralSystem": "大雄宝殿柚木柱梁榫卯构造、庑殿重檐铜瓦屋面，宝塔七层方形楼阁式，金刚宝座塔式塔刹。",
+    "keyFeaturesVerified": [
+      "大雄宝殿高26米，重檐庑殿铜瓦顶，46根柚木柱；主殿和法堂、钟鼓楼、厢房合围庭院。",
+      "宝塔共七层方形，西北侧布置，顶部五塔式金色塔刹；48米采用区规划优化后的高度资料。",
+      "两层廊道栏杆浅白，柱梁与格窗为深色木构，庭院铜制福慧宝鼎前景。"
+    ],
+    "materialIds": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_metal_champagne_bronze",
+      "mat_roof_clay_tile_jiangnan"
+    ],
+    "nightLighting": {
+      "signature": "金黄色檐下和楼层连廊灯带，铜顶、塔冠带微弱暖色泛光。夜景光源布置为照片观感近似。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://service.shanghai.gov.cn/sheninfo/featuredetail.aspx?Id=2a933840-8096-44f4-81c4-52eb27a2e3c1",
+      "https://www.fjdh.cn/bnznews/2009/01/10360234000.html",
+      "https://www.thepaper.cn/newsDetail_forward_3252617",
+      "https://higrid.net/a/fo/post/fo-11-1897.html",
+      "https://www.thepaper.cn/newsDetail_forward_14794139",
+      "https://www.openstreetmap.org/way/1246090668",
+      "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_05.jpg",
+      "https://commons.wikimedia.org/wiki/File:Side_view_and_pagoda_of_Jing%27an_Temple%2C_Shanghai%2C_at_night.jpg"
+    ],
+    "modelingNotes": "21个匹配实地 OSM 建筑轮廓；局部近似为矩形楼阁。宝塔采用已报道的48米核准方案；实测整体竣工高度未获，法堂和其他殿阁的高度、斗拱、格窗、屋顶细节近似。内部陈设省略。",
+    "visualReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_01.jpg",
+        "author": "Chainwit.",
+        "license": "CC BY 4.0",
+        "observation": "内院透视，柚木深褐立柱、浅色栏杆和檐口，两层重檐铜瓦，东西侧厢房屋面偏深。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_05.jpg",
+        "author": "Chainwit.",
+        "license": "CC BY 4.0",
+        "observation": "木格窗、石柱、白色连廊雕栏分层结构。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Side_view_and_pagoda_of_Jing%27an_Temple%2C_Shanghai%2C_at_night.jpg",
+        "author": "David Leo Veksler",
+        "license": "CC BY-SA 2.0",
+        "observation": "实拍宝塔与大殿屋檐、梁柱层间金黄色灯带和亮金塔刹。"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/jingan-temple.glb",
+    "regionPath": "asia/china/shanghai/shanghai/jingan/landmarks/jingan-temple.glb",
+    "sha256": "77afe12fdd40fbd19e2c943cc14db63365715e2acdf4e03ab63e3acd7789cfdc",
+    "bytes": 7054724,
+    "vertices": 181672,
+    "triangles": 102588,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "jingan_teak",
+      "mat_metal_champagne_bronze",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_concrete_architectural",
+      "jingan_luminaire_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_jingan.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

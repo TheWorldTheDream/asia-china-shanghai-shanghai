@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        2.119737283,
+        0.543914408,
+        2.120068896,
+        0.544333287,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.8529910657,
+      -0.5219255137,
+      0.0,
+      0.0,
+      0.2701844864,
+      -0.4415667503,
+      0.8555811758,
+      0.0,
+      -0.4465496447,
+      0.7298030989,
+      0.5176686698,
+      0.0,
+      -2850712.9997,
+      4658965.0352,
+      3282604.2105,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            2.119737283,
+            0.543914408,
+            2.120068896,
+            0.544333287,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.119737283,
+            0.543914408,
+            2.120068896,
+            0.544333287,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.119737283,
+            0.543914408,
+            2.120068896,
+            0.544333287,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.119737283,
+            0.543914408,
+            2.120068896,
+            0.544333287,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                2.119737283,
+                0.543914408,
+                2.120068896,
+                0.544333287,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.119859735,
+                0.54427596,
+                2.119901623,
+                0.544317848,
+                -20.0,
+                46.150000000000006
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -122.402,
+              1099.345,
+              3.35,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/long-museum-west-bund.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.119843829,
+                0.543990388,
+                2.119885716,
+                0.544032275,
+                -20.0,
+                50.379999999999995
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -209.284,
+              -714.762,
+              3.38,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/west-bund-museum.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.119844621,
+                0.543939715,
+                2.119886509,
+                0.543981603,
+                -20.0,
+                50.65
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -204.956,
+              -1036.658,
+              3.11,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/tank-shanghai.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

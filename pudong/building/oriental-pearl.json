@@ -1,0 +1,33 @@
+{
+  "tier": "LoD2-Batch",
+  "osmId": 40778038,
+  "architecturalAudit": {
+    "officialName": "东方明珠广播电视塔",
+    "structuralHeightM": 350,
+    "architecturalHeightM": 468,
+    "floors": null,
+    "structuralSystem": "三根直筒和三根斜撑组成空间框架，上方为单筒和钢桅杆。",
+    "keyFeaturesVerified": [
+      "三根直径约 9 米的直筒贯穿下球体和上球体，塔底三根斜撑的落点据 OSM 部件确定。",
+      "下球体直径约 50 米，球心标高 93 米。上球体直径约 45 米，球心标高 272.5 米。两球之间可见五层回廊。",
+      "太空舱和天线位于上球体上方，主体 350 米，天线段高 118 米。"
+    ],
+    "materialSlots": ["mat_concrete_architectural", "mat_glass_clear_structural", "mat_led_accent_secondary"],
+    "nightLighting": {
+      "signature": "江对岸可见球面彩光和明亮的水平环带。中模以玫红玻璃和两道发光环表现。"
+    },
+    "referenceSources": [
+      "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=34847",
+      "https://www.cnssce.org/50/201308/1220.html",
+      "https://www.shda.gov.cn/dawh/csjy/202509/t20250919_75918.html",
+      "https://www.openstreetmap.org/way/40778038",
+      "https://www.openstreetmap.org/way/524270641",
+      "https://commons.wikimedia.org/wiki/File:Shanghai,_China_skyline.jpg",
+      "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg"
+    ],
+    "modelAssumptions": [
+      "电视塔随低模、中模整区合批，不按普通办公楼计算层数。仅表现远景轮廓，回廊、塔座、球体分缝和灯带均为简化造型。"
+    ]
+  },
+  "artifactRecord": "building/batch-lod2-buildings.json"
+}

@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai/putuo",
+  "name": "上海市普陀区（苏州河 · 莫干山路 · 梦清园）",
+  "nameEn": "Putuo, Shanghai (Suzhou Creek · M50 Arts District · Mengqing Garden)",
+  "wgs84Origin": {
+    "lon": 121.4385,
+    "lat": 31.251,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.43,
+    31.246,
+    121.447,
+    31.256
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "1000-trees",
+      "name": "天安千树一期",
+      "nameEn": "Tian An 1000 Trees Phase I",
+      "file": "landmarks/1000-trees.glb",
+      "wgs84": {
+        "lon": 121.44089,
+        "lat": 31.2508705,
+        "baseAltM": 2.66
+      },
+      "threejs": {
+        "positionM": [
+          227.655,
+          2.66,
+          14.358
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -227.655,
+          2.66,
+          14.358
+        ],
+        "worldEnuPositionM": [
+          227.655,
+          2.66,
+          -14.358
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -1435.82,
+          22765.53,
+          266.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "m50-creative-park",
+      "name": "M50 创意园入口厂房组",
+      "nameEn": "M50 Creative Park Historic Entry Buildings",
+      "file": "landmarks/m50-creative-park.glb",
+      "wgs84": {
+        "lon": 121.4444,
+        "lat": 31.24995,
+        "baseAltM": 2.77
+      },
+      "threejs": {
+        "positionM": [
+          561.994,
+          2.77,
+          116.417
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -561.994,
+          2.77,
+          116.417
+        ],
+        "worldEnuPositionM": [
+          561.994,
+          2.77,
+          -116.417
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -11641.75,
+          56199.43,
+          277.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yichang-fire-station",
+      "name": "宜昌路救火会大楼旧址",
+      "nameEn": "Former Yichang Road Fire Station",
+      "file": "landmarks/yichang-fire-station.glb",
+      "wgs84": {
+        "lon": 121.4327975,
+        "lat": 31.2492205,
+        "baseAltM": 3.17
+      },
+      "threejs": {
+        "positionM": [
+          -543.182,
+          3.17,
+          197.3
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          543.182,
+          3.17,
+          197.3
+        ],
+        "worldEnuPositionM": [
+          -543.182,
+          3.17,
+          -197.3
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19729.99,
+          -54318.18,
+          317.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

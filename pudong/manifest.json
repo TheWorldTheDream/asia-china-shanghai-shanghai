@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-81582f3abb7a",
+  "id": "asia/china/shanghai/shanghai/pudong",
+  "adcode": "310115",
+  "name": "上海市浦东新区（陆家嘴 · 黄浦江岸）",
+  "nameEn": "Pudong Lujiazui, Shanghai (Huangpu Riverfront)",
+  "description": "陆家嘴核心区和黄浦江弯道。沿世纪大道、花园石桥路和江面航线，近看上海中心、环球金融中心与金茂大厦。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 121.505,
+    "lat": 31.239,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.488,
+    31.233,
+    121.508,
+    31.2488
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "黄浦江上空 · 陆家嘴天际线",
+      "lon": 121.4881,
+      "lat": 31.23615,
+      "altM": 358,
+      "headingDeg": 74,
+      "pitchDeg": -1,
+      "distanceM": 1300
+    },
+    "drone": {
+      "name": "从陆家嘴中心绿地飞向三座高楼",
+      "lon": 121.5032,
+      "lat": 31.243,
+      "altM": 345,
+      "headingDeg": 191,
+      "pitchDeg": -1,
+      "endLon": 121.5026,
+      "endLat": 31.2385,
+      "endAltM": 275
+    },
+    "drive": {
+      "name": "世纪大道 · 东行",
+      "lon": 121.4997397,
+      "lat": 31.2389205,
+      "altM": 3.96,
+      "headingDeg": 113.02,
+      "pitchDeg": -3,
+      "endLon": 121.5028412,
+      "endLat": 31.2377876,
+      "endAltM": 3.72
+    },
+    "walk": {
+      "name": "花园石桥路 · 两塔之间",
+      "lon": 121.4996412,
+      "lat": 31.2365157,
+      "altM": 3.48,
+      "headingDeg": 96.98,
+      "pitchDeg": 6,
+      "endLon": 121.5020691,
+      "endLat": 31.2362602,
+      "endAltM": 3.44
+    },
+    "cruise": {
+      "name": "黄浦江 · 从江面望向陆家嘴",
+      "lon": 121.4891524,
+      "lat": 31.2374997,
+      "altM": 0,
+      "headingDeg": 85,
+      "pitchDeg": 14,
+      "endLon": 121.4913429,
+      "endLat": 31.2346646,
+      "endAltM": 0
+    },
+    "rafting": {
+      "name": "黄浦江 · 顺流向北",
+      "lon": 121.490448,
+      "lat": 31.2356794,
+      "altM": 0,
+      "headingDeg": 330,
+      "pitchDeg": 2,
+      "endLon": 121.4891524,
+      "endLat": 31.2374997,
+      "endAltM": 0
+    }
+  },
+  "stats": {
+    "buildingsCount": 290,
+    "buildingsMidCount": 283,
+    "landmarkCutouts": 7,
+    "landmarksCount": 3,
+    "heightSources": {
+      "osm": 79,
+      "dsm": 13,
+      "typology": 198
+    },
+    "buildingArchetypes": {
+      "civic_arena_hub": 5,
+      "modern_curtain_tower": 114,
+      "commercial_mall": 7,
+      "residential_balcony_tower": 116,
+      "financial_gold_tower": 1,
+      "tech_headquarters": 2,
+      "academic_campus": 25,
+      "jiangnan_heritage": 9,
+      "industrial_depot": 4
+    },
+    "maxBuildingHeightM": 632.0,
+    "elevationRangeM": [
+      2.238,
+      3.89
+    ],
+    "bytes": {
+      "terrainLow": 316504,
+      "terrainMid": 1083584,
+      "water": 11284,
+      "roads": 494880,
+      "buildingsLow": 590660,
+      "buildingsMid": 1800428
+    },
+    "triangles": {
+      "terrainLow": 6322,
+      "terrainMid": 26600,
+      "water": 222,
+      "roads": 4916,
+      "buildingsLow": 6711,
+      "buildingsMid": 24995
+    }
+  },
+  "license": "ODbL-1.0 + CC-BY-4.0 (assets) / MIT (pipeline & SDK)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. WGS84 building footprints and tags, surface roads, water polygons and Huangpu channel. Derived database under ODbL 1.0. See README.md to reproduce the extract."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original geometry and parametric architecture. Reference photos were inspected only. See building/ for observations and credits."
+    }
+  ],
+  "waterLevelM": 0,
+  "lighting": {
+    "glassGain": 0.095,
+    "facadeGain": 0.52,
+    "roadGain": 0.16
+  }
+}

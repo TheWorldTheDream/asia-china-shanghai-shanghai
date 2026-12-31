@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/shanghai/shanghai/jingan",
+  "landmarks": [
+    {
+      "id": "jingan-temple",
+      "name": "静安寺",
+      "nameEn": "Jing'an Temple",
+      "category": "civic",
+      "file": "landmarks/jingan-temple.glb",
+      "lon": 121.4406555,
+      "lat": 31.2254134,
+      "baseAltM": 3.12,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        1246090668,
+        1246090669,
+        1246090670,
+        1246090671,
+        1246090672,
+        1246090673,
+        1246090674,
+        1246090675,
+        1246090676,
+        1246090677,
+        1246090678,
+        1246090679,
+        1246090680,
+        1246090681,
+        1246090682,
+        1246090683,
+        1246090684,
+        1246090685,
+        1246090686,
+        1246090687,
+        1246090688
+      ],
+      "heightM": 48,
+      "description": "静安寺铜瓦寺院群，以铜顶大雄宝殿、钟鼓楼、七层宝塔与白玉回廊为核心。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_jingan.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 181672,
+        "triangles": 102588,
+        "primitives": 7,
+        "bytes": 7054724
+      },
+      "descriptionEn": "Golden copper roofs, double eaves, seven-tier pagoda and the open galleries of Jing'an Temple."
+    },
+    {
+      "id": "wheelock-square",
+      "name": "会德丰国际广场",
+      "nameEn": "Wheelock Square",
+      "category": "tower",
+      "file": "landmarks/wheelock-square.glb",
+      "lon": 121.4402308,
+      "lat": 31.2235274,
+      "baseAltM": 3.34,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        185830584
+      ],
+      "heightM": 270.5,
+      "description": "银蓝玻璃幕墙、折角立面、双高门厅和斜线构成塔冠。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_jingan.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 123491,
+        "triangles": 62170,
+        "primitives": 6,
+        "bytes": 4706056
+      },
+      "descriptionEn": "A silver-blue curtain-wall tower with sculpted corner, canopy and stepped crown."
+    },
+    {
+      "id": "paramount-ballroom",
+      "name": "百乐门",
+      "nameEn": "The Paramount Ballroom",
+      "category": "civic",
+      "file": "landmarks/paramount-ballroom.glb",
+      "lon": 121.4394407,
+      "lat": 31.2254649,
+      "baseAltM": 3.22,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        206349164
+      ],
+      "heightM": 32,
+      "description": "Art Deco 历史娱乐建筑，L形翼楼与带弧面的圆形高冠构成转角街景。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_jingan.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 129946,
+        "triangles": 65429,
+        "primitives": 7,
+        "bytes": 4953736
+      },
+      "descriptionEn": "An Art Deco L-shaped ballroom with a rounded fluted corner and tiered lantern spire."
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. WGS84 building footprints and tags, surface roads, water polygons. Derived geodata under ODbL 1.0."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original geometry and parametric architecture. Reference photos inspected only. See building/ for observations and credits."
+    }
+  ]
+}

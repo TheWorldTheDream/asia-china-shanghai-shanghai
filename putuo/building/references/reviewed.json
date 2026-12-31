@@ -1,0 +1,238 @@
+{
+  "usage": "建筑事实与视觉特征观察，仅保存出处，不打包照片。",
+  "photos": {
+    "trees1": {
+      "title": "File:1000 Trees 20251127 (II).jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1000_Trees_20251127_(II).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/1000_Trees_20251127_%28II%29.jpg/960px-1000_Trees_20251127_%28II%29.jpg",
+      "observation": "退台平台中央的浅色混凝土柱扩展为带层状纹理的圆角方形花坛，灰色石材与深框玻璃窗交替，底部有广场台阶与深色扶手。"
+    },
+    "trees2": {
+      "title": "File:1000 Trees 01.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Codas",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1000_Trees_01.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/1000_Trees_01.jpg/960px-1000_Trees_01.jpg",
+      "observation": "沿街入口立面为深灰石板与玻璃，外墙向上退台，邻近中远两湾城住宅有浅米色边框和多层阳台。"
+    },
+    "trees3": {
+      "title": "File:1000 Trees 03.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Codas",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1000_Trees_03.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/1000_Trees_03.jpg/960px-1000_Trees_03.jpg",
+      "observation": "隔苏州河看北向立面呈连续起伏的梯田状，花坛柱和绿植在每级平台外缘，深灰石材与明暗玻璃形成几何组合。"
+    },
+    "m50": {
+      "title": "File:201703 M50 Creative Park.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "MNXANL",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:201703_M50_Creative_Park.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/201703_M50_Creative_Park.jpg/960px-201703_M50_Creative_Park.jpg",
+      "observation": "艺术园入口巷道两侧可见米灰墙、清水砖、深框工厂钢窗与外挑廊台，低矮连桥横跨巷道。照片拍摄于2017年。"
+    },
+    "fire": {
+      "title": "File:IChang Road Fire Station.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Legolas1024",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:IChang_Road_Fire_Station.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/IChang_Road_Fire_Station.jpg/960px-IChang_Road_Fire_Station.jpg",
+      "observation": "主楼车库与竖向窗带、收分方塔与八角瞭望亭，淡色柱面与褐色分格。"
+    },
+    "culture": {
+      "title": "苏州河畔万代南梦宫上海文化中心",
+      "discoveryMode": "publicPhotoVisualOnly",
+      "descriptionUrl": "https://www.shpt.gov.cn/bm-ms/20250723/961963.html",
+      "observation": "公开政府实拍显示文化演艺馆体块呈方形，浅灰饰面与狭长竖窗清晰，平屋盖有白色小设备房。仅从照片目视取形态，图片未分发。"
+    },
+    "guomaiUse": {
+      "title": "新国脉数字文化股份有限公司2024年年度报告",
+      "discoveryMode": "documentaryUseInference",
+      "descriptionUrl": "https://m.10jqka.com.cn/sn/20250425/51906161.shtml",
+      "observation": "年报明确总部地址上海市江宁路1207号，主业为数字内容、数智应用和通信技术。按技术企业办公楼归类，幕墙深浅及饰面尚未从照片确认，使用深色玻璃类型近似。"
+    }
+  },
+  "landmarkViews": {
+    "1000-trees": [
+      "trees1",
+      "trees2",
+      "trees3"
+    ],
+    "m50-creative-park": [
+      "m50"
+    ],
+    "yichang-fire-station": [
+      "fire"
+    ]
+  },
+  "overrides": {
+    "1078943456": {
+      "reference": "trees1",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "stepped_parapet",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "206601794": {
+      "reference": "m50",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofShape": "low_gable_metal",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "356865077": {
+      "reference": "m50",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofShape": "low_gable_metal",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "356865093": {
+      "reference": "m50",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofShape": "low_gable_metal",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "698917394": {
+      "reference": "m50",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofShape": "low_gable_metal",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "698917396": {
+      "reference": "m50",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofShape": "low_gable_metal",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "698917397": {
+      "reference": "m50",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofShape": "low_gable_metal",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "698917395": {
+      "reference": "m50",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofShape": "low_gable_metal",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "495706415": {
+      "reference": "fire",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "495706416": {
+      "reference": "fire",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799202": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799203": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799204": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799205": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799207": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799208": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799209": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799210": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799211": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799212": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "236799216": {
+      "reference": "trees2",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1157376515": {
+      "reference": "culture",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat"
+    },
+    "1465518189": {
+      "reference": "guomaiUse",
+      "archetype": "tech_headquarters",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet"
+    }
+  }
+}

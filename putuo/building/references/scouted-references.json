@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/shanghai/shanghai/putuo",
+  "scoutedAt": "2026-12-31T13:48:27Z",
+  "landmarks": [
+    {
+      "id": "1000-trees",
+      "name": "天安千树一期",
+      "nameEn": "Tian An 1000 Trees Phase I",
+      "lon": 121.44089,
+      "lat": 31.2508705,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:1000 Trees 20251127 (II).jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Supanut Arunoprayote",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1000_Trees_20251127_(II).jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/1000_Trees_20251127_%28II%29.jpg/960px-1000_Trees_20251127_%28II%29.jpg",
+          "observation": "退台平台中央的浅色混凝土柱扩展为带层状纹理的圆角方形花坛，灰色石材与深框玻璃窗交替，底部有广场台阶与深色扶手。"
+        },
+        {
+          "title": "File:1000 Trees 01.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Codas",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1000_Trees_01.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/1000_Trees_01.jpg/960px-1000_Trees_01.jpg",
+          "observation": "沿街入口立面为深灰石板与玻璃，外墙向上退台，邻近中远两湾城住宅有浅米色边框和多层阳台。"
+        },
+        {
+          "title": "File:1000 Trees 03.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Codas",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1000_Trees_03.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/1000_Trees_03.jpg/960px-1000_Trees_03.jpg",
+          "observation": "隔苏州河看北向立面呈连续起伏的梯田状，花坛柱和绿植在每级平台外缘，深灰石材与明暗玻璃形成几何组合。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.250871&lng=121.440890&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.250871&mlon=121.440890#map=18/31.250871/121.440890",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.44089,
+            "camLat": 31.250102,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.439997,
+            "camLat": 31.250871,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.44089,
+            "camLat": 31.251639,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.441783,
+            "camLat": 31.250871,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "m50-creative-park",
+      "name": "M50 创意园入口厂房组",
+      "nameEn": "M50 Creative Park Historic Entry Buildings",
+      "lon": 121.4444,
+      "lat": 31.24995,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:201703 M50 Creative Park.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "MNXANL",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:201703_M50_Creative_Park.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/201703_M50_Creative_Park.jpg/960px-201703_M50_Creative_Park.jpg",
+          "observation": "艺术园入口巷道两侧可见米灰墙、清水砖、深框工厂钢窗与外挑廊台，低矮连桥横跨巷道。照片拍摄于2017年。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.249950&lng=121.444400&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.249950&mlon=121.444400#map=18/31.249950/121.444400",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.4444,
+            "camLat": 31.249181,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.443507,
+            "camLat": 31.24995,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.4444,
+            "camLat": 31.250719,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.445293,
+            "camLat": 31.24995,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "yichang-fire-station",
+      "name": "宜昌路救火会大楼旧址",
+      "nameEn": "Former Yichang Road Fire Station",
+      "lon": 121.4327975,
+      "lat": 31.2492205,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:IChang Road Fire Station.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Legolas1024",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:IChang_Road_Fire_Station.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/IChang_Road_Fire_Station.jpg/960px-IChang_Road_Fire_Station.jpg",
+          "observation": "主楼车库与竖向窗带、收分方塔与八角瞭望亭，淡色柱面与褐色分格。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.249220&lng=121.432798&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.249220&mlon=121.432798#map=18/31.249220/121.432798",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.432798,
+            "camLat": 31.248452,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.431904,
+            "camLat": 31.24922,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.432798,
+            "camLat": 31.249989,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.433691,
+            "camLat": 31.24922,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

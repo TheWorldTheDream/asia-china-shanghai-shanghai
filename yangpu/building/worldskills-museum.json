@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310110-worldskills-museum",
+  "slug": "worldskills-museum",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/yangpu",
+  "adcode": "310110",
+  "name": "世界技能博物馆（永安栈房）",
+  "nameEn": "WorldSkills Museum (Wing On Warehouses)",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.5373098,
+    "lat": 31.2579078,
+    "baseAltM": 4.548,
+    "yawDeg": 0,
+    "cutoutRadiusM": 20,
+    "replacesOsmIds": [
+      1208662450
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "世界技能博物馆（永安栈房西楼）",
+    "officialNameEn": "WorldSkills Museum",
+    "architect": "德和洋行（原栈房）／李立、同济大学建筑设计研究院若本建筑工作室（西楼改造）",
+    "architecturalHeightM": 26,
+    "structuralHeightM": 19,
+    "heightNote": "公开资料载两栋栈房高约 19 米。模型将此作为主体山墙顶标高，水箱顶约 26 米，按航拍与剖面比例估计。层高从首层起依次为 4.8、3.6、3.6 和 4.1 米。",
+    "floors": 4,
+    "structuralSystem": "一至三层的八角形钢筋混凝土柱和斗状柱帽直接支撑无梁楼板。四层为钢筋混凝土框架。西楼改造保留了原有柱网，门廊和外挑平台采用钢结构。",
+    "keyFeaturesVerified": [
+      "永安栈房始建于 1922 年。两座正方形仓库沿黄浦江并列，每边八跨，柱距约 6 米，两楼间留出约 9 米通道。博物馆位于西楼。",
+      "西楼外墙为水泥拉毛，横向高窗以仿钢铝合金细框分成上下两排共十六格。东楼以印刷玻璃呼应西楼的墙面和高窗节奏，底层临江一排柱子外露。模型用偏冷灰的分格墙板区分东楼。",
+      "西楼首层沿西、北两面加建进深 5.4 米、高 3.5 米的玻璃门廊。西侧原耳房改成逐层错动的室外平台，以铝板收边并以楼梯连接。",
+      "西楼上人屋面有方形采光顶、台阶和突出的楼梯间。两楼临江一端有架在支撑桁架上的高位水箱，东楼屋面有成排平行梁。"
+    ],
+    "materialIds": [
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_foliage_canopy_lush"
+    ],
+    "nightLighting": {
+      "signature": "馆方手册夜景照片中，西楼檐口、临江立面和广场呈暖黄色，西侧挑台下有灯光。模型在檐下、窗台、门廊和挑台边缘设置独立发光构件，保留较暗的东楼。四种模式用于演示，未复刻活动期间的投影内容。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary"
+      ]
+    },
+    "modelScope": "OSM 将两座栈房标成同一轮廓。按轮廓长边方向将双楼沿东北至西南排列，临江面朝东南。依据竣工照片和公开层高构建外观，东楼表现航拍时的外露屋顶结构。附属体量、梯段、窗格、照明和广场设施按照片估算，楼顶英文馆名以自绘简化笔画表示。未建室内展厅、布展内容或商标图形。",
+    "referenceSources": [
+      "同济大学建筑设计研究院若本建筑工作室｜西楼改造、柱网、层高、剖面及建筑摄影 https://www.archiposition.com/items/20240516030345",
+      "海南日报｜双楼尺寸、间距及水箱 https://news.hndaily.cn/h5/html5/2023-11/13/content_58487_16743525.htm",
+      "上海市文化和旅游局｜永安栈房连廊及修缮 https://whlyj.sh.gov.cn/gqfc/20220314/d7e8557a337b4533b6bc048244edcb8d.html",
+      "上海市人力资源和社会保障局｜临江立面及广场活动照明 https://rsj.sh.gov.cn/t01_17887/20260907/t0035_1443527.html",
+      "© OpenStreetMap contributors, ODbL 1.0｜栈房轮廓与江岸走向 https://www.openstreetmap.org/way/1208662450"
+    ],
+    "photoReferences": [
+      {
+        "url": "https://image.archiposition.com/2024/05/20240516151621youfang44.jpg",
+        "credit": "田方方，有方",
+        "observation": "临江航拍可见两排八跨立面、东楼架空柱廊、水箱支架和西楼屋面采光口。"
+      },
+      {
+        "url": "https://image.archiposition.com/2024/05/20240516151014youfang71.jpg",
+        "credit": "田方方，有方",
+        "observation": "正看西立面的四层错动挑台，可辨银色包边、实墙、细栏杆、高窗及玻璃门廊。"
+      },
+      {
+        "url": "https://image.archiposition.com/2024/05/20240516151518youfang53.jpg",
+        "credit": "许一凡，有方",
+        "observation": "从西北侧核对北门廊、屋面楼梯间和江岸方向。"
+      },
+      {
+        "url": "https://worldskillsarchive.org/files/original/e323e5b4da9ed3a76c9700a532056bd443bc52a6.pdf#page=3",
+        "credit": "WorldSkills Archive，世界技能博物馆手册第 3 页",
+        "observation": "夜间航拍可见博物馆屋面轮廓、暖色立面和滨江步道的照明。"
+      }
+    ],
+    "photoUse": "以上公开发表的照片和图纸仅供外观观察和比例核对。未确认其开放再发布许可，未将其用于贴图或随模型分发。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/worldskills-museum.glb",
+    "regionPath": "asia/china/shanghai/shanghai/yangpu/landmarks/worldskills-museum.glb",
+    "sha256": "e0e1e8fbc68ec9d8ee52f814a570be82cb8878976984645c6bbf60a7e4d022a9",
+    "bytes": 3989384,
+    "vertices": 81751,
+    "triangles": 40892,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_yangpu_worldskills.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/shanghai/shanghai/xuhui",
+  "adcode": "310104",
+  "name": "上海市徐汇区（徐汇滨江 · 西岸美术馆大道）",
+  "nameEn": "Xuhui District, Shanghai (West Bund Art Corridor)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 287
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-310104-long-museum-west-bund",
+      "slug": "long-museum-west-bund",
+      "tier": "LoD3-Hero",
+      "name": "龙美术馆（西岸馆）",
+      "nameEn": "Long Museum West Bund",
+      "lon": 121.460216,
+      "lat": 31.1859154,
+      "heightM": 12.8,
+      "triangles": 31244,
+      "bytes": 2186796,
+      "sha256": "72ddd249aa282b48162630abfbfbca973060e8b28d05828c5983ac1b3c2f180e",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/long-museum-west-bund.json",
+      "glbFile": "landmarks/long-museum-west-bund.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310104-west-bund-museum",
+      "slug": "west-bund-museum",
+      "tier": "LoD3-Hero",
+      "name": "西岸美术馆",
+      "nameEn": "West Bund Museum",
+      "lon": 121.4593046,
+      "lat": 31.1695533,
+      "heightM": 17,
+      "triangles": 28176,
+      "bytes": 2076644,
+      "sha256": "36be628ed1a5c47a8a2b7480b5d39c3b866761f57fe8ecc7e1d6bb08a27c874f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/west-bund-museum.json",
+      "glbFile": "landmarks/west-bund-museum.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310104-tank-shanghai",
+      "slug": "tank-shanghai",
+      "tier": "LoD3-Hero",
+      "name": "上海油罐艺术中心",
+      "nameEn": "TANK Shanghai",
+      "lon": 121.45935,
+      "lat": 31.16665,
+      "heightM": 17.54,
+      "triangles": 49373,
+      "bytes": 2795088,
+      "sha256": "cd03f7d4e23e9ae8dd6e6d4c7902807dabb24f9f58eaf9d9ef6d26398e07b44d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/tank-shanghai.json",
+      "glbFile": "landmarks/tank-shanghai.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-310104-osm-dsm-urban-buildings",
+      "buildingsCount": 287,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

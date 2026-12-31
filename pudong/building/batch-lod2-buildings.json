@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-310115-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/shanghai/shanghai/pudong",
+  "adcode": "310115",
+  "name": "上海市浦东新区（陆家嘴 · 黄浦江岸） 290 栋开源矢量三维化建筑群",
+  "nameEn": "Pudong Lujiazui, Shanghai (Huangpu Riverfront) 290 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    121.488,
+    31.233,
+    121.508,
+    31.2488
+  ],
+  "buildingCounts": {
+    "lod1Total": 290,
+    "lod2WithLandmarkCutouts": 283,
+    "landmarkCutoutsExcluded": 7,
+    "heightInferenceBreakdown": {
+      "osm": 79,
+      "dsm": 13,
+      "typology": 198
+    },
+    "maxInferredHeightM": 632.0
+  },
+  "sourceLineage": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. WGS84 building footprints and tags, surface roads, water polygons and Huangpu channel. Derived database under ODbL 1.0. See README.md to reproduce the extract."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original geometry and parametric architecture. Reference photos were inspected only. See building/ for observations and credits."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "6f85f15ddfcbdce19cb773a0bb83644bc64a32f88ed28d58cf6ec8bea3bcd2a4",
+      "bytes": 590660,
+      "vertices": 11562,
+      "triangles": 6711,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "efbee1a15118296fd9cdb319a9179de227d93fb239ae3c4f75da60e2402aedc1",
+      "bytes": 1800428,
+      "vertices": 45910,
+      "triangles": 24995,
+      "primitives": 18,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_shell_ptfe_perforated",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T14:35:04Z"
+}

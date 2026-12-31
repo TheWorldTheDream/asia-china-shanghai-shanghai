@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/shanghai/shanghai/xuhui",
+  "landmarks": [
+    {
+      "id": "long-museum-west-bund",
+      "name": "龙美术馆（西岸馆）",
+      "nameEn": "Long Museum West Bund",
+      "lon": 121.460216,
+      "lat": 31.1859154,
+      "heightM": 12.8,
+      "replacesOsmIds": [
+        9653742
+      ],
+      "cutoutRadiusM": 0,
+      "description": "旧北票码头煤漏斗廊夹在钢筋混凝土伞拱展厅之间，东西轴向贯通，留出开放庭院。",
+      "file": "landmarks/long-museum-west-bund.glb",
+      "category": "civic",
+      "baseAltM": 3.35,
+      "scale": 1,
+      "yawDeg": 0,
+      "license": "CC-BY-4.0",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_xuhui_landmarks.py",
+      "focusYawDeg": -112,
+      "focusDistanceM": 160
+    },
+    {
+      "id": "west-bund-museum",
+      "name": "西岸美术馆",
+      "nameEn": "West Bund Museum",
+      "lon": 121.4593046,
+      "lat": 31.1695533,
+      "heightM": 17,
+      "replacesOsmIds": [
+        745277168
+      ],
+      "cutoutRadiusM": 0,
+      "description": "三个风车状排布的 17 米高乳白玻璃展厅围绕双层通高门厅，广场台阶及外挑檐顶面向黄浦江。",
+      "file": "landmarks/west-bund-museum.glb",
+      "category": "civic",
+      "baseAltM": 3.38,
+      "scale": 1,
+      "yawDeg": 0,
+      "license": "CC-BY-4.0",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_xuhui_landmarks.py",
+      "focusYawDeg": 110,
+      "focusDistanceM": 180
+    },
+    {
+      "id": "tank-shanghai",
+      "name": "上海油罐艺术中心",
+      "nameEn": "TANK Shanghai",
+      "lon": 121.45935,
+      "lat": 31.16665,
+      "heightM": 17.54,
+      "replacesOsmIds": [
+        725029867,
+        725029868,
+        725029869,
+        725029870,
+        725029871,
+        745536118,
+        745536121,
+        863990763,
+        1271909272
+      ],
+      "cutoutRadiusM": 0,
+      "description": "五座原龙华机场航油罐由覆土超级地面串联，白色焊接圆罐间穿插玻璃展廊和室外舞台。",
+      "file": "landmarks/tank-shanghai.glb",
+      "category": "civic",
+      "baseAltM": 3.11,
+      "scale": 1,
+      "yawDeg": 0,
+      "license": "CC-BY-4.0",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_xuhui_landmarks.py",
+      "focusYawDeg": 85,
+      "focusDistanceM": 260
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. Derived geographic database under ODbL 1.0. Full continuous rectangular extract including river banks; no downsampling of valid building footprints."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original geometry, parameterized architectural modeling and evidence from referenced photos (no photo texture redistribution)."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310105-st-marys-hall",
+  "slug": "st-marys-hall",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/changning",
+  "adcode": "310105",
+  "name": "圣玛利亚女中旧址钟楼与礼堂",
+  "nameEn": "St. Mary's Hall, Shanghai",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.4099741,
+    "lat": 31.2180199,
+    "baseAltM": 3.0,
+    "yawDeg": -13.8,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      396750337,
+      396750338
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "圣玛利亚女中旧址钟楼与礼堂",
+    "officialNameEn": "St. Mary's Hall, Shanghai",
+    "architecturalHeightM": 20,
+    "structuralHeightM": 17.6,
+    "modelHallHeightM": 10,
+    "floors": 3,
+    "hallFloors": 2,
+    "structuralSystem": "旧校舍采用中西合璧的混合结构。低层长厅为双坡瓦顶，方形钟楼有两层成对的拱券和四坡攒尖屋顶。",
+    "keyFeaturesVerified": [
+      "旧校舍嵌在长宁来福士商场和草坪之间，钟楼与红瓦长厅相接。",
+      "钟楼朝四面开成对的圆拱洞，上下两排之间有横向腰线。",
+      "厅堂长边有一排拱形窗，南侧低檐附廊的入口有小山花。"
+    ],
+    "nightLighting": {
+      "signature": "以钟楼拱券内的暖光、走廊檐灯及花窗透光模拟庭院夜景。未复现临时节庆装饰或灯具布点。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "changning_luminaires"
+      ]
+    },
+    "modelScope": "钟楼按长宁区政府介绍采用历史高度 20 米，OSM 部件记为 17 米。17.6 米为模型檐高估计。长厅按 OSM 双坡屋面和十米标高近似，花窗、门廊、庭院及夜景为参数化简化。",
+    "materialIds": [
+      "mat_glass_clear_structural",
+      "mat_stone_travertine_warm",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural"
+    ],
+    "referenceSources": [
+      "上海市长宁区政府｜钟楼层数与历史高度 https://www.shcn.gov.cn/col7344/20221013/1223696.html",
+      "上海市长宁区政府｜校舍沿革与保留建筑 https://www.shcn.gov.cn/col7344/20240228/1255177.html",
+      "OpenStreetMap｜厅堂 https://www.openstreetmap.org/way/396750337 、钟楼 https://www.openstreetmap.org/way/396750333"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:St. Mary's Hall.jpg",
+        "artistHtml": "Fayhoo",
+        "license": "CC BY-SA 3.0",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_Hall.jpg",
+        "observation": "方形钟楼有上下两排双拱洞，主厅双坡顶覆红瓦，附廊压低，入口另加小山花。"
+      },
+      {
+        "title": "File:圣玛利亚女中4.jpg",
+        "artistHtml": "Antigng",
+        "license": "CC BY-SA 4.0",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%9C%A3%E7%8E%9B%E5%88%A9%E4%BA%9A%E5%A5%B3%E4%B8%AD4.jpg",
+        "observation": "山墙与长厅比例、钟楼四坡顶和檐下凸线，周围可见浅色住宅。"
+      }
+    ],
+    "photoUse": "仅核对外形、材质分区与色彩，照片不随模型分发。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/st-marys-hall.glb",
+    "regionPath": "asia/china/shanghai/shanghai/changning/landmarks/st-marys-hall.glb",
+    "sha256": "272fdd0140d4582751ae1fb605e495c097ac75edbba6730f91f0030c51d77662",
+    "bytes": 2574224,
+    "vertices": 67266,
+    "triangles": 33811,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "changning_luminaires"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_changning.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

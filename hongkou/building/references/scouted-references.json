@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/shanghai/shanghai/hongkou",
+  "scoutedAt": "2026-12-31T13:43:43Z",
+  "landmarks": [
+    {
+      "id": "broadway-mansions",
+      "name": "上海大厦",
+      "nameEn": "Broadway Mansions",
+      "lon": 121.4854927,
+      "lat": 31.246321,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Shanghai Mansion.JPG",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Livelikerw",
+          "license": "CC BY-SA 3.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Mansion.JPG",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Shanghai_Mansion.JPG/960px-Shanghai_Mansion.JPG",
+          "observation": "街角仰拍。深褐色砖面矩形洞口，中央部分高、两翼逐层退台；底层暗色花岗岩。"
+        },
+        {
+          "title": "File:Broadway Mansions Shanghai (2024) - img 01.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Chainwit.",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Broadway_Mansions_Shanghai_%282024%29_-_img_01.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Broadway_Mansions_Shanghai_%282024%29_-_img_01.jpg/500px-Broadway_Mansions_Shanghai_%282024%29_-_img_01.jpg",
+          "observation": "2024年街角夜照，暖金色洗墙光清晰勾勒立面竖向线条及退台，窗洞为深色。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.246321&lng=121.485493&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.246321&mlon=121.485493#map=18/31.246321/121.485493",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.485493,
+            "camLat": 31.245552,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.4846,
+            "camLat": 31.246321,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.485493,
+            "camLat": 31.24709,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.486386,
+            "camLat": 31.246321,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "shanghai-general-post-office",
+      "name": "上海邮政总局大楼",
+      "nameEn": "Shanghai General Post Office Building",
+      "lon": 121.4805682,
+      "lat": 31.2464719,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:General Post Office Building, Shanghai 20250501-2.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Suicasmo",
+          "license": "CC0 1.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:General_Post_Office_Building%2C_Shanghai_20250501-2.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/General_Post_Office_Building%2C_Shanghai_20250501-2.jpg/960px-General_Post_Office_Building%2C_Shanghai_20250501-2.jpg",
+          "observation": "从苏州河南岸观察，浅暖灰石材，连续巨柱围合主立面，东南角的方形钟楼及铜绿色塔冠突出。"
+        },
+        {
+          "title": "File:Shanghai General Post Office Building from Suzhou Creek.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg/960px-Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg",
+          "observation": "跨河远景见南立面长柱廊、水平厚檐口、钟楼与周围住宅/办公街区。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.246472&lng=121.480568&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.246472&mlon=121.480568#map=18/31.246472/121.480568",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.480568,
+            "camLat": 31.245703,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.479675,
+            "camLat": 31.246472,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.480568,
+            "camLat": 31.247241,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.481461,
+            "camLat": 31.246472,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "white-magnolia-plaza",
+      "name": "白玉兰广场·金光中心主塔",
+      "nameEn": "White Magnolia Plaza / Sinar Mas Center",
+      "lon": 121.4936224,
+      "lat": 31.2512718,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Sinar Mas Center, Shanghai.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sinar_Mas_Center%2C_Shanghai.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Sinar_Mas_Center%2C_Shanghai.jpg/500px-Sinar_Mas_Center%2C_Shanghai.jpg",
+          "observation": "银蓝色玻璃幕墙，银色细密横肋沿曲面连续，楼冠两角上扬，中央形成浅凹。"
+        },
+        {
+          "title": "File:Sinar Mas Center 2.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sinar_Mas_Center_2.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Sinar_Mas_Center_2.jpg/500px-Sinar_Mas_Center_2.jpg",
+          "observation": "由滨江步道看向塔楼，可见主塔与较矮 W 酒店，酒店顶沿平缓，圆角幕墙。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.251272&lng=121.493622&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.251272&mlon=121.493622#map=18/31.251272/121.493622",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.493622,
+            "camLat": 31.250503,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.492729,
+            "camLat": 31.251272,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.493622,
+            "camLat": 31.252041,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.494516,
+            "camLat": 31.251272,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

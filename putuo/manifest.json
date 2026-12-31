@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-a48e4adfde1e",
+  "id": "asia/china/shanghai/shanghai/putuo",
+  "adcode": "310107",
+  "name": "上海市普陀区（苏州河 · 莫干山路 · 梦清园）",
+  "nameEn": "Putuo, Shanghai (Suzhou Creek · M50 Arts District · Mengqing Garden)",
+  "description": "苏州河长寿湾与莫干山路艺术产业园。三座独立精模展现新旧工业建筑、生物亲和商业综合体与历史消防站。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 121.4385,
+    "lat": 31.251,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.43,
+    31.246,
+    121.447,
+    31.256
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "苏州河长寿湾 · 千树与工业建筑",
+      "lon": 121.4358,
+      "lat": 31.25515,
+      "altM": 265,
+      "headingDeg": 140,
+      "pitchDeg": -21,
+      "distanceM": 715
+    },
+    "drone": {
+      "name": "苏河湾上空 · 望向千树",
+      "lon": 121.436,
+      "lat": 31.2546,
+      "altM": 165,
+      "headingDeg": 118.69,
+      "pitchDeg": -18,
+      "endLon": 121.4422,
+      "endLat": 31.2517,
+      "endAltM": 123
+    },
+    "drive": {
+      "name": "莫干山路 · 天安千树南立面",
+      "lon": 121.43973,
+      "lat": 31.250336,
+      "altM": 3.12,
+      "headingDeg": 81.87,
+      "pitchDeg": 2,
+      "endLon": 121.44217,
+      "endLat": 31.250634,
+      "endAltM": 3.17
+    },
+    "walk": {
+      "name": "莫干山路 · 艺术园入口",
+      "lon": 121.4437084,
+      "lat": 31.2496458,
+      "altM": 3.2,
+      "headingDeg": 140.88,
+      "pitchDeg": 4,
+      "endLon": 121.4438884,
+      "endLat": 31.2494566,
+      "endAltM": 3.21
+    },
+    "cruise": {
+      "name": "苏州河 · 千树河岸",
+      "lon": 121.4392358,
+      "lat": 31.2514787,
+      "altM": 0,
+      "headingDeg": 83.06,
+      "pitchDeg": 8,
+      "endLon": 121.4422233,
+      "endLat": 31.2517896,
+      "endAltM": 0
+    },
+    "rafting": {
+      "name": "苏州河 · 沿千树望 M50",
+      "lon": 121.4392358,
+      "lat": 31.2514787,
+      "altM": 0,
+      "headingDeg": 83.06,
+      "pitchDeg": 4,
+      "endLon": 121.4422233,
+      "endLat": 31.2517896,
+      "endAltM": 0
+    }
+  },
+  "stats": {
+    "buildingsCount": 235,
+    "buildingsMidCount": 225,
+    "landmarkCutouts": 10,
+    "landmarksCount": 3,
+    "heightSources": {
+      "osm": 51,
+      "dsm": 19,
+      "typology": 165
+    },
+    "buildingArchetypes": {
+      "residential_balcony_tower": 139,
+      "modern_curtain_tower": 57,
+      "academic_campus": 14,
+      "jiangnan_heritage": 3,
+      "industrial_depot": 2,
+      "commercial_mall": 8,
+      "civic_arena_hub": 1,
+      "tech_headquarters": 1
+    },
+    "maxBuildingHeightM": 108.8,
+    "elevationRangeM": [
+      2.246,
+      3.965
+    ],
+    "bytes": {
+      "terrainLow": 468272,
+      "terrainMid": 1566088,
+      "water": 15196,
+      "roads": 169248,
+      "buildingsLow": 503916,
+      "buildingsMid": 1439128
+    },
+    "triangles": {
+      "terrainLow": 9062,
+      "terrainMid": 37446,
+      "water": 308,
+      "roads": 1660,
+      "buildingsLow": 5485,
+      "buildingsMid": 19456
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai snapshot 2026-12-30T21:21:26Z. Building outlines and road/water ways, including both banks of the Suzhou Creek bend. ODbL database lineage. See README.md for reconstruction."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original procedural architecture, geometry and materials. See building/ for verified observations; no reference photography distributed."
+    }
+  ],
+  "waterLevelM": 0,
+  "lighting": {
+    "glassGain": 0.13,
+    "facadeGain": 0.65,
+    "roadGain": 0.2
+  },
+  "maxShipOffsetM": 5
+}

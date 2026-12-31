@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/shanghai/shanghai/pudong",
+  "landmarks": [
+    {
+      "id": "shanghai-tower",
+      "name": "上海中心大厦",
+      "nameEn": "Shanghai Tower",
+      "category": "tower",
+      "file": "landmarks/shanghai-tower.glb",
+      "lon": 121.5012706,
+      "lat": 31.2355547,
+      "baseAltM": 3.02,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 57,
+      "replacesOsmIds": [
+        165792123,
+        967281057,
+        967281058
+      ],
+      "heightM": 632,
+      "description": "圆角三角形玻璃外幕墙随高度旋转收分，分区环带向上延续至塔冠。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_tower.py",
+      "license": "CC-BY-4.0",
+      "descriptionEn": "A rounded triangular glass skin twists around a circular core, rising above the occupied floors to a sloping crown.",
+      "stats": {
+        "vertices": 79795,
+        "triangles": 85798,
+        "primitives": 10,
+        "bytes": 3596900
+      }
+    },
+    {
+      "id": "shanghai-world-financial-center",
+      "name": "上海环球金融中心",
+      "nameEn": "Shanghai World Financial Center",
+      "category": "tower",
+      "file": "landmarks/shanghai-world-financial-center.glb",
+      "lon": 121.5030405,
+      "lat": 31.2365768,
+      "baseAltM": 3.26,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 46,
+      "replacesOsmIds": [
+        10691100,
+        165591946
+      ],
+      "heightM": 492,
+      "description": "方形基底沿对角线逐渐收窄，梯形洞口上方连接空中观光廊。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_swfc.py",
+      "license": "CC-BY-4.0",
+      "descriptionEn": "The tower tapers from a square base to a sky walk spanning the trapezoidal opening.",
+      "stats": {
+        "vertices": 56217,
+        "triangles": 31698,
+        "primitives": 10,
+        "bytes": 2193288
+      }
+    },
+    {
+      "id": "jin-mao-tower",
+      "name": "金茂大厦",
+      "nameEn": "Jin Mao Tower",
+      "category": "tower",
+      "file": "landmarks/jin-mao-tower.glb",
+      "lon": 121.5013954,
+      "lat": 31.2372519,
+      "baseAltM": 3.3,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 44,
+      "replacesOsmIds": [
+        376075961,
+        167061959
+      ],
+      "heightM": 420.5,
+      "description": "八角核心筒周围的塔楼逐级退台，金属构件勾勒密檐和尖顶。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_jin_mao_tower.py",
+      "license": "CC-BY-4.0",
+      "descriptionEn": "Stepped tiers climb around an octagonal core. Metal fins trace the setbacks and the spire.",
+      "stats": {
+        "vertices": 77460,
+        "triangles": 40998,
+        "primitives": 10,
+        "bytes": 2984216
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Footprint placement and replacement IDs, Geofabrik Shanghai, 2026-12-30T21:21:26Z."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "notes": "Original procedural models. Reference photographs are linked in the building dossiers and are not packaged."
+    }
+  ]
+}

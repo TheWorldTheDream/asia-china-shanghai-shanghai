@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai/huangpu",
+  "name": "上海市黄浦区（外滩 · 苏州河口）",
+  "nameEn": "Huangpu, Shanghai (The Bund and Suzhou Creek)",
+  "wgs84Origin": {
+    "lon": 121.4865,
+    "lat": 31.24,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.483,
+    31.234,
+    121.49,
+    31.246
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "peace-hotel-north",
+      "name": "和平饭店北楼",
+      "nameEn": "Peace Hotel (Sassoon House)",
+      "file": "landmarks/peace-hotel-north.glb",
+      "wgs84": {
+        "lon": 121.4844947,
+        "lat": 31.2411081,
+        "baseAltM": 3.79
+      },
+      "threejs": {
+        "positionM": [
+          -191.034,
+          3.79,
+          -122.859
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          191.034,
+          3.79,
+          -122.859
+        ],
+        "worldEnuPositionM": [
+          -191.034,
+          3.79,
+          122.859
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          12285.9,
+          -19103.35,
+          379.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "customs-house",
+      "name": "江海关大楼",
+      "nameEn": "Shanghai Custom House",
+      "file": "landmarks/customs-house.glb",
+      "wgs84": {
+        "lon": 121.4854354,
+        "lat": 31.238615,
+        "baseAltM": 3.98
+      },
+      "threejs": {
+        "positionM": [
+          -101.418,
+          3.98,
+          153.56
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          101.418,
+          3.98,
+          153.56
+        ],
+        "worldEnuPositionM": [
+          -101.418,
+          3.98,
+          -153.56
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -15355.99,
+          -10141.84,
+          398.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hsbc-building",
+      "name": "汇丰银行大楼旧址",
+      "nameEn": "Former HSBC Building",
+      "file": "landmarks/hsbc-building.glb",
+      "wgs84": {
+        "lon": 121.4853538,
+        "lat": 31.2379643,
+        "baseAltM": 3.99
+      },
+      "threejs": {
+        "positionM": [
+          -109.192,
+          3.99,
+          225.705
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          109.192,
+          3.99,
+          225.705
+        ],
+        "worldEnuPositionM": [
+          -109.192,
+          3.99,
+          -225.705
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -22570.53,
+          -10919.2,
+          399.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

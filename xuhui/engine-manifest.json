@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai/xuhui",
+  "name": "上海市徐汇区（徐汇滨江 · 西岸美术馆大道）",
+  "nameEn": "Xuhui District, Shanghai (West Bund Art Corridor)",
+  "wgs84Origin": {
+    "lon": 121.4615,
+    "lat": 31.176,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.452,
+    31.164,
+    121.471,
+    31.188
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "long-museum-west-bund",
+      "name": "龙美术馆（西岸馆）",
+      "nameEn": "Long Museum West Bund",
+      "file": "landmarks/long-museum-west-bund.glb",
+      "wgs84": {
+        "lon": 121.460216,
+        "lat": 31.1859154,
+        "baseAltM": 3.35
+      },
+      "threejs": {
+        "positionM": [
+          -122.402,
+          3.35,
+          -1099.345
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          122.402,
+          3.35,
+          -1099.345
+        ],
+        "worldEnuPositionM": [
+          -122.402,
+          3.35,
+          1099.345
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          109934.49,
+          -12240.18,
+          335.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "west-bund-museum",
+      "name": "西岸美术馆",
+      "nameEn": "West Bund Museum",
+      "file": "landmarks/west-bund-museum.glb",
+      "wgs84": {
+        "lon": 121.4593046,
+        "lat": 31.1695533,
+        "baseAltM": 3.38
+      },
+      "threejs": {
+        "positionM": [
+          -209.284,
+          3.38,
+          714.762
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          209.284,
+          3.38,
+          714.762
+        ],
+        "worldEnuPositionM": [
+          -209.284,
+          3.38,
+          -714.762
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -71476.16,
+          -20928.42,
+          338.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "tank-shanghai",
+      "name": "上海油罐艺术中心",
+      "nameEn": "TANK Shanghai",
+      "file": "landmarks/tank-shanghai.glb",
+      "wgs84": {
+        "lon": 121.45935,
+        "lat": 31.16665,
+        "baseAltM": 3.11
+      },
+      "threejs": {
+        "positionM": [
+          -204.956,
+          3.11,
+          1036.658
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          204.956,
+          3.11,
+          1036.658
+        ],
+        "worldEnuPositionM": [
+          -204.956,
+          3.11,
+          -1036.658
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -103665.76,
+          -20495.62,
+          311.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

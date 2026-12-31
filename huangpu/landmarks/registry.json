@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/shanghai/shanghai/huangpu",
+  "landmarks": [
+    {
+      "id": "peace-hotel-north",
+      "name": "和平饭店北楼",
+      "nameEn": "Peace Hotel (Sassoon House)",
+      "category": "hotel",
+      "file": "landmarks/peace-hotel-north.glb",
+      "lon": 121.4844947,
+      "lat": 31.2411081,
+      "baseAltM": 3.79,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        2376366
+      ],
+      "heightM": 77.0,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_huangpu_landmarks.py",
+      "license": "CC-BY-4.0",
+      "description": "沙逊大厦，绿铜金字塔式塔冠、装饰艺术花岗石立面和长条形内院。",
+      "stats": {
+        "vertices": 118673,
+        "triangles": 59300,
+        "primitives": 12,
+        "bytes": 4525548
+      }
+    },
+    {
+      "id": "customs-house",
+      "name": "江海关大楼",
+      "nameEn": "Shanghai Custom House",
+      "category": "civic",
+      "file": "landmarks/customs-house.glb",
+      "lon": 121.4854354,
+      "lat": 31.238615,
+      "baseAltM": 3.98,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        178407318,
+        380339914,
+        380340023,
+        1197725294,
+        1197725298,
+        178407323,
+        178407328,
+        178407330,
+        178407333,
+        178407326
+      ],
+      "heightM": 79.2,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_huangpu_landmarks.py",
+      "license": "CC-BY-4.0",
+      "description": "外滩13号，古典柱廊、逐层收分钟楼与四面镂刻钟面。",
+      "stats": {
+        "vertices": 85529,
+        "triangles": 43196,
+        "primitives": 9,
+        "bytes": 3268096
+      }
+    },
+    {
+      "id": "hsbc-building",
+      "name": "汇丰银行大楼旧址",
+      "nameEn": "Former HSBC Building",
+      "category": "civic",
+      "file": "landmarks/hsbc-building.glb",
+      "lon": 121.4853538,
+      "lat": 31.2379643,
+      "baseAltM": 3.99,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        2380996
+      ],
+      "heightM": 55.0,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_huangpu_landmarks.py",
+      "license": "CC-BY-4.0",
+      "description": "外滩12号，新古典主义花岗石银行总部、科林斯柱廊与鼓座穹顶。",
+      "stats": {
+        "vertices": 85642,
+        "triangles": 46294,
+        "primitives": 9,
+        "bytes": 3308880
+      }
+    }
+  ]
+}

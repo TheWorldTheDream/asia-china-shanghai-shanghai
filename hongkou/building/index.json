@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/shanghai/shanghai/hongkou",
+  "adcode": "310109",
+  "name": "上海市虹口区（北外滩 · 苏州河口）",
+  "nameEn": "Hongkou, Shanghai (North Bund · Suzhou Creek)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 280
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-310109-broadway-mansions",
+      "slug": "broadway-mansions",
+      "tier": "LoD3-Hero",
+      "name": "上海大厦",
+      "nameEn": "Broadway Mansions",
+      "lon": 121.4854927,
+      "lat": 31.246321,
+      "heightM": 76.7,
+      "triangles": 77858,
+      "bytes": 5913420,
+      "sha256": "81cc4f1c24b4947ef0be388c8fa58329e219b71493ee4f2baa774814e74584e3",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/broadway-mansions.json",
+      "glbFile": "landmarks/broadway-mansions.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310109-shanghai-general-post-office",
+      "slug": "shanghai-general-post-office",
+      "tier": "LoD3-Hero",
+      "name": "上海邮政总局大楼",
+      "nameEn": "Shanghai General Post Office Building",
+      "lon": 121.4805682,
+      "lat": 31.2464719,
+      "heightM": 51.16,
+      "triangles": 33586,
+      "bytes": 2424336,
+      "sha256": "985fb1ebcff209ad16c04fb925dab8ba707aa44019d3b8da5b8d337aff2dc3d0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/shanghai-general-post-office.json",
+      "glbFile": "landmarks/shanghai-general-post-office.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310109-white-magnolia-plaza",
+      "slug": "white-magnolia-plaza",
+      "tier": "LoD3-Hero",
+      "name": "白玉兰广场·金光中心主塔",
+      "nameEn": "White Magnolia Plaza / Sinar Mas Center",
+      "lon": 121.4936224,
+      "lat": 31.2512718,
+      "heightM": 319.5,
+      "triangles": 67596,
+      "bytes": 5114536,
+      "sha256": "7f331d2000cde3b793fc4478993911ae116845f9ad9a5a5d132d0d7be4ef8895",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/white-magnolia-plaza.json",
+      "glbFile": "landmarks/white-magnolia-plaza.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-310109-osm-dsm-urban-buildings",
+      "buildingsCount": 280,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "asia/china/shanghai/shanghai/huangpu",
+  "generatedAt": "2026-12-31T13:42:51Z",
+  "summary": {
+    "totalOverrides": 86,
+    "byArchetype": {
+      "modern_curtain_tower": 72,
+      "residential_balcony_tower": 3,
+      "financial_gold_tower": 6,
+      "industrial_depot": 2,
+      "tech_headquarters": 1,
+      "commercial_mall": 2
+    }
+  },
+  "overrides": {
+    "10726438": {
+      "osmId": "10726438",
+      "name": "外滩中心",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "11636772": {
+      "osmId": "11636772",
+      "name": "女青年会大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "11636786": {
+      "osmId": "11636786",
+      "name": "哈密大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "11636796": {
+      "osmId": "11636796",
+      "name": "协进大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "11636804": {
+      "osmId": "11636804",
+      "name": "原新天安堂",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "24476069": {
+      "osmId": "24476069",
+      "name": "俄罗斯领事馆",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "160152535": {
+      "osmId": "160152535",
+      "name": "英国驻上海总领事馆",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "177928803": {
+      "osmId": "177928803",
+      "name": "原教会公寓",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "177930855": {
+      "osmId": "177930855",
+      "name": "怡和洋行大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "177930858": {
+      "osmId": "177930858",
+      "name": "格林邮船大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "177930859": {
+      "osmId": "177930859",
+      "name": "东方汇理银行大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "177930861": {
+      "osmId": "177930861",
+      "name": "益丰·外滩源",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "177931019": {
+      "osmId": "177931019",
+      "name": "中国农业银行",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "177993356": {
+      "osmId": "177993356",
+      "name": "中国工商银行",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "177995050": {
+      "osmId": "177995050",
+      "name": "中国银行大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "peace-night",
+      "rationale": "从江面观察，和平饭店北楼逐级收分、青绿四坡尖顶在夜间亮绿，暖黄檐口与石墙内透光；邻接的中国银行大楼是高竖向方塔与平檐顶，石面色调相近。"
+    },
+    "177998982": {
+      "osmId": "177998982",
+      "name": "和平饭店南楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "177998984": {
+      "osmId": "177998984",
+      "name": "滇北大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "177998988": {
+      "osmId": "177998988",
+      "name": "滇池大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "178405872": {
+      "osmId": "178405872",
+      "name": "上海市总工会",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "178405874": {
+      "osmId": "178405874",
+      "name": "外滩公共服务中心",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "178405875": {
+      "osmId": "178405875",
+      "name": "上海外汇交易中心",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "178407318": {
+      "osmId": "178407318",
+      "name": "上海海关",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "2380996": {
+      "osmId": "2380996",
+      "name": "上海浦东发展银行",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_gold",
+      "roofMaterial": "mat_metal_champagne_bronze",
+      "roofShape": "illuminated_crown",
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+    },
+    "178408810": {
+      "osmId": "178408810",
+      "name": "盘谷银行",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "178408816": {
+      "osmId": "178408816",
+      "name": "有利大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "178408820": {
+      "osmId": "178408820",
+      "name": "轮船招商局大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "178408821": {
+      "osmId": "178408821",
+      "name": "外滩五号",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "178408827": {
+      "osmId": "178408827",
+      "name": "外滩六号",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "178410323": {
+      "osmId": "178410323",
+      "name": "上海亚细亚大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "178410325": {
+      "osmId": "178410325",
+      "name": "上海总会大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "293504471": {
+      "osmId": "293504471",
+      "name": "光陆大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "303314587": {
+      "osmId": "303314587",
+      "name": "懿德大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "378107108": {
+      "osmId": "378107108",
+      "name": "锦江集团财务公司证券经营部",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "378107111": {
+      "osmId": "378107111",
+      "name": "中国人民解放军海军后勤部上海物资站",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "rationale": "Industrial / rail depot -> corrugated silver-blue metal siding + standing-seam metal roof"
+    },
+    "378107164": {
+      "osmId": "378107164",
+      "name": "上海长途电信科技发展公司",
+      "archetype": "tech_headquarters",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Tech/R&D campus -> sleek obsidian-charcoal anodized aluminum & Low-E glass curtain wall"
+    },
+    "378107167": {
+      "osmId": "378107167",
+      "name": "上海电气集团总公司",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "378107180": {
+      "osmId": "378107180",
+      "name": "Waldorf Astoria",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "378107235": {
+      "osmId": "378107235",
+      "name": "创业大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "378107238": {
+      "osmId": "378107238",
+      "name": "高登金融大厦",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_gold",
+      "roofMaterial": "mat_metal_champagne_bronze",
+      "roofShape": "illuminated_crown",
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+    },
+    "378107253": {
+      "osmId": "378107253",
+      "name": "四川大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "5664042": {
+      "osmId": "5664042",
+      "name": "上海医药工业有限公司",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339829": {
+      "osmId": "380339829",
+      "name": "久事商务大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339832": {
+      "osmId": "380339832",
+      "name": "元芳弄",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339843": {
+      "osmId": "380339843",
+      "name": "上海外滩南京东路亚朵酒店",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339845": {
+      "osmId": "380339845",
+      "name": "上海市仓储行业协会",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339871": {
+      "osmId": "380339871",
+      "name": "元芳弄",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339893": {
+      "osmId": "380339893",
+      "name": "联合大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339903": {
+      "osmId": "380339903",
+      "name": "汉口路50号大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339909": {
+      "osmId": "380339909",
+      "name": "上海市政府参事室",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "380339927": {
+      "osmId": "380339927",
+      "name": "手表七厂办公楼",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "rationale": "Industrial / rail depot -> corrugated silver-blue metal siding + standing-seam metal roof"
+    },
+    "380339931": {
+      "osmId": "380339931",
+      "name": "元芳大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339946": {
+      "osmId": "380339946",
+      "name": "安利大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339953": {
+      "osmId": "380339953",
+      "name": "上海医药工业有限公司",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339962": {
+      "osmId": "380339962",
+      "name": "中国建设银行",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_gold",
+      "roofMaterial": "mat_metal_champagne_bronze",
+      "roofShape": "illuminated_crown",
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+    },
+    "380339969": {
+      "osmId": "380339969",
+      "name": "元芳弄",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339971": {
+      "osmId": "380339971",
+      "name": "安培洋行大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339974": {
+      "osmId": "380339974",
+      "name": "上海市机要通信局",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380339984": {
+      "osmId": "380339984",
+      "name": "惠罗公司",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+    },
+    "380340010": {
+      "osmId": "380340010",
+      "name": "福州大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "380340012": {
+      "osmId": "380340012",
+      "name": "申达大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "439877626": {
+      "osmId": "439877626",
+      "name": "凯石大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "440730276": {
+      "osmId": "440730276",
+      "name": "外滩史陈列室",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "446933506": {
+      "osmId": "446933506",
+      "name": "联谊大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "446934736": {
+      "osmId": "446934736",
+      "name": "兰心大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "446934740": {
+      "osmId": "446934740",
+      "name": "真光大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "446934758": {
+      "osmId": "446934758",
+      "name": "亚洲文会大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "446934760": {
+      "osmId": "446934760",
+      "name": "圆明园公寓",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "446934776": {
+      "osmId": "446934776",
+      "name": "中实大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "446966513": {
+      "osmId": "446966513",
+      "name": "爱建金融大楼",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_gold",
+      "roofMaterial": "mat_metal_champagne_bronze",
+      "roofShape": "illuminated_crown",
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+    },
+    "446966514": {
+      "osmId": "446966514",
+      "name": "上投大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "493784117": {
+      "osmId": "493784117",
+      "name": "中国邮政储蓄银行上海分行",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "493784118": {
+      "osmId": "493784118",
+      "name": "东亚大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "494081643": {
+      "osmId": "494081643",
+      "name": "仁记洋行大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "494084421": {
+      "osmId": "494084421",
+      "name": "广学大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "494958428": {
+      "osmId": "494958428",
+      "name": "中国民生银行外滩支行",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_gold",
+      "roofMaterial": "mat_metal_champagne_bronze",
+      "roofShape": "illuminated_crown",
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+    },
+    "1156620263": {
+      "osmId": "1156620263",
+      "name": "华侨大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1156865542": {
+      "osmId": "1156865542",
+      "name": "金延大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1196676110": {
+      "osmId": "1196676110",
+      "name": "工联大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1196704492": {
+      "osmId": "1196704492",
+      "name": "嘉陵大楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1196704494": {
+      "osmId": "1196704494",
+      "name": "新黄浦金融大厦",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_gold",
+      "roofMaterial": "mat_metal_champagne_bronze",
+      "roofShape": "illuminated_crown",
+      "rationale": "Financial HQ / CBD tower -> warm champagne-gold reflective curtain wall + illuminated crown"
+    },
+    "1196704496": {
+      "osmId": "1196704496",
+      "name": "招商银行",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "1196704497": {
+      "osmId": "1196704497",
+      "name": "友邦大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "1196704498": {
+      "osmId": "1196704498",
+      "name": "外滩18号",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day",
+      "rationale": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "1196709515": {
+      "osmId": "1196709515",
+      "name": "中央大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1196709516": {
+      "osmId": "1196709516",
+      "name": "中央商场",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+    },
+    "2376366": {
+      "osmId": "2376366",
+      "name": "和平饭店",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    }
+  }
+}

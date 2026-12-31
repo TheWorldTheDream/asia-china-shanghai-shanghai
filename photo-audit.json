@@ -1,0 +1,1487 @@
+{
+  "schemaVersion": "theworld.city-photo-audit/v1",
+  "cityId": "asia/china/shanghai/shanghai",
+  "reviewedAt": "2026-12-31T13:55:10+00:00",
+  "method": "优先寻找注明高位相机或无人机的开放实景照片。目视核对临江走向、转角、屋面高差、轮廓和立面细部。公开设计图或未确认开放许可的项目实拍单独标记，照片不分发。GPS 海拔、摄影层高度、无人机相对起飞点高度及相对实际地面高度分开。未公开高度不估作≤100米。现有场景为程序化模型，非照片三维重建或实景测绘。",
+  "scope": "八个上海核心区、24座独立LoD3地标及东方明珠合批LoD2轮廓。每一记录列出本次已目视核查的参考照片与尚待提高之处。",
+  "summary": {
+    "districts": 8,
+    "heroLandmarks": 24,
+    "landmarksWithOpenVisualPhoto": 21,
+    "landmarksWithHighAngleOpenPhoto": 10,
+    "knownDroneMslHeightPhotos": 1,
+    "confirmedDroneAtMost100mAGL": 0,
+    "openPhotoRecords": 59,
+    "notes": "照片在多楼宇中可能共用，统计为地标引用数而非不同图片数。高角度而平台不明的照片不会自动算为无人机低空实景。"
+  },
+  "districts": [
+    {
+      "district": "pudong",
+      "name": "上海市浦东新区（陆家嘴 · 黄浦江岸）",
+      "adcode": "310115",
+      "landmarks": [
+        {
+          "id": "shanghai-tower",
+          "name": "上海中心大厦",
+          "tier": "LoD3-Hero",
+          "dossier": "pudong/building/shanghai-tower.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+              "author": "Supanut Arunoprayote",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "花园石桥路附近仰视三塔。上海中心的玻璃幕墙向上扭转，裙房呈暖金色，金茂大厦的金属竖梃和密檐清晰可见。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai%2C_China_skyline.jpg",
+              "author": "Quintin Soloviev",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "从外滩东望。震旦大厦反射金色，花旗大厦玻璃偏深，未来资产大厦偏青绿。香格里拉酒店外墙较浅，南侧住宅有连续的水平阳台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+              "author": "Daniel Lu (dllu)",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "电视塔球面亮粉紫色，上海中心塔顶可见蓝色光带，环球金融中心的发光棱线围合梯形开口，金茂尖顶明亮。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "低角度街面与滨江日夜照片证实曲面扭转、圆角三角形截面轮廓、深色设备带与发光塔冠。",
+          "remainingFidelityWork": "未获得竣工后可明确摄影高度的高位上海中心塔冠近照；继续核实圆角截面、塔冠开口和裙房组合。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "shanghai-world-financial-center",
+          "name": "上海环球金融中心",
+          "tier": "LoD3-Hero",
+          "dossier": "pudong/building/shanghai-world-financial-center.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+              "author": "Supanut Arunoprayote",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "花园石桥路附近仰视三塔。上海中心的玻璃幕墙向上扭转，裙房呈暖金色，金茂大厦的金属竖梃和密檐清晰可见。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+              "author": "Daniel Lu (dllu)",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "电视塔球面亮粉紫色，上海中心塔顶可见蓝色光带，环球金融中心的发光棱线围合梯形开口，金茂尖顶明亮。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:20191114_Lujiazui_from_Shanghai_Tower-1.jpg",
+              "author": "Balon Greyjoy",
+              "license": "CC0",
+              "viewpoint": "上海中心高位视图",
+              "observation": "从上海中心俯视，环球金融中心的屋面为狭长设备平台。北侧有深色玻璃、石材和局部金属装饰的塔楼，沿江住宅多为浅色。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "文件名与俯视照片可证实高楼相机，具体层高未明。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:20191114_Lujiazui_from_Shanghai_Tower-1.jpg",
+              "author": "Balon Greyjoy",
+              "license": "CC0-1.0",
+              "viewpoint": "上海中心大厦高位",
+              "observation": "俯视环球金融中心：风洞上下缘为贯通结构，冠顶狭长深色设备层，两侧大面积斜面；远处为黄浦江和浦东滨江街区。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源标题指明上海中心，未标明精确观景层，非无人机。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": "2019-11-14",
+              "referenceImageSha256": "dd95d1ddb86ab7e796d3e32194d2be82e1990a0f6368c6405c42b813b839e5ca",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "街面风洞外形、工程图尺寸及上海中心鸟瞰显示贯通梯形洞口、狭长设备屋面、斜向幕墙边缘。现有模型大体轮廓吻合。",
+          "remainingFidelityWork": "风洞内部格栅、冠顶设备槽宽和裙楼设备布置仍属近似。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 4,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "jin-mao-tower",
+          "name": "金茂大厦",
+          "tier": "LoD3-Hero",
+          "dossier": "pudong/building/jin-mao-tower.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+              "author": "Supanut Arunoprayote",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "花园石桥路附近仰视三塔。上海中心的玻璃幕墙向上扭转，裙房呈暖金色，金茂大厦的金属竖梃和密檐清晰可见。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+              "author": "Daniel Lu (dllu)",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "电视塔球面亮粉紫色，上海中心塔顶可见蓝色光带，环球金融中心的发光棱线围合梯形开口，金茂尖顶明亮。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai%2C_China_skyline.jpg",
+              "author": "Quintin Soloviev",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "从外滩东望。震旦大厦反射金色，花旗大厦玻璃偏深，未来资产大厦偏青绿。香格里拉酒店外墙较浅，南侧住宅有连续的水平阳台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:View_of_Jin_Mao_from_SWFC.jpg",
+              "author": "JesseW900",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "环球金融中心高位",
+              "observation": "庞大的金茂冠形是逐层八角退台与多级垂直构架，顶部细长尖塔下有分叉构件。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "文件名指明从环球金融中心拍摄，具体相机层未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": null,
+              "referenceImageSha256": "14f47ef09738958e824755273ba73bdb4948a1057bdd7709586ad7248b69313c",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "环球金融中心俯视可见紧密多级退台、分叉式塔顶和垂直金属支撑；街面及江岸也能确认整体形态。",
+          "remainingFidelityWork": "屋冠退台深度、设备平台、细尖塔及外挑装饰的精确尺寸仍需高分辨率正侧照校核。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 4,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "oriental-pearl",
+          "name": "东方明珠广播电视塔",
+          "tier": "LoD2-Batch",
+          "dossier": "pudong/building/oriental-pearl.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai%2C_China_skyline.jpg",
+              "author": "Quintin Soloviev",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "从外滩东望。震旦大厦反射金色，花旗大厦玻璃偏深，未来资产大厦偏青绿。香格里拉酒店外墙较浅，南侧住宅有连续的水平阳台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+              "author": "Daniel Lu (dllu)",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "电视塔球面亮粉紫色，上海中心塔顶可见蓝色光带，环球金融中心的发光棱线围合梯形开口，金茂尖顶明亮。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:View_of_Jin_Mao_from_SWFC.jpg",
+              "author": "JesseW900",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "环球金融中心高位",
+              "observation": "庞大的金茂冠形是逐层八角退台与多级垂直构架，顶部细长尖塔下有分叉构件。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "文件名指明从环球金融中心拍摄，具体相机层未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": null,
+              "referenceImageSha256": "14f47ef09738958e824755273ba73bdb4948a1057bdd7709586ad7248b69313c",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "浦西江岸日夜照片和金茂高位照片确认上下球体及三根支撑斜柱；此建筑为独立来源的合批 LoD2 轮廓。",
+          "remainingFidelityWork": "球体及回廊是简化轮廓，有别于独立 LoD3。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "huangpu",
+      "name": "上海市黄浦区（外滩 · 苏州河口）",
+      "adcode": "310101",
+      "landmarks": [
+        {
+          "id": "peace-hotel-north",
+          "name": "和平饭店北楼",
+          "tier": "LoD3-Hero",
+          "dossier": "huangpu/building/peace-hotel-north.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_-_Sassoon_House_20251127.jpg",
+              "author": "Supanut Arunoprayote",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "南京东路立面竖向花岗石窗带、窗裙和金属竖梃；底层为高拱门、深灰金属门窗与深绿雨棚，檐口几何重复纹样。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_and_Bank_of_China_Building_Shanghai_at_night_20260417.jpg",
+              "author": "DvTor8303",
+              "license": "CC0-1.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "从江面观察，和平饭店北楼逐级收分、青绿四坡尖顶在夜间亮绿，暖黄檐口与石墙内透光；邻接的中国银行大楼是高竖向方塔与平檐顶，石面色调相近。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Bund%2C_Viewed_from_Oriental_Pearl_Tower_08.jpg",
+              "author": "Gary Lee Todd, Ph.D.",
+              "license": "CC0-1.0",
+              "viewpoint": "东方明珠观景塔高位",
+              "observation": "和平饭店尖顶位于临江端，长侧屋面部分为红瓦及庭院；中山东一路与滨水人行平台连续，海关与银行屋顶相邻。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "文件名和图像以及相机坐标位于东方明珠附近，未指明具体高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": "2010-09-18",
+              "referenceImageSha256": "8873dd3cf07900d55885d16b00808a739fde6c3bc64fd109d7e0ebd58dbcb49f",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "青绿金字塔形屋顶、长形街坊和后部庭院符合高位图；东侧主塔的收分与夜景可辨。",
+          "remainingFidelityWork": "已增加庭院外侧局部暖红低坡瓦屋面，准确瓦面分区与檐口细部仍需更近期照片。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "customs-house",
+          "name": "江海关大楼",
+          "tier": "LoD3-Hero",
+          "dossier": "huangpu/building/customs-house.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+              "author": "Hermann Luyken",
+              "license": "CC0-1.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 15,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons 文件 EXIF 标注海拔15m，不等同地面以上高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+              "author": "Hermann Luyken",
+              "license": "CC0-1.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "海关顶部各层檐口与四面钟盘发暖白光，立面竖向槽和角柱被投光照亮。汇丰旧址穹顶整体浅暖光，塔冠发白光。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 7,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons 文件 EXIF 标注海拔7m，不等同地面以上高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Bund%2C_Viewed_from_Oriental_Pearl_Tower_06.jpg",
+              "author": "Gary Lee Todd, Ph.D.",
+              "license": "CC0-1.0",
+              "viewpoint": "东方明珠观景塔高位",
+              "observation": "海关东侧高体量、四角退台、居中钟楼及西部较低建筑；汇丰朝江正立面居中拱门、巨柱、浅灰白色穹顶，后部中央内院。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "文件标题、图像透视；该图的 Commons 相机坐标似标记被拍建筑，不能用作相机定位。观景层高度未明。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": "2010-09-18",
+              "referenceImageSha256": "a163a4e12b641f4972402d858b7a8c6d026e086de1cf9296164af6ea27a95706",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Bund%2C_Viewed_from_Oriental_Pearl_Tower_08.jpg",
+              "author": "Gary Lee Todd, Ph.D.",
+              "license": "CC0-1.0",
+              "viewpoint": "东方明珠观景塔高位",
+              "observation": "和平饭店尖顶位于临江端，长侧屋面部分为红瓦及庭院；中山东一路与滨水人行平台连续，海关与银行屋顶相邻。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "文件名和图像以及相机坐标位于东方明珠附近，未指明具体高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": "2010-09-18",
+              "referenceImageSha256": "8873dd3cf07900d55885d16b00808a739fde6c3bc64fd109d7e0ebd58dbcb49f",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "四面钟楼、居中逐层收分、东侧多立克柱廊、后翼较低体量和四角亭阁，与鸟瞰照片轮廓相符。",
+          "remainingFidelityWork": "已补局部浅色轮廓收分帽顶，弧肋和屋面精确剖面仍属近似。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 4,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "hsbc-building",
+          "name": "汇丰银行大楼旧址",
+          "tier": "LoD3-Hero",
+          "dossier": "huangpu/building/hsbc-building.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+              "author": "Hermann Luyken",
+              "license": "CC0-1.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 15,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons 文件 EXIF 标注海拔15m，不等同地面以上高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+              "author": "Hermann Luyken",
+              "license": "CC0-1.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "海关顶部各层檐口与四面钟盘发暖白光，立面竖向槽和角柱被投光照亮。汇丰旧址穹顶整体浅暖光，塔冠发白光。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 7,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons 文件 EXIF 标注海拔7m，不等同地面以上高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Bund%2C_Viewed_from_Oriental_Pearl_Tower_06.jpg",
+              "author": "Gary Lee Todd, Ph.D.",
+              "license": "CC0-1.0",
+              "viewpoint": "东方明珠观景塔高位",
+              "observation": "海关东侧高体量、四角退台、居中钟楼及西部较低建筑；汇丰朝江正立面居中拱门、巨柱、浅灰白色穹顶，后部中央内院。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "文件标题、图像透视；该图的 Commons 相机坐标似标记被拍建筑，不能用作相机定位。观景层高度未明。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": "2010-09-18",
+              "referenceImageSha256": "a163a4e12b641f4972402d858b7a8c6d026e086de1cf9296164af6ea27a95706",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "高位照片清楚证实中庭、鼓座、半圆穹顶和科林斯柱廊；三大入口的拱券几何与主体比例可辨。",
+          "remainingFidelityWork": "已降低穹顶金属感并采用浅石材色，屋面机房细部仍需进一步核实。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "hongkou",
+      "name": "上海市虹口区（北外滩 · 苏州河口）",
+      "adcode": "310109",
+      "landmarks": [
+        {
+          "id": "broadway-mansions",
+          "name": "上海大厦",
+          "tier": "LoD3-Hero",
+          "dossier": "hongkou/building/broadway-mansions.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Mansion.JPG",
+              "author": "Livelikerw",
+              "license": "CC BY-SA 3.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "街角仰拍。深褐色砖面矩形洞口，中央部分高、两翼逐层退台；底层暗色花岗岩。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Broadway_Mansions_Shanghai_%282024%29_-_img_01.jpg",
+              "author": "Chainwit.",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "2024年街角夜照，暖金色洗墙光清晰勾勒立面竖向线条及退台，窗洞为深色。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Suzhou_Creek_From_General_Post_Office_2011.jpg",
+              "author": "Shanghainese",
+              "license": "CC BY-SA 3.0",
+              "viewpoint": "上海邮政总局大楼高位",
+              "observation": "上海大厦在苏州河左岸，砖墙棕色、中央高塔与两翼逐级退台；外白渡桥横跨苏州河口。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons 描述“从邮政总局大楼眺望苏州河口”；文件名为2011，页面拍摄日期为2010-02-17。具体建筑楼层未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": "2010-02-17（文件名为2011）",
+              "referenceImageSha256": "3b5ef46e4994213579198a56ac4ada6ff9116434bcec69498f2618428a354de6",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "邮政楼高位及日夜街景共同证实棕色砖面、中央高块与两侧阶梯形退台。",
+          "remainingFidelityWork": "实物暖金洗墙光和深色窗应继续核对；高位图拍摄于2010，屋顶及后续附楼变更需新照片。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "shanghai-general-post-office",
+          "name": "上海邮政总局大楼",
+          "tier": "LoD3-Hero",
+          "dossier": "hongkou/building/shanghai-general-post-office.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:General_Post_Office_Building%2C_Shanghai_20250501-2.jpg",
+              "author": "Suicasmo",
+              "license": "CC0 1.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "从苏州河南岸观察，浅暖灰石材，连续巨柱围合主立面，东南角的方形钟楼及铜绿色塔冠突出。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg",
+              "author": "钉钉",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "隔苏州河实照",
+              "observation": "跨河远景见南立面长柱廊、水平厚檐口、钟楼与周围住宅/办公街区。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "跨苏州河实际多视角确证长形石材外墙、连续巨柱、方钟楼青绿塔冠。高位邮局照片用于河口方位，不用它验证邮政楼本身屋面。",
+          "remainingFidelityWork": "缺乏从对面楼宇观察的现状屋面及中央天井照片。近景雕刻继续按已有来源近似。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "white-magnolia-plaza",
+          "name": "白玉兰广场·金光中心主塔",
+          "tier": "LoD3-Hero",
+          "dossier": "hongkou/building/white-magnolia-plaza.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Sinar_Mas_Center%2C_Shanghai.jpg",
+              "author": "钉钉",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "银蓝色玻璃幕墙，银色细密横肋沿曲面连续，楼冠两角上扬，中央形成浅凹。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Sinar_Mas_Center_2.jpg",
+              "author": "钉钉",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "由滨江步道看向塔楼，可见主塔与较矮 W 酒店，酒店顶沿平缓，圆角幕墙。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "两张江岸照片清晰表现薄银蓝玻璃和连续横肋，以及上扬两角、中央凹曲线，旁侧酒店圆角塔。",
+          "remainingFidelityWork": "尚未找到可确证拍摄高度的主塔冠顶俯照；现模型直升机平台为示意，W酒店与裙楼属背景，不能视作整体复原。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "jingan",
+      "name": "上海市静安区（静安寺 · 南京西路）",
+      "adcode": "310106",
+      "landmarks": [
+        {
+          "id": "jingan-temple",
+          "name": "静安寺",
+          "tier": "LoD3-Hero",
+          "dossier": "jingan/building/jingan-temple.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_01.jpg",
+              "author": "Chainwit.",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "内院透视，柚木深褐立柱、浅色栏杆和檐口，两层重檐铜瓦，东西侧厢房屋面偏深。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_05.jpg",
+              "author": "Chainwit.",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "木格窗、石柱、白色连廊雕栏分层结构。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Side_view_and_pagoda_of_Jing%27an_Temple%2C_Shanghai%2C_at_night.jpg",
+              "author": "David Leo Veksler",
+              "license": "CC BY-SA 2.0",
+              "viewpoint": "公寓屋顶高位实照",
+              "observation": "实拍宝塔与大殿屋檐、梁柱层间金黄色灯带和亮金塔刹。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Wikimedia EXIF 说明 Taken from the roof of my apartment building，层高未公开。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%99%E5%AE%89%E5%AF%BA%C2%B7%E4%B8%8A%E6%B5%B7%E9%9D%99%E5%AE%89.jpg",
+              "author": "Legolas1024",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "无人机高位俯拍（相对地面高度估计约95米）",
+              "observation": "金色主殿重檐、前院东西厢金色及青灰瓦交替；塔位于后院左侧、中轴正对前门，主体檐角比例。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 97.76600985221675,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": 94.548,
+                "evidence": "原始 JPEG EXIF DJI FC220、GPSAltitudeRef=0、GPSAltitude=97.76600985221675 m（海平面基准）；31.224394°N 121.441394°E 处区块滤波 DEM 约3.218m。假如垂直基准一致，差值约94.55m；原文件未检出 RelativeAltitude，不视为已证实飞行 AGL≤100m。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": "2018-09-09",
+              "referenceImageSha256": "2c1cc2d91230b1e63aaff8e47317dd8e2f88fb56ebae006352d8dd4b44d7db93",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%99%E5%AE%89%E5%AF%BA%C2%B7%E4%B8%8A%E6%B5%B7%E9%9D%99%E5%AE%89%E5%8C%BA.jpg",
+              "author": "Legolas1024",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "无人机高位俯拍",
+              "observation": "另一个晚间俯视时段，验证同一中轴与主要金色/青灰屋顶分区。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons 明示无人机；原始 JPG 的 EXIF 含坐标但缺高程，未检出 RelativeAltitude。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": "2018-09-09",
+              "referenceImageSha256": "9754b4f31693d02411a2c7c469f694f6cb97480cd33d325c8ef7738f565a2b7a",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "两张无人机实景与日夜庭院图交叉证实中轴、前院、金屋面与青灰厢房的分区、后侧宝塔和层间连廊；已生成模型有对应布局。",
+          "remainingFidelityWork": "航拍可用于核对宝塔起点、高层主殿与厢房相对高度、屋顶青灰/金色分区；实测高度和拍摄AGL有待直接确认。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 5,
+          "highAngleOpenPhotos": 3,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "wheelock-square",
+          "name": "会德丰国际广场",
+          "tier": "LoD3-Hero",
+          "dossier": "jingan/building/wheelock-square.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Wheelock_Square_20260417.jpg",
+              "author": "DvTor8303",
+              "license": "CC0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "华山路地面视角，带深灰避难层带的蓝灰玻璃面，顶缘向角部逐段降低，底层大堂折出。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Wheelock_Square_20260418.jpg",
+              "author": "DvTor8303",
+              "license": "CC0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "延安高架视角，塔体两侧大尺度平面与细窄转角；银蓝玻璃与顶部局部遮蔽深色设备层。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "日间双方向图证实高层整体方形塔身、渐变深浅玻璃和近屋顶收分屏障。",
+          "remainingFidelityWork": "未获得明确高度的俯拍，冠顶开放设备槽和裙房雨篷可继续核查。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "paramount-ballroom",
+          "name": "百乐门舞厅",
+          "tier": "LoD3-Hero",
+          "dossier": "jingan/building/paramount-ballroom.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Paramount_Ballroom.JPG",
+              "author": "Fayhoo",
+              "license": "CC BY-SA 3.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "现存转角圆形流线与竖向分隔金属玻璃饰面，白色分节塔冠；主体翼楼层高显著。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Paramount-%E7%99%BE%E6%A8%82%E9%96%80_Theatre.jpg",
+              "author": "Onedesign23",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "1994年早期街景照片，未覆盖镜面玻璃时的三层主体、细长窗、转角高耸圆柱冠塔。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "当代与历史街角照均能辨识圆弧中央体、分级银色灯塔及两侧不等长翼部。",
+          "remainingFidelityWork": "实际塔灯高度估算；缺高角度照片，侧翼屋面设备与波形立面后部尚需核对。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "changning",
+      "name": "上海市长宁区（中山公园 · 苏州河）",
+      "adcode": "310105",
+      "landmarks": [
+        {
+          "id": "cloud-nine",
+          "name": "中山公园龙之梦（长峰商城）",
+          "tier": "LoD3-Hero",
+          "dossier": "changning/building/cloud-nine.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Renaissance_Shanghai_Zhongshan_Park_Hotel_Building.jpg",
+              "author": "Roberto.anta.rodriguez",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "塔楼下部深灰玻璃翼在半高处截平。主塔天蓝色幕墙一侧上收，竖向线脚连续。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Zhongshan_Park.jpg",
+              "author": "Jucember",
+              "license": "CC BY-SA 3.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "汇川路两侧的商业综合体。龙之梦一侧为铜色分段面板，玫瑰坊一侧为弧形玻璃和浅色水平分带。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "塔楼一侧上收、灰色深玻璃附翼半高截平、红铜色弧形裙房。与模型可见的梯级高度和材质分区基本一致。",
+          "remainingFidelityWork": "未发现确认高位的公开屋顶照片。塔冠斜曲率、裙房屋面中庭及网球/游泳设施待继续核验。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "st-marys-hall",
+          "name": "圣玛利亚女中旧址钟楼与礼堂",
+          "tier": "LoD3-Hero",
+          "dossier": "changning/building/st-marys-hall.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_Hall.jpg",
+              "author": "Fayhoo",
+              "license": "CC BY-SA 3.0",
+              "viewpoint": "明显高位斜俯视（拍摄平台未证实）",
+              "observation": "方形钟楼有上下两排双拱洞，主厅双坡顶覆红瓦，附廊压低，入口另加小山花。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "实照可见红瓦屋面、附廊和钟楼，未提供相对地面高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:%E5%9C%A3%E7%8E%9B%E5%88%A9%E4%BA%9A%E5%A5%B3%E4%B8%AD4.jpg",
+              "author": "Antigng",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "山墙与长厅比例、钟楼四坡顶和檐下凸线，周围可见浅色住宅。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "开放照片 St. Mary’s Hall 从高角度可见斜屋面、较矮附廊、独立方钟楼的双拱洞及两层比例。",
+          "remainingFidelityWork": "高位照片未给相机平台或高度，不能认作无人机。模型深棕屋面可略加红陶瓦色以贴近拍摄实物。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "siyan-hall",
+          "name": "思颜堂（华东政法大学长宁校区 40 号楼）",
+          "tier": "LoD3-Hero",
+          "dossier": "changning/building/siyan-hall.json",
+          "photos": [
+            {
+              "source": "https://www.ecupl.edu.cn/_upload/article/images/e2/bc/81dba5f1419ab2c62c0f992496da/9d747ad6-e6d2-4d65-8760-e54971034cdd.png",
+              "author": "华东政法大学 40号楼图册",
+              "license": null,
+              "viewpoint": "西南高位实景（发布方未提供平台及高度）",
+              "observation": "三翼围合内院、深灰瓦、白/红砖拱券连续。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "校方图册及图像透视，版权许可未确证。仅目视辅助，排除开放照片覆盖统计。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": null,
+              "referenceImageSha256": "6c65bc883e622891bc3a01fc6022b06e56b603035b215fc8e6f4575ebed82ff5",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            },
+            {
+              "source": "https://www.ecupl.edu.cn/_upload/article/images/e2/bc/81dba5f1419ab2c62c0f992496da/e5765542-b4a3-4386-872e-e1e5fc4653fd.png",
+              "author": "华东政法大学 40号楼图册",
+              "license": null,
+              "viewpoint": "东南高位实景（发布方未提供平台及高度）",
+              "observation": "两层与三层交界、山墙窗洞、长斜屋面及邻楼中庭。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "校方图册及图像透视，版权许可未确证。仅目视辅助，排除开放照片覆盖统计。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": null,
+              "referenceImageSha256": "039020cff3da6281becb793edbd7ec4c9a7d37ca4349b41e5bc83fbbc97eed3b",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "校方高位实照证明三翼围合、中央庭院、七跨三层与四跨两层交界深灰瓦面、浅红砖券廊。现有三翼模型整体几何吻合。",
+          "remainingFidelityWork": "开放历史照片的现代状态/相机高度无充分数据；校方高位图仅目视参考。精细翼部交接瓦脊与东侧大会堂较大山墙继续核对。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "xuhui",
+      "name": "上海市徐汇区（徐汇滨江 · 西岸美术馆大道）",
+      "adcode": "310104",
+      "landmarks": [
+        {
+          "id": "long-museum-west-bund",
+          "name": "龙美术馆（西岸馆）",
+          "tier": "LoD3-Hero",
+          "dossier": "xuhui/building/long-museum-west-bund.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund_%28II%29.jpg",
+              "author": "Supanut Arunoprayote, CC BY 4.0",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "广场正面看见成对向内出挑的清水混凝土半拱、灰色竖向金属屏风及中央老煤料斗梁柱。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund.jpg",
+              "author": "Supanut Arunoprayote, CC BY 4.0",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "水平屋面、圆弧形悬挑下弦和室外贯通的煤漏斗廊；广场地面保留两列铁轨痕迹。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "两张开放照片显示清水混凝土伞形半拱、室外煤漏斗廊与铁轨，模型有成对弧形挑檐和独立廊梁。",
+          "remainingFidelityWork": "未定位可明确高度的开放高位实照。优先补低空屋面照片，核清伞拱相连的屋面缝、煤斗及通廊。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "tank-shanghai",
+          "name": "上海油罐艺术中心",
+          "tier": "LoD3-Hero",
+          "dossier": "xuhui/building/tank-shanghai.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Appearance_of_Tank_Shanghai%2CJul_2020.jpg",
+              "author": "Lcsun, CC BY-SA 4.0",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "白色罐体旁为下沉广场的长条玻璃门厅，矩形钢结构展厅出挑形成带窗洞的盒状体。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Tank_Shanghai_20210209_02.jpg",
+              "author": "Tigerzeng, CC BY-SA 4.0",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "白灰涂装工业圆罐，环状焊缝、黑色细护栏、圆形和长圆形小窗及白色圆管入口。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Floor_Plan_of_Tank_Shanghai.jpg",
+              "author": "Lcsun, CC BY-SA 4.0",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面拍摄现场导览图（非航拍或立面实景）",
+              "observation": "现场导览牌示意五个罐的位置及入口、相邻展廊连接形式，佐证第2罐相对方位，并与 OSM 匿名圆形轮廓核对。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "开放照片能辨白色储罐、环向拼缝、圆窗及矩形玻璃凸出盒，现场导览牌验证五罐位置。模型五罐形态吻合主要信息。",
+          "remainingFidelityWork": "现场导览牌不是航拍。仍需高位实照来确认屋面开口、绿地平台坡度和露天连廊。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "west-bund-museum",
+          "name": "西岸美术馆",
+          "tier": "LoD3-Hero",
+          "dossier": "xuhui/building/west-bund-museum.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Appearance_of_west_bund_museum_shanghai%2C_June_2020.jpg",
+              "author": "Lcsun, CC BY-SA 4.0",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "有细银色竖梃与横缝的浅乳白玻璃面板，大块蓝灰通透端窗，广场为灰色铺装及方形树池。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Ladder_of_West_Bund_Museum_Shanghai%2C_Jun_2020.jpg",
+              "author": "Lcsun, CC BY-SA 4.0",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "宽大露天灰石阶梯通往较低入口檐顶的层面，阶梯扶手与矮墙为独立构件。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "开放正立面及台阶照片证实乳白玻璃幕墙、细金属竖梃与大块通透端窗。模型具有三个交错体量和外置台阶。",
+          "remainingFidelityWork": "缺乏确认摄影平台/高度的开放高位图；屋面风车状布局有设计资料及 OSM 佐证，仍可补实拍确认。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "putuo",
+      "name": "上海市普陀区（苏州河 · 莫干山路 · 梦清园）",
+      "adcode": "310107",
+      "landmarks": [
+        {
+          "id": "1000-trees",
+          "name": "天安千树一期（西区）",
+          "tier": "LoD3-Hero",
+          "dossier": "putuo/building/1000-trees.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:1000_Trees_20251127_(II).jpg",
+              "author": "Supanut Arunoprayote",
+              "license": "CC BY 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "退台平台中央的浅色混凝土柱扩展为带层状纹理的圆角方形花坛，灰色石材与深框玻璃窗交替，底部有广场台阶与深色扶手。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:1000_Trees_01.jpg",
+              "author": "Codas",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "沿街入口立面为深灰石板与玻璃，外墙向上退台，邻近中远两湾城住宅有浅米色边框和多层阳台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:1000_Trees_03.jpg",
+              "author": "Codas",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "隔苏州河看北向立面呈连续起伏的梯田状，花坛柱和绿植在每级平台外缘，深灰石材与明暗玻璃形成几何组合。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://heatherwick.com/wp-content/uploads/heatherwick-1000-Trees-16466-1000x667.png",
+              "author": "Heatherwick Studio 项目页面",
+              "license": null,
+              "viewpoint": "高位斜俯视（设备及高度未知）",
+              "observation": "一期南侧转角、宽台阶、整排不同进深的玻璃单元与柱上花坛。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "项目官网实景图，无开放许可确认；只作形态交叉参考。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": null
+            },
+            {
+              "source": "https://heatherwick.com/wp-content/uploads/0298_heatherwick_studio_1000_Trees_N1964_large-750x1000.webp",
+              "author": "Heatherwick Studio 项目页面",
+              "license": null,
+              "viewpoint": "沿苏州河高位斜俯视（设备及高度未知）",
+              "observation": "山形外轮廓并非单一平面斜坡，突出的峰、分段退台、柱上树冠与自然起伏。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "项目官网实景图，无开放许可确认；只作形态交叉参考。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": null
+            }
+          ],
+          "geometryObserved": "开放街面与对岸图展示逐级平台、柱上花坛；建筑师高位项目照还展示峰与谷的非均匀退台、可通行屋顶与刊物夜景。",
+          "remainingFidelityWork": "高位官网照片许可未确认。当前阶梯形轮廓较均匀，宜按实物山形峰谷微调单元高度与花坛灯暖度，不重复艺术壁画。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "m50-creative-park",
+          "name": "M50 创意园入口历史厂房组",
+          "tier": "LoD3-Hero",
+          "dossier": "putuo/building/m50-creative-park.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:201703_M50_Creative_Park.jpg",
+              "author": "MNXANL",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "艺术园入口巷道两侧可见米灰墙、清水砖、深框工厂钢窗与外挑廊台，低矮连桥横跨巷道。照片拍摄于2017年。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "入口现场开源图显示米灰旧厂房、横巷连桥、密窗和局部红砖墙；模型保留低矮体量。",
+          "remainingFidelityWork": "现模型仅入口周围七个厂房。高位照不足，楼顶屋面、巷道、连桥端点与其余厂房需另行验证。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "yichang-fire-station",
+          "name": "宜昌路救火会大楼旧址",
+          "tier": "LoD3-Hero",
+          "dossier": "putuo/building/yichang-fire-station.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:IChang_Road_Fire_Station.jpg",
+              "author": "Legolas1024",
+              "license": "CC-BY-SA-4.0",
+              "viewpoint": "高位斜视（拍摄平台未证实）",
+              "observation": "街口看正立面，三开间车库、窗格、浅色窗间墙和方塔轴线清晰可见。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "实际高斜视开放图片清楚体现深色三道竖线窗、浅暖外墙、方收分塔和转角北侧沿河加建。",
+          "remainingFidelityWork": "斜俯视照片的相机平台和高度未提供；可从对岸高位补塔亭顶、沿河楼体与暗色腰线的正俯视对照。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "yangpu",
+      "name": "上海市杨浦区（杨树浦 · 百年工业滨江）",
+      "adcode": "310110",
+      "landmarks": [
+        {
+          "id": "yangshupu-waterworks",
+          "name": "杨树浦水厂",
+          "tier": "LoD3-Hero",
+          "dossier": "yangpu/building/yangshupu-waterworks.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks2.jpg",
+              "author": "Poiuytre",
+              "license": "CC0-1.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "灰黑砖墙、红砖八角假窗、米灰拱形门框和实木/玻璃框。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks3.jpg",
+              "author": "Poiuytre",
+              "license": "CC0-1.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "红砖横向条带、雉堞、连续高拱窗。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks4.jpg",
+              "author": "Poiuytre",
+              "license": "CC0-1.0",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "主入口两侧八角门楼、锈红砖线、黑色铁门及后方高层窗列。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:HUANGPU-RIVER_FROM_YANGPU-OFFICE_by_NIX-SUNYATA%2C_2018.jpg",
+              "author": "Nix Sunyata",
+              "license": "CC BY-SA 4.0",
+              "viewpoint": "杨浦办公楼高位",
+              "observation": "杨树浦水厂滨江矩形水池与树木，历史建筑多为红灰砖群，远方陆家嘴楼群。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源明确描述办公室视角，楼层高度未公开。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": "2018-07-10",
+              "referenceImageSha256": "6c2a41ccf95380edc1e56dd0a47e13879ab6e26eb75c1acb672371690aca51ca",
+              "referenceImageDigestScope": "本地检查图像字节（原件或缩略图），不代表全部上游版本"
+            }
+          ],
+          "geometryObserved": "三张开放街面图比对红砖装饰、灰黑砖墙、八角门楼及高拱窗；办公楼高位照片展示工业岸边的总布局。",
+          "remainingFidelityWork": "办公室高位图展示整个水厂，精模覆盖公开沿街建筑群；不将生产区当作已复原。优先补较新近地表屋顶俯拍确认。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 4,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "worldskills-museum",
+          "name": "世界技能博物馆（永安栈房西楼）",
+          "tier": "LoD3-Hero",
+          "dossier": "yangpu/building/worldskills-museum.json",
+          "photos": [
+            {
+              "source": "https://image.archiposition.com/2024/05/20240516151621youfang44.jpg",
+              "author": "田方方，有方",
+              "license": null,
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "临江航拍可见两排八跨立面、东楼架空柱廊、水箱支架和西楼屋面采光口。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://image.archiposition.com/2024/05/20240516151014youfang71.jpg",
+              "author": "田方方，有方",
+              "license": null,
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "正看西立面的四层错动挑台，可辨银色包边、实墙、细栏杆、高窗及玻璃门廊。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            },
+            {
+              "source": "https://image.archiposition.com/2024/05/20240516151621youfang44.jpg",
+              "author": "田方方 / 有方",
+              "license": null,
+              "viewpoint": "高位滨江斜俯视（设备及高度未知）",
+              "observation": "永安栈房两个量体与杨浦大桥的空间关系，临江立面层数和西楼侧边挑台，桥体位于其后。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "有方公开实景图，无开放许可确认；只作形态交叉参考。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "2026-12-31 目视查看照片",
+              "photoDate": null
+            }
+          ],
+          "geometryObserved": "公开建筑师/媒体照片显示两仓房并列、分层台阶挑台及屋顶设备廊；对应模型的外露屋面桁架与层层悬挑。",
+          "remainingFidelityWork": "现有有方照片公开发表但未确认开放许可；缺可明确拍摄高度的开放照片。具体外露屋顶桁架和水箱尺寸属估计。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "ren-ren-exhibition-hall",
+          "name": "杨浦滨江人民城市建设展示馆——人人馆",
+          "tier": "LoD3-Hero",
+          "dossier": "yangpu/building/ren-ren-exhibition-hall.json",
+          "photos": [
+            {
+              "source": "https://www.gooood.cn/en/yangpu-riverside-peoples-urban-construction-exihibition-hall-original-design-studio.htm",
+              "author": "章鱼见筑 / ZY Architectural Photography",
+              "license": "公开发表供外观观察，照片不分发",
+              "viewpoint": "地面/岸边实照（相机精确高度未知）",
+              "observation": "沿江长立面以细钢柱和双层横/纵向错叠木梁支撑，薄平顶，百叶在上层玻璃外，若干跨允许穿透视线。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "照片来源未给确切摄影高度，本次不由角度推断。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "本次目视查看缓存照片/参考图"
+            }
+          ],
+          "geometryObserved": "公开设计照片显示横向木百叶、钢柱、上下叠合木梁、平屋面及几处贯通空廊；现模型保留狭长体量和开敞结构。",
+          "remainingFidelityWork": "项目照片著作权与高位照片均待确认；屋面格窗和结构开间由建筑剖面、公开实照推断。",
+          "scope": "外观与地表形态观察，未做摄影测量或逐像素配准",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    }
+  ]
+}

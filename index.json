@@ -1,0 +1,662 @@
+{
+  "schemaVersion": "theworld.city-index/v1",
+  "id": "asia/china/shanghai/shanghai",
+  "name": "上海市",
+  "nameEn": "Shanghai, China",
+  "adcode": "310100",
+  "updatedAt": "2026-12-31T14:35:05.317Z",
+  "districts": [
+    {
+      "id": "asia/china/shanghai/shanghai/changning",
+      "name": "上海市长宁区（中山公园 · 苏州河）",
+      "nameEn": "Zhongshan Park and Suzhou Creek, Changning, Shanghai",
+      "adcode": "310105",
+      "continent": "asia",
+      "country": "china",
+      "province": "shanghai",
+      "city": "shanghai",
+      "district": "changning",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/shanghai/shanghai/changning",
+      "manifest": "manifest.json",
+      "bounds": [
+        121.408,
+        31.2174,
+        121.4176,
+        31.2281
+      ],
+      "origin": {
+        "lon": 121.4128,
+        "lat": 31.22275,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 270,
+        "buildingsMidCount": 265,
+        "landmarkCutouts": 5,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 130,
+          "dsm": 4,
+          "typology": 136
+        },
+        "buildingArchetypes": {
+          "industrial_depot": 1,
+          "academic_campus": 36,
+          "modern_curtain_tower": 54,
+          "tech_headquarters": 2,
+          "residential_balcony_tower": 142,
+          "commercial_mall": 2,
+          "jiangnan_heritage": 26,
+          "financial_gold_tower": 1,
+          "civic_arena_hub": 1
+        },
+        "maxBuildingHeightM": 180,
+        "elevationRangeM": [
+          2.971,
+          4.459
+        ],
+        "bytes": {
+          "terrainLow": 376620,
+          "terrainMid": 1449840,
+          "water": 8688,
+          "roads": 82064,
+          "buildingsLow": 448548,
+          "buildingsMid": 1215784
+        },
+        "triangles": {
+          "terrainLow": 8142,
+          "terrainMid": 37116,
+          "water": 163,
+          "roads": 788,
+          "buildingsLow": 4776,
+          "buildingsMid": 16107
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/hongkou",
+      "name": "上海市虹口区（北外滩 · 苏州河口）",
+      "nameEn": "Hongkou, Shanghai (North Bund · Suzhou Creek)",
+      "adcode": "310109",
+      "continent": "asia",
+      "country": "china",
+      "province": "shanghai",
+      "city": "shanghai",
+      "district": "hongkou",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/shanghai/shanghai/hongkou",
+      "manifest": "manifest.json",
+      "bounds": [
+        121.4795,
+        31.2445,
+        121.4955,
+        31.2518
+      ],
+      "origin": {
+        "lon": 121.4875,
+        "lat": 31.24815,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 280,
+        "buildingsMidCount": 277,
+        "landmarkCutouts": 3,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 60,
+          "dsm": 31,
+          "typology": 189
+        },
+        "buildingArchetypes": {
+          "modern_curtain_tower": 95,
+          "residential_balcony_tower": 121,
+          "academic_campus": 33,
+          "jiangnan_heritage": 18,
+          "tech_headquarters": 1,
+          "industrial_depot": 5,
+          "civic_arena_hub": 1,
+          "financial_gold_tower": 1,
+          "commercial_mall": 2
+        },
+        "maxBuildingHeightM": 320,
+        "elevationRangeM": [
+          2.323,
+          3.867
+        ],
+        "bytes": {
+          "terrainLow": 305212,
+          "terrainMid": 1182960,
+          "water": 6008,
+          "roads": 159268,
+          "buildingsLow": 440624,
+          "buildingsMid": 1244176
+        },
+        "triangles": {
+          "terrainLow": 6540,
+          "terrainMid": 29928,
+          "water": 108,
+          "roads": 1560,
+          "buildingsLow": 4666,
+          "buildingsMid": 16404
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/huangpu",
+      "name": "上海市黄浦区（外滩 · 苏州河口）",
+      "nameEn": "Huangpu, Shanghai (The Bund and Suzhou Creek)",
+      "adcode": "310101",
+      "continent": "asia",
+      "country": "china",
+      "province": "shanghai",
+      "city": "shanghai",
+      "district": "huangpu",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/shanghai/shanghai/huangpu",
+      "manifest": "manifest.json",
+      "bounds": [
+        121.483,
+        31.234,
+        121.49,
+        31.246
+      ],
+      "origin": {
+        "lon": 121.4865,
+        "lat": 31.24,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 228,
+        "buildingsMidCount": 216,
+        "landmarkCutouts": 12,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 164,
+          "dsm": 27,
+          "typology": 37
+        },
+        "buildingArchetypes": {
+          "modern_curtain_tower": 112,
+          "residential_balcony_tower": 68,
+          "industrial_depot": 3,
+          "financial_gold_tower": 6,
+          "academic_campus": 22,
+          "tech_headquarters": 1,
+          "commercial_mall": 2,
+          "jiangnan_heritage": 2
+        },
+        "maxBuildingHeightM": 198.9,
+        "elevationRangeM": [
+          3.06,
+          4.088
+        ],
+        "bytes": {
+          "terrainLow": 234608,
+          "terrainMid": 886612,
+          "water": 4944,
+          "roads": 97852,
+          "buildingsLow": 326160,
+          "buildingsMid": 941284
+        },
+        "triangles": {
+          "terrainLow": 4884,
+          "terrainMid": 22004,
+          "water": 81,
+          "roads": 946,
+          "buildingsLow": 3414,
+          "buildingsMid": 12243
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/jingan",
+      "name": "上海市静安区（静安寺 · 南京西路）",
+      "nameEn": "Jing'an District, Shanghai (Jing'an Temple · West Nanjing Road)",
+      "adcode": "310106",
+      "continent": "asia",
+      "country": "china",
+      "province": "shanghai",
+      "city": "shanghai",
+      "district": "jingan",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/shanghai/shanghai/jingan",
+      "manifest": "manifest.json",
+      "bounds": [
+        121.436,
+        31.2215,
+        121.45,
+        31.228
+      ],
+      "origin": {
+        "lon": 121.443,
+        "lat": 31.22475,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 207,
+        "buildingsMidCount": 184,
+        "landmarkCutouts": 23,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 8,
+          "dsm": 10,
+          "typology": 189
+        },
+        "buildingArchetypes": {
+          "modern_curtain_tower": 75,
+          "residential_balcony_tower": 77,
+          "jiangnan_heritage": 9,
+          "commercial_mall": 5,
+          "academic_campus": 17,
+          "industrial_depot": 1
+        },
+        "maxBuildingHeightM": 270.5,
+        "elevationRangeM": [
+          2.784,
+          4.579
+        ],
+        "bytes": {
+          "terrainLow": 296328,
+          "terrainMid": 1351492,
+          "water": 2676,
+          "roads": 106068,
+          "buildingsLow": 306692,
+          "buildingsMid": 820956
+        },
+        "triangles": {
+          "terrainLow": 7324,
+          "terrainMid": 36836,
+          "water": 29,
+          "roads": 1028,
+          "buildingsLow": 3222,
+          "buildingsMid": 10679
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/pudong",
+      "name": "上海市浦东新区（陆家嘴 · 黄浦江岸）",
+      "nameEn": "Pudong Lujiazui, Shanghai (Huangpu Riverfront)",
+      "adcode": "310115",
+      "continent": "asia",
+      "country": "china",
+      "province": "shanghai",
+      "city": "shanghai",
+      "district": "pudong",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/shanghai/shanghai/pudong",
+      "manifest": "manifest.json",
+      "bounds": [
+        121.488,
+        31.233,
+        121.508,
+        31.2488
+      ],
+      "origin": {
+        "lon": 121.505,
+        "lat": 31.239,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 290,
+        "buildingsMidCount": 283,
+        "landmarkCutouts": 7,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 79,
+          "dsm": 13,
+          "typology": 198
+        },
+        "buildingArchetypes": {
+          "civic_arena_hub": 5,
+          "modern_curtain_tower": 114,
+          "commercial_mall": 7,
+          "residential_balcony_tower": 116,
+          "financial_gold_tower": 1,
+          "tech_headquarters": 2,
+          "academic_campus": 25,
+          "jiangnan_heritage": 9,
+          "industrial_depot": 4
+        },
+        "maxBuildingHeightM": 632,
+        "elevationRangeM": [
+          2.238,
+          3.89
+        ],
+        "bytes": {
+          "terrainLow": 316504,
+          "terrainMid": 1083584,
+          "water": 11284,
+          "roads": 494880,
+          "buildingsLow": 590660,
+          "buildingsMid": 1800428
+        },
+        "triangles": {
+          "terrainLow": 6322,
+          "terrainMid": 26600,
+          "water": 222,
+          "roads": 4916,
+          "buildingsLow": 6711,
+          "buildingsMid": 24995
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/putuo",
+      "name": "上海市普陀区（苏州河 · 莫干山路 · 梦清园）",
+      "nameEn": "Putuo, Shanghai (Suzhou Creek · M50 Arts District · Mengqing Garden)",
+      "adcode": "310107",
+      "continent": "asia",
+      "country": "china",
+      "province": "shanghai",
+      "city": "shanghai",
+      "district": "putuo",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/shanghai/shanghai/putuo",
+      "manifest": "manifest.json",
+      "bounds": [
+        121.43,
+        31.246,
+        121.447,
+        31.256
+      ],
+      "origin": {
+        "lon": 121.4385,
+        "lat": 31.251,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 235,
+        "buildingsMidCount": 225,
+        "landmarkCutouts": 10,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 51,
+          "dsm": 19,
+          "typology": 165
+        },
+        "buildingArchetypes": {
+          "residential_balcony_tower": 139,
+          "modern_curtain_tower": 57,
+          "academic_campus": 14,
+          "jiangnan_heritage": 3,
+          "industrial_depot": 2,
+          "commercial_mall": 8,
+          "civic_arena_hub": 1,
+          "tech_headquarters": 1
+        },
+        "maxBuildingHeightM": 108.8,
+        "elevationRangeM": [
+          2.246,
+          3.965
+        ],
+        "bytes": {
+          "terrainLow": 468272,
+          "terrainMid": 1566088,
+          "water": 15196,
+          "roads": 169248,
+          "buildingsLow": 503916,
+          "buildingsMid": 1439128
+        },
+        "triangles": {
+          "terrainLow": 9062,
+          "terrainMid": 37446,
+          "water": 308,
+          "roads": 1660,
+          "buildingsLow": 5485,
+          "buildingsMid": 19456
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/xuhui",
+      "name": "上海市徐汇区（徐汇滨江 · 西岸美术馆大道）",
+      "nameEn": "Xuhui District, Shanghai (West Bund Art Corridor)",
+      "adcode": "310104",
+      "continent": "asia",
+      "country": "china",
+      "province": "shanghai",
+      "city": "shanghai",
+      "district": "xuhui",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/shanghai/shanghai/xuhui",
+      "manifest": "manifest.json",
+      "bounds": [
+        121.452,
+        31.164,
+        121.471,
+        31.188
+      ],
+      "origin": {
+        "lon": 121.4615,
+        "lat": 31.176,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 287,
+        "buildingsMidCount": 276,
+        "landmarkCutouts": 11,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 6,
+          "dsm": 31,
+          "typology": 250
+        },
+        "buildingArchetypes": {
+          "modern_curtain_tower": 77,
+          "academic_campus": 34,
+          "residential_balcony_tower": 134,
+          "jiangnan_heritage": 15,
+          "industrial_depot": 4,
+          "commercial_mall": 3,
+          "financial_gold_tower": 5,
+          "civic_arena_hub": 3,
+          "tech_headquarters": 1
+        },
+        "maxBuildingHeightM": 279,
+        "elevationRangeM": [
+          2.677,
+          4.318
+        ],
+        "bytes": {
+          "terrainLow": 526740,
+          "terrainMid": 1411396,
+          "water": 31332,
+          "roads": 195056,
+          "buildingsLow": 584588,
+          "buildingsMid": 1553156
+        },
+        "triangles": {
+          "terrainLow": 9058,
+          "terrainMid": 31372,
+          "water": 669,
+          "roads": 1918,
+          "buildingsLow": 6341,
+          "buildingsMid": 20843
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/yangpu",
+      "name": "上海市杨浦区（杨树浦 · 百年工业滨江）",
+      "nameEn": "Yangpu District, Shanghai (Yangshupu Industrial Riverfront)",
+      "adcode": "310110",
+      "continent": "asia",
+      "country": "china",
+      "province": "shanghai",
+      "city": "shanghai",
+      "district": "yangpu",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/shanghai/shanghai/yangpu",
+      "manifest": "manifest.json",
+      "bounds": [
+        121.513,
+        31.2488,
+        121.539,
+        31.263
+      ],
+      "origin": {
+        "lon": 121.526,
+        "lat": 31.2559,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 215,
+        "buildingsMidCount": 206,
+        "landmarkCutouts": 9,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 12,
+          "dsm": 2,
+          "typology": 200,
+          "reference": 1
+        },
+        "buildingArchetypes": {
+          "academic_campus": 15,
+          "civic_arena_hub": 1,
+          "residential_balcony_tower": 130,
+          "modern_curtain_tower": 43,
+          "tech_headquarters": 2,
+          "jiangnan_heritage": 2,
+          "commercial_mall": 5,
+          "industrial_depot": 7,
+          "financial_gold_tower": 1
+        },
+        "maxBuildingHeightM": 161.4,
+        "elevationRangeM": [
+          2.616,
+          5.071
+        ],
+        "bytes": {
+          "terrainLow": 313708,
+          "terrainMid": 1165492,
+          "water": 8440,
+          "roads": 152652,
+          "buildingsLow": 336452,
+          "buildingsMid": 1082072
+        },
+        "triangles": {
+          "terrainLow": 6574,
+          "terrainMid": 29298,
+          "water": 162,
+          "roads": 1494,
+          "buildingsLow": 3557,
+          "buildingsMid": 14272
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    }
+  ]
+}

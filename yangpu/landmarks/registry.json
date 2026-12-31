@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/shanghai/shanghai/yangpu",
+  "landmarks": [
+    {
+      "id": "yangshupu-waterworks",
+      "name": "杨树浦水厂 · 历史沿街建筑群",
+      "nameEn": "Yangshupu Waterworks – historic streetfront",
+      "category": "civic",
+      "file": "landmarks/yangshupu-waterworks.glb",
+      "lon": 121.52298,
+      "lat": 31.2545,
+      "baseAltM": 3.902,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        481725192,
+        481725193,
+        481725194,
+        481725195,
+        481725196,
+        481725197,
+        481725198
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 15.95,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_yangpu_waterworks.py",
+      "license": "CC-BY-4.0",
+      "description": "深灰清水砖墙、红砖带、拱窗、八角形装饰及雉堞组成的英式城堡风格沿街历史建筑。",
+      "descriptionEn": "Gothic Revival industrial streetfront, recessed arched windows, red masonry bands, octagonal clerestory motifs and twin entrance turrets.",
+      "stats": {
+        "sha256": "bbff1cc893087ef5d412f1c5477d645f23fb6db7f3a2513254226ae10fc9a254",
+        "bytes": 6676428,
+        "vertices": 175490,
+        "triangles": 87418,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_concrete_architectural",
+          "mat_concrete_architectural",
+          "mat_roof_clay_tile_jiangnan",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_stone_granite_plaza",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "focusDistanceM": 310,
+      "focusYawDeg": 170,
+      "focusPitchDeg": 17
+    },
+    {
+      "id": "ren-ren-exhibition-hall",
+      "name": "人人馆 · 杨浦滨江人民城市建设展示馆",
+      "nameEn": "Ren Ren Exhibition Hall",
+      "category": "civic",
+      "file": "landmarks/ren-ren-exhibition-hall.glb",
+      "lon": 121.5331455,
+      "lat": 31.2553965,
+      "baseAltM": 4.024,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        481557069
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 8.35,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_yangpu_renren.py",
+      "license": "CC-BY-4.0",
+      "description": "纵横错叠的木梁、细钢柱与水平百叶构成通透的两层滨江展馆。",
+      "descriptionEn": "A two-story waterfront pavilion with staggered wood beams, narrow steel columns and horizontal louvres.",
+      "stats": {
+        "sha256": "0b62d5f7564234e8c0079fe76b65ad3c993eee918a692b9db37afaae85545963",
+        "bytes": 2041964,
+        "vertices": 53400,
+        "triangles": 26700,
+        "primitives": 9,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_concrete_architectural",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_stone_granite_plaza",
+          "mat_concrete_architectural",
+          "mat_foliage_canopy_lush",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "focusDistanceM": 125,
+      "focusYawDeg": 17,
+      "focusPitchDeg": 17
+    },
+    {
+      "id": "worldskills-museum",
+      "name": "世界技能博物馆（永安栈房）",
+      "nameEn": "WorldSkills Museum (Wing On Warehouses)",
+      "category": "civic",
+      "file": "landmarks/worldskills-museum.glb",
+      "lon": 121.5373098,
+      "lat": 31.2579078,
+      "baseAltM": 4.548,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 20,
+      "replacesOsmIds": [
+        1208662450
+      ],
+      "heightM": 26,
+      "floors": 4,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_yangpu_worldskills.py",
+      "license": "CC-BY-4.0",
+      "description": "原永安栈房，西楼经修缮改为博物馆。沿江两栋仓库以水箱桁架相连，西端为多层错动观景平台。",
+      "descriptionEn": "Twin riverside warehouses with a restored overhead tank and stepped western terraces. The museum occupies the west wing.",
+      "stats": {
+        "sha256": "e0e1e8fbc68ec9d8ee52f814a570be82cb8878976984645c6bbf60a7e4d022a9",
+        "bytes": 3989384,
+        "vertices": 81751,
+        "triangles": 40892,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_foliage_canopy_lush",
+          "mat_led_accent_primary",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "focusDistanceM": 225,
+      "focusYawDeg": 28,
+      "focusPitchDeg": 18
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sourceSHA256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "snapshotUTC": "2026-12-30T21:21:26Z",
+      "notes": "完整 OSM 建筑、多边形、路网、黄浦江水域与航道 WGS84 位置，采用连续滨江范围截取。"
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "程序化建筑资产；基于公开外观照片、设计师资料与 OSM 轮廓独立制作。"
+    }
+  ]
+}

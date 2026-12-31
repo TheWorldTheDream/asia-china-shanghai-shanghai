@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310110-yangshupu-waterworks",
+  "slug": "yangshupu-waterworks",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/yangpu",
+  "adcode": "310110",
+  "name": "杨树浦水厂 · 历史沿街建筑群",
+  "nameEn": "Yangshupu Waterworks – historic streetfront",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.52298,
+    "lat": 31.2545,
+    "baseAltM": 3.902,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      481725192,
+      481725193,
+      481725194,
+      481725195,
+      481725196,
+      481725197,
+      481725198
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "杨树浦水厂",
+    "architect": "J. W. Hart（英国工程师）",
+    "architecturalStyle": "英国哥特复兴城堡式工业建筑",
+    "completed": 1883,
+    "heightM": 15.95,
+    "heightBasis": "模型可见最高檐墙约15.95米，精确历史建筑标高未检得，按 OSM 轮廓和照片中窗洞、门洞及城垛比例估算；非实测建筑高程。",
+    "floors": 2,
+    "structuralSystem": "清水砖承重墙、红砖腰线和压顶雉堞，窗框与部分凸线水泥粉饰；只建公众可见建筑外壳。",
+    "keyFeaturesVerified": [
+      "1881年始建、1883年供水，英式哥特城堡风格，立面深灰/锈红清水砖与水平红砖带。J. W. Hart 设计，旅游主管部门明确记载。",
+      "Poiuytre CC0 实拍证实双八角形门楼、成列拱窗、米色凸线、雉堞、圆形或八角形假窗和深色铁门。",
+      "上海市七批全国文保单位保护范围图 G7-06 确认道路一侧历史建筑组成；以真实 OSM 多个建筑轮廓决定位置与平面形态，门楼单独按外观近似。",
+      "沿街外观用真实开洞及分段砖拱，窗玻璃后退0.48m，外露框架、铁门栏杆、檐墙砖垛均有独立三维构件。",
+      "未建水厂内部生产设备；屋面、分窗数量和精确高度是照片与轮廓约束的可视化估算。"
+    ],
+    "materials": [
+      "mat_concrete_architectural（深灰砖、锈红条带、米色凸线三种色因子）",
+      "mat_glass_clear_structural（退后拱窗玻璃）",
+      "mat_roof_clay_tile_jiangnan（深色屋面近似）",
+      "mat_metal_anodized_silver（门与窗框）",
+      "mat_stone_granite_plaza"
+    ],
+    "nightLighting": {
+      "signature": "街面门楼与拱窗可控暖光，夜景强调红砖与城垛轮廓。历史建筑具体夜间灯位未查得，模型采用克制景观照明示意。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.meet-in-shanghai.net/en/national-key-cultural-relics-protection-unit/yangshupu-waterworks-780707/",
+      "https://www.meet-in-shanghai.net/en/news/shanghai-water-technology-museum-gets-a-fresh-upgrade-right-in-this-water-plant-with-a-history-of-over-140-years-640712/",
+      "https://whlyj.sh.gov.cn/gqfc/20220321/65f8e3ccf8584dfb933a644925f88e8b.html",
+      "https://whlyj.sh.gov.cn/cmsres/1a/1a4769b5ccca4fe69f258cb217a463aa/d6ef3920b48ce0de4be34a048c978fd5.pdf#page=8",
+      "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks2.jpg",
+      "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks3.jpg",
+      "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks4.jpg",
+      "https://commons.wikimedia.org/wiki/Category:Yangshupu_Waterworks"
+    ],
+    "photoReferences": [
+      {
+        "title": "YangshupuWaterworks2.jpg",
+        "author": "Poiuytre",
+        "license": "CC0-1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks2.jpg",
+        "observation": "灰黑砖墙、红砖八角假窗、米灰拱形门框和实木/玻璃框。"
+      },
+      {
+        "title": "YangshupuWaterworks3.jpg",
+        "author": "Poiuytre",
+        "license": "CC0-1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks3.jpg",
+        "observation": "红砖横向条带、雉堞、连续高拱窗。"
+      },
+      {
+        "title": "YangshupuWaterworks4.jpg",
+        "author": "Poiuytre",
+        "license": "CC0-1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks4.jpg",
+        "observation": "主入口两侧八角门楼、锈红砖线、黑色铁门及后方高层窗列。"
+      }
+    ],
+    "modelAssumptions": [
+      "模型覆盖公开可见的沿杨树浦路历史建筑群，不建造正在运营的生产空间。",
+      "精确高度、建筑间细节、夜间实际灯光布置未获测量资料，采用公开外观照片约束的合理可视化估算。",
+      "采用透明玻璃窗洞/暗色清水砖的独立原创建模，未嵌入照片。"
+    ],
+    "architecturalHeightM": 15.95,
+    "structuralHeightM": 15.399999999999999,
+    "heightNote": "模型可见最高檐墙约15.95米，精确历史建筑标高未检得，按 OSM 轮廓和照片中窗洞、门洞及城垛比例估算；非实测建筑高程。",
+    "floorsNote": "主要临街建筑为高大厂房及多层体量；门楼与厂房各自高度依目视比例建模。上海自来水科技馆据官方报道为地上两层及地下一层。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/yangshupu-waterworks.glb",
+    "regionPath": "asia/china/shanghai/shanghai/yangpu/landmarks/yangshupu-waterworks.glb",
+    "sha256": "bbff1cc893087ef5d412f1c5477d645f23fb6db7f3a2513254226ae10fc9a254",
+    "bytes": 6676428,
+    "vertices": 175490,
+    "triangles": 87418,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_yangpu_waterworks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

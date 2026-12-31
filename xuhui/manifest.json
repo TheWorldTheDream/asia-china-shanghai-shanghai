@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-55fee142a57a",
+  "id": "asia/china/shanghai/shanghai/xuhui",
+  "adcode": "310104",
+  "name": "上海市徐汇区（徐汇滨江 · 西岸美术馆大道）",
+  "nameEn": "Xuhui District, Shanghai (West Bund Art Corridor)",
+  "description": "沿黄浦江走过工业遗存改造的当代美术馆，从龙美术馆、龙腾大道至西岸美术馆与油罐艺术中心。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 121.4615,
+    "lat": 31.176,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.452,
+    31.164,
+    121.471,
+    31.188
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "黄浦江上空 · 油罐艺术中心与西岸美术馆",
+      "lon": 121.4636,
+      "lat": 31.1678,
+      "altM": 125,
+      "headingDeg": 272,
+      "pitchDeg": -11,
+      "distanceM": 460
+    },
+    "drone": {
+      "name": "西岸美术馆和油罐艺术中心上空",
+      "lon": 121.461,
+      "lat": 31.1655,
+      "altM": 54,
+      "headingDeg": 315,
+      "pitchDeg": -10,
+      "endLon": 121.4613,
+      "endLat": 31.1702,
+      "endAltM": 84
+    },
+    "drive": {
+      "name": "龙腾大道 · 滨江向北",
+      "lon": 121.4583131,
+      "lat": 31.1727988,
+      "altM": 3.9,
+      "headingDeg": 341,
+      "pitchDeg": -3,
+      "endLon": 121.4578098,
+      "endLat": 31.1741741,
+      "endAltM": 3.9
+    },
+    "walk": {
+      "name": "龙腾大道 · 从油罐艺术中心往西岸美术馆",
+      "lon": 121.458205,
+      "lat": 31.16745,
+      "altM": 3.42,
+      "headingDeg": 8,
+      "pitchDeg": 4,
+      "endLon": 121.45828,
+      "endLat": 31.16825,
+      "endAltM": 3.5
+    },
+    "cruise": {
+      "name": "黄浦江 · 西岸艺术之旅",
+      "lon": 121.4632,
+      "lat": 31.1696,
+      "altM": 0,
+      "headingDeg": 274,
+      "pitchDeg": 6,
+      "endLon": 121.4622,
+      "endLat": 31.1718,
+      "endAltM": 0
+    },
+    "rafting": {
+      "name": "黄浦江 · 沿西岸顺流",
+      "lon": 121.461,
+      "lat": 31.1791,
+      "altM": 0,
+      "headingDeg": 7,
+      "pitchDeg": 3,
+      "endLon": 121.46116,
+      "endLat": 31.1825,
+      "endAltM": 0
+    }
+  },
+  "stats": {
+    "buildingsCount": 287,
+    "buildingsMidCount": 276,
+    "landmarkCutouts": 11,
+    "landmarksCount": 3,
+    "heightSources": {
+      "osm": 6,
+      "dsm": 31,
+      "typology": 250
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 77,
+      "academic_campus": 34,
+      "residential_balcony_tower": 134,
+      "jiangnan_heritage": 15,
+      "industrial_depot": 4,
+      "commercial_mall": 3,
+      "financial_gold_tower": 5,
+      "civic_arena_hub": 3,
+      "tech_headquarters": 1
+    },
+    "maxBuildingHeightM": 279.0,
+    "elevationRangeM": [
+      2.677,
+      4.318
+    ],
+    "bytes": {
+      "terrainLow": 526740,
+      "terrainMid": 1411396,
+      "water": 31332,
+      "roads": 195056,
+      "buildingsLow": 584588,
+      "buildingsMid": 1553156
+    },
+    "triangles": {
+      "terrainLow": 9058,
+      "terrainMid": 31372,
+      "water": 669,
+      "roads": 1918,
+      "buildingsLow": 6341,
+      "buildingsMid": 20843
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. Derived geographic database under ODbL 1.0. Full continuous rectangular extract including river banks; no downsampling of valid building footprints."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original geometry, parameterized architectural modeling and evidence from referenced photos (no photo texture redistribution)."
+    }
+  ],
+  "waterLevelM": 0,
+  "lighting": {
+    "glassGain": 0.095,
+    "facadeGain": 0.52,
+    "roadGain": 0.16
+  },
+  "maxShipOffsetM": 35
+}

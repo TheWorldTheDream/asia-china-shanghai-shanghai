@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        2.120801934,
+        0.545394447,
+        2.12125572,
+        0.545642284,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.8524029742,
+      -0.5228854267,
+      0.0,
+      0.0,
+      0.2713050068,
+      -0.4422789064,
+      0.8548584458,
+      0.0,
+      -0.4469930232,
+      0.7286838817,
+      0.5188612895,
+      0.0,
+      -2853555.2971,
+      4651839.3859,
+      3290180.405,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            2.120801934,
+            0.545394447,
+            2.12125572,
+            0.545642284,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120801934,
+            0.545394447,
+            2.12125572,
+            0.545642284,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120801934,
+            0.545394447,
+            2.12125572,
+            0.545642284,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120801934,
+            0.545394447,
+            2.12125572,
+            0.545642284,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                2.120801934,
+                0.545394447,
+                2.12125572,
+                0.545642284,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120955174,
+                0.545472987,
+                2.120997062,
+                0.545514875,
+                -20.0,
+                49.852000000000004
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -287.65,
+              -155.223,
+              3.902,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/yangshupu-waterworks.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.121132595,
+                0.545488634,
+                2.121174483,
+                0.545530522,
+                -20.0,
+                42.373999999999995
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              680.597,
+              -55.825,
+              4.024,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/ren-ren-exhibition-hall.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.121205276,
+                0.545532464,
+                2.121247164,
+                0.545574352,
+                -20.0,
+                60.548
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              1077.24,
+              222.613,
+              4.548,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/worldskills-museum.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

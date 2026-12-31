@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        2.120214948,
+        0.545319398,
+        2.120496501,
+        0.545458532,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.8527541356,
+      -0.5223125351,
+      0.0,
+      0.0,
+      0.2709473576,
+      -0.4423625017,
+      0.8549286207,
+      0.0,
+      -0.4465399352,
+      0.7290439169,
+      0.518745654,
+      0.0,
+      -2850661.6849,
+      4654135.9392,
+      3289445.8189,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            2.120214948,
+            0.545319398,
+            2.120496501,
+            0.545458532,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120214948,
+            0.545319398,
+            2.120496501,
+            0.545458532,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120214948,
+            0.545319398,
+            2.120496501,
+            0.545458532,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120214948,
+            0.545319398,
+            2.120496501,
+            0.545458532,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                2.120214948,
+                0.545319398,
+                2.120496501,
+                0.545458532,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120300897,
+                0.545330237,
+                2.120342785,
+                0.545372125,
+                -20.0,
+                109.74000000000001
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -191.208,
+              -202.788,
+              3.04,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/broadway-mansions.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120214948,
+                0.54533287,
+                2.120256836,
+                0.545374758,
+                -20.0,
+                84.6
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -660.296,
+              -186.057,
+              3.44,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/shanghai-general-post-office.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120442787,
+                0.545416644,
+                2.120484675,
+                0.545458532,
+                -20.0,
+                351.85
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              583.196,
+              346.126,
+              2.35,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/white-magnolia-plaza.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

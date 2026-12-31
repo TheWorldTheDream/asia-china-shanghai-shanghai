@@ -1,0 +1,131 @@
+{
+  "usage": "照片仅用于目视考证，未复制到模型或仓库。其余建筑的材质由 OSM 标签和程序规则推断。",
+  "photos": {
+    "mall": {
+      "title": "File:Cloud Nine entrance, Shanghai.JPG",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Jpbowen",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cloud_Nine_entrance%2C_Shanghai.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Cloud_Nine_entrance%2C_Shanghai.JPG/960px-Cloud_Nine_entrance%2C_Shanghai.JPG",
+      "observation": "弧形玻璃入口两侧有红铜色墙板，顶边高于玻璃面，幕墙前有短挑檐与拉杆。"
+    },
+    "hotel": {
+      "title": "File:Renaissance Shanghai Zhongshan Park Hotel Building.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Roberto.anta.rodriguez",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Renaissance_Shanghai_Zhongshan_Park_Hotel_Building.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Renaissance_Shanghai_Zhongshan_Park_Hotel_Building.jpg/960px-Renaissance_Shanghai_Zhongshan_Park_Hotel_Building.jpg",
+      "observation": "塔楼下部深灰玻璃翼在半高处截平。主塔天蓝色幕墙一侧上收，竖向线脚连续。"
+    },
+    "street": {
+      "title": "File:Zhongshan Park.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Jucember",
+      "license": "CC BY-SA 3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Zhongshan_Park.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Zhongshan_Park.jpg/960px-Zhongshan_Park.jpg",
+      "observation": "汇川路两侧的商业综合体。龙之梦一侧为铜色分段面板，玫瑰坊一侧为弧形玻璃和浅色水平分带。"
+    },
+    "mary": {
+      "title": "File:St. Mary's Hall.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Fayhoo",
+      "license": "CC BY-SA 3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_Hall.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/St._Mary%27s_Hall.jpg/960px-St._Mary%27s_Hall.jpg",
+      "observation": "方形钟楼有上下两排双拱洞，主厅双坡顶覆红瓦，附廊压低，入口另加小山花。"
+    },
+    "maryEnd": {
+      "title": "File:圣玛利亚女中4.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Antigng",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%9C%A3%E7%8E%9B%E5%88%A9%E4%BA%9A%E5%A5%B3%E4%B8%AD4.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/%E5%9C%A3%E7%8E%9B%E5%88%A9%E4%BA%9A%E5%A5%B3%E4%B8%AD4.jpg/960px-%E5%9C%A3%E7%8E%9B%E5%88%A9%E4%BA%9A%E5%A5%B3%E4%B8%AD4.jpg",
+      "observation": "山墙与长厅比例、钟楼四坡顶和檐下凸线，周围可见浅色住宅。"
+    },
+    "raffles": {
+      "title": "File:Raffles City Changning (20170910115907).jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Raffles_City_Changning_%2820170910115907%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Raffles_City_Changning_%2820170910115907%29.jpg/960px-Raffles_City_Changning_%2820170910115907%29.jpg",
+      "observation": "商场采用水平深灰条带和红色顶层围护，转角作圆弧过渡。"
+    },
+    "campus": {
+      "title": "File:St Johns College Shanghai.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Frank L. Norris, China (1908)",
+      "license": "Public domain (US)",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:St_Johns_College_Shanghai.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/St_Johns_College_Shanghai.jpg/960px-St_Johns_College_Shanghai.jpg",
+      "observation": "从东南侧核对低区四跨券廊及东侧高窗，原屋角起翘。"
+    }
+  },
+  "landmarkViews": {
+    "cloud-nine": [
+      "mall",
+      "hotel",
+      "street"
+    ],
+    "st-marys-hall": [
+      "mary",
+      "maryEnd"
+    ],
+    "siyan-hall": [
+      "campus"
+    ]
+  },
+  "overrides": {
+    "391379703": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "reference": "street"
+    },
+    "765274908": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "reference": "raffles"
+    },
+    "392041048": {
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_gold",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "reference": "street",
+      "note": "用暖色商务楼材质近似沿街楼翼的浅暖色分带，分类只指外观，不指用途。"
+    },
+    "391062051": {
+      "archetype": "tech_headquarters",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_concrete_architectural",
+      "reference": "street",
+      "note": "以联通大厦名称和商圈类型推断，深色玻璃为本区商务楼配色近似。"
+    },
+    "494666670": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "reference": "campus",
+      "note": "同校园的教学楼采用校舍材质，不等同于单体测绘。"
+    },
+    "494666673": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "reference": "campus",
+      "note": "同校园的教学楼采用校舍材质，不等同于单体测绘。"
+    },
+    "494666675": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "reference": "campus",
+      "note": "同校园的教学楼采用校舍材质，不等同于单体测绘。"
+    }
+  }
+}

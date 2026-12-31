@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/shanghai/shanghai/putuo",
+  "adcode": "310107",
+  "name": "上海市普陀区（苏州河 · 莫干山路 · 梦清园）",
+  "nameEn": "Putuo, Shanghai (Suzhou Creek · M50 Arts District · Mengqing Garden)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 235
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-310107-1000-trees",
+      "slug": "1000-trees",
+      "tier": "LoD3-Hero",
+      "name": "天安千树一期",
+      "nameEn": "Tian An 1000 Trees Phase I",
+      "lon": 121.44089,
+      "lat": 31.2508705,
+      "heightM": 60,
+      "triangles": 135319,
+      "bytes": 7818040,
+      "sha256": "c05ebf31c5e4f52f3b25817da1d21dded759da7df895a246006f500d9be71b0d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/1000-trees.json",
+      "glbFile": "landmarks/1000-trees.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310107-m50-creative-park",
+      "slug": "m50-creative-park",
+      "tier": "LoD3-Hero",
+      "name": "M50 创意园入口厂房组",
+      "nameEn": "M50 Creative Park Historic Entry Buildings",
+      "lon": 121.4444,
+      "lat": 31.24995,
+      "heightM": 16.2,
+      "triangles": 38368,
+      "bytes": 3438756,
+      "sha256": "2f9a1802138da1442aac9bb67592329612aaa595f1913af97f8e91c08988524f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/m50-creative-park.json",
+      "glbFile": "landmarks/m50-creative-park.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310107-yichang-fire-station",
+      "slug": "yichang-fire-station",
+      "tier": "LoD3-Hero",
+      "name": "宜昌路救火会大楼旧址",
+      "nameEn": "Former Yichang Road Fire Station",
+      "lon": 121.4327975,
+      "lat": 31.2492205,
+      "heightM": 42,
+      "triangles": 32746,
+      "bytes": 2453644,
+      "sha256": "0ae9c9b7b6c2ea44a12dad6b30b81647542e8e3b78dc5a3f73605c220a1a74b7",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/yichang-fire-station.json",
+      "glbFile": "landmarks/yichang-fire-station.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-310107-osm-dsm-urban-buildings",
+      "buildingsCount": 235,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

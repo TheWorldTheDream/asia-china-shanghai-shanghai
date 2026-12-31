@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        2.118969338,
+        0.544836289,
+        2.11913689,
+        0.545049703,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.8534343813,
+      -0.5212003039,
+      0.0,
+      0.0,
+      0.2701728303,
+      -0.4423918799,
+      0.8551585037,
+      0.0,
+      -0.445708872,
+      0.7298216685,
+      0.5183666015,
+      0.0,
+      -2845352.5187,
+      4659094.8779,
+      3287037.856,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            2.118969338,
+            0.544836289,
+            2.11913689,
+            0.545049703,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.118969338,
+            0.544836289,
+            2.11913689,
+            0.545049703,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.118969338,
+            0.544836289,
+            2.11913689,
+            0.545049703,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.118969338,
+            0.544836289,
+            2.11913689,
+            0.545049703,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                2.118969338,
+                0.544836289,
+                2.11913689,
+                0.545049703,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.11901771,
+                0.544888722,
+                2.119059598,
+                0.54493061,
+                -20.0,
+                271.28
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -78.941,
+              -191.356,
+              3.28,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/cloud-nine.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.118982849,
+                0.544836289,
+                2.119024737,
+                0.544878177,
+                -20.0,
+                53.0
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              0.97113428,
+              -0.23853346,
+              0.0,
+              0.0,
+              0.23853346,
+              0.97113428,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -269.256,
+              -524.442,
+              3.0,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/st-marys-hall.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.119028643,
+                0.545007815,
+                2.119070531,
+                0.545049703,
+                -20.0,
+                50.85
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -19.256,
+              565.188,
+              4.05,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/siyan-hall.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

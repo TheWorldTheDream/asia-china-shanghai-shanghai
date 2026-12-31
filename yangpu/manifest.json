@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-6d17a80a4ac4",
+  "id": "asia/china/shanghai/shanghai/yangpu",
+  "adcode": "310110",
+  "name": "上海市杨浦区（杨树浦 · 百年工业滨江）",
+  "nameEn": "Yangpu District, Shanghai (Yangshupu Industrial Riverfront)",
+  "description": "秦皇岛路码头至杨浦大桥西侧的黄浦江北岸核心片区，见证从近代工业遗产到开放滨江公共空间的更新；公共建筑、城市高层、仓储与工业风貌，支持无人机、车行、步行、江面巡游。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 121.526,
+    "lat": 31.2559,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.513,
+    31.2488,
+    121.539,
+    31.263
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "黄浦江上空 · 杨浦滨江工业遗产",
+      "lon": 121.526,
+      "lat": 31.2469,
+      "altM": 480,
+      "headingDeg": 6,
+      "pitchDeg": -20,
+      "distanceM": 1120
+    },
+    "drone": {
+      "name": "从杨树浦水厂沿黄浦江向大桥飞行",
+      "lon": 121.5198,
+      "lat": 31.2514,
+      "altM": 95,
+      "headingDeg": 73,
+      "pitchDeg": -7,
+      "endLon": 121.5365,
+      "endLat": 31.2566,
+      "endAltM": 108
+    },
+    "drive": {
+      "name": "杨树浦路 · 旧工业遗产沿线",
+      "lon": 121.5218516,
+      "lat": 31.2547405,
+      "altM": 4.14,
+      "headingDeg": 85,
+      "pitchDeg": -3,
+      "endLon": 121.5244952,
+      "endLat": 31.2549568,
+      "endAltM": 4.09
+    },
+    "walk": {
+      "name": "安浦路 · 人人馆与滨江走廊",
+      "lon": 121.5325043,
+      "lat": 31.2552863,
+      "altM": 4.18,
+      "headingDeg": 57,
+      "pitchDeg": 7,
+      "endLon": 121.5333502,
+      "endLat": 31.2558179,
+      "endAltM": 4.29
+    },
+    "cruise": {
+      "name": "黄浦江 · 望向杨浦滨江",
+      "lon": 121.5265,
+      "lat": 31.249775,
+      "altM": 0.0,
+      "headingDeg": 17,
+      "pitchDeg": 8,
+      "endLon": 121.5341767,
+      "endLat": 31.2526583,
+      "endAltM": 0.0
+    },
+    "rafting": {
+      "name": "黄浦江 · 杨树浦水岸巡游",
+      "lon": 121.5185,
+      "lat": 31.2495147,
+      "altM": 0.0,
+      "headingDeg": 17,
+      "pitchDeg": 6,
+      "endLon": 121.5259729,
+      "endLat": 31.2495776,
+      "endAltM": 0.0
+    }
+  },
+  "stats": {
+    "buildingsCount": 215,
+    "buildingsMidCount": 206,
+    "landmarkCutouts": 9,
+    "landmarksCount": 3,
+    "heightSources": {
+      "osm": 12,
+      "dsm": 2,
+      "typology": 200,
+      "reference": 1
+    },
+    "buildingArchetypes": {
+      "academic_campus": 15,
+      "civic_arena_hub": 1,
+      "residential_balcony_tower": 130,
+      "modern_curtain_tower": 43,
+      "tech_headquarters": 2,
+      "jiangnan_heritage": 2,
+      "commercial_mall": 5,
+      "industrial_depot": 7,
+      "financial_gold_tower": 1
+    },
+    "maxBuildingHeightM": 161.4,
+    "elevationRangeM": [
+      2.616,
+      5.071
+    ],
+    "bytes": {
+      "terrainLow": 313708,
+      "terrainMid": 1165492,
+      "water": 8440,
+      "roads": 152652,
+      "buildingsLow": 336452,
+      "buildingsMid": 1082072
+    },
+    "triangles": {
+      "terrainLow": 6574,
+      "terrainMid": 29298,
+      "water": 162,
+      "roads": 1494,
+      "buildingsLow": 3557,
+      "buildingsMid": 14272
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sourceSHA256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "snapshotUTC": "2026-12-30T21:21:26Z",
+      "notes": "完整 OSM 建筑、多边形、路网、黄浦江水域与航道 WGS84 位置，采用连续滨江范围截取。"
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "程序化建筑资产；基于公开外观照片、设计师资料与 OSM 轮廓独立制作。"
+    }
+  ],
+  "waterLevelM": 0.0,
+  "lighting": {
+    "glassGain": 0.12,
+    "facadeGain": 0.65,
+    "roadGain": 0.35
+  },
+  "maxShipOffsetM": 32
+}

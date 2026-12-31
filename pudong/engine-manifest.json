@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai/pudong",
+  "name": "上海市浦东新区（陆家嘴 · 黄浦江岸）",
+  "nameEn": "Pudong Lujiazui, Shanghai (Huangpu Riverfront)",
+  "wgs84Origin": {
+    "lon": 121.505,
+    "lat": 31.239,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.488,
+    31.233,
+    121.508,
+    31.2488
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "shanghai-tower",
+      "name": "上海中心大厦",
+      "nameEn": "Shanghai Tower",
+      "file": "landmarks/shanghai-tower.glb",
+      "wgs84": {
+        "lon": 121.5012706,
+        "lat": 31.2355547,
+        "baseAltM": 3.02
+      },
+      "threejs": {
+        "positionM": [
+          -355.282,
+          3.02,
+          381.993
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          355.282,
+          3.02,
+          381.993
+        ],
+        "worldEnuPositionM": [
+          -355.282,
+          3.02,
+          -381.993
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -38199.27,
+          -35528.25,
+          302.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "shanghai-world-financial-center",
+      "name": "上海环球金融中心",
+      "nameEn": "Shanghai World Financial Center",
+      "file": "landmarks/shanghai-world-financial-center.glb",
+      "wgs84": {
+        "lon": 121.5030405,
+        "lat": 31.2365768,
+        "baseAltM": 3.26
+      },
+      "threejs": {
+        "positionM": [
+          -186.672,
+          3.26,
+          268.669
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          186.672,
+          3.26,
+          268.669
+        ],
+        "worldEnuPositionM": [
+          -186.672,
+          3.26,
+          -268.669
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -26866.88,
+          -18667.24,
+          326.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "jin-mao-tower",
+      "name": "金茂大厦",
+      "nameEn": "Jin Mao Tower",
+      "file": "landmarks/jin-mao-tower.glb",
+      "wgs84": {
+        "lon": 121.5013954,
+        "lat": 31.2372519,
+        "baseAltM": 3.3
+      },
+      "threejs": {
+        "positionM": [
+          -343.393,
+          3.3,
+          193.818
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          343.393,
+          3.3,
+          193.818
+        ],
+        "worldEnuPositionM": [
+          -343.393,
+          3.3,
+          -193.818
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19381.81,
+          -34339.34,
+          330.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

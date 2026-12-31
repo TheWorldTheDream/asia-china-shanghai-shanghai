@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/shanghai/shanghai/pudong",
+  "scoutedAt": "2026-12-31T13:23:48Z",
+  "landmarks": [
+    {
+      "id": "shanghai-tower",
+      "name": "上海中心大厦",
+      "nameEn": "Shanghai Tower",
+      "lon": 121.5012706,
+      "lat": 31.2355547,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Shanghai Tower, Shanghai World Financial Center and Jin Mao Tower 20251126.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Supanut Arunoprayote",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg/960px-Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+          "observation": "花园石桥路附近仰视三塔。上海中心的玻璃幕墙向上扭转，裙房呈暖金色，金茂大厦的金属竖梃和密檐清晰可见。"
+        },
+        {
+          "title": "File:Shanghai, China skyline.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Quintin Soloviev",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai%2C_China_skyline.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Shanghai%2C_China_skyline.jpg/960px-Shanghai%2C_China_skyline.jpg",
+          "observation": "从外滩东望。震旦大厦反射金色，花旗大厦玻璃偏深，未来资产大厦偏青绿。香格里拉酒店外墙较浅，南侧住宅有连续的水平阳台。"
+        },
+        {
+          "title": "File:Lujiazui skyline across the Huangpu River at night Shanghai dllu.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Daniel Lu (dllu)",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg/960px-Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+          "observation": "电视塔球面亮粉紫色，上海中心塔顶可见蓝色光带，环球金融中心的发光棱线围合梯形开口，金茂尖顶明亮。"
+        },
+        {
+          "title": "File:Lujiazui Roundabout eastward view 20231209153318.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "XiaYZ2023",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lujiazui_Roundabout_eastward_view_20231209153318.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Lujiazui_Roundabout_eastward_view_20231209153318.jpg/960px-Lujiazui_Roundabout_eastward_view_20231209153318.jpg",
+          "observation": "陆家嘴环岛向东，国金中心两座塔楼呈银蓝色，商业裙房退入高架步道后方。街道两侧有成排树木。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.235555&lng=121.501271&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.235555&mlon=121.501271#map=18/31.235555/121.501271",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.501271,
+            "camLat": 31.234786,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.500378,
+            "camLat": 31.235555,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.501271,
+            "camLat": 31.236324,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.502164,
+            "camLat": 31.235555,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "shanghai-world-financial-center",
+      "name": "上海环球金融中心",
+      "nameEn": "Shanghai World Financial Center",
+      "lon": 121.5030405,
+      "lat": 31.2365768,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Shanghai Tower, Shanghai World Financial Center and Jin Mao Tower 20251126.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Supanut Arunoprayote",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg/960px-Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+          "observation": "花园石桥路附近仰视三塔。上海中心的玻璃幕墙向上扭转，裙房呈暖金色，金茂大厦的金属竖梃和密檐清晰可见。"
+        },
+        {
+          "title": "File:20191114 Lujiazui from Shanghai Tower-1.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Balon Greyjoy",
+          "license": "CC0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20191114_Lujiazui_from_Shanghai_Tower-1.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/20191114_Lujiazui_from_Shanghai_Tower-1.jpg/960px-20191114_Lujiazui_from_Shanghai_Tower-1.jpg",
+          "observation": "从上海中心俯视，环球金融中心的屋面为狭长设备平台。北侧有深色玻璃、石材和局部金属装饰的塔楼，沿江住宅多为浅色。"
+        },
+        {
+          "title": "File:Lujiazui skyline across the Huangpu River at night Shanghai dllu.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Daniel Lu (dllu)",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg/960px-Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+          "observation": "电视塔球面亮粉紫色，上海中心塔顶可见蓝色光带，环球金融中心的发光棱线围合梯形开口，金茂尖顶明亮。"
+        },
+        {
+          "title": "File:Shanghai, China skyline.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Quintin Soloviev",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai%2C_China_skyline.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Shanghai%2C_China_skyline.jpg/960px-Shanghai%2C_China_skyline.jpg",
+          "observation": "从外滩东望。震旦大厦反射金色，花旗大厦玻璃偏深，未来资产大厦偏青绿。香格里拉酒店外墙较浅，南侧住宅有连续的水平阳台。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.236577&lng=121.503040&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.236577&mlon=121.503040#map=18/31.236577/121.503040",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.50304,
+            "camLat": 31.235808,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.502147,
+            "camLat": 31.236577,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.50304,
+            "camLat": 31.237346,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.503934,
+            "camLat": 31.236577,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "jin-mao-tower",
+      "name": "金茂大厦",
+      "nameEn": "Jin Mao Tower",
+      "lon": 121.5013954,
+      "lat": 31.2372519,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Shanghai Tower, Shanghai World Financial Center and Jin Mao Tower 20251126.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Supanut Arunoprayote",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg/960px-Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+          "observation": "花园石桥路附近仰视三塔。上海中心的玻璃幕墙向上扭转，裙房呈暖金色，金茂大厦的金属竖梃和密檐清晰可见。"
+        },
+        {
+          "title": "File:Lujiazui skyline across the Huangpu River at night Shanghai dllu.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Daniel Lu (dllu)",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg/960px-Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+          "observation": "电视塔球面亮粉紫色，上海中心塔顶可见蓝色光带，环球金融中心的发光棱线围合梯形开口，金茂尖顶明亮。"
+        },
+        {
+          "title": "File:Shanghai, China skyline.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Quintin Soloviev",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai%2C_China_skyline.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Shanghai%2C_China_skyline.jpg/960px-Shanghai%2C_China_skyline.jpg",
+          "observation": "从外滩东望。震旦大厦反射金色，花旗大厦玻璃偏深，未来资产大厦偏青绿。香格里拉酒店外墙较浅，南侧住宅有连续的水平阳台。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.237252&lng=121.501395&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.237252&mlon=121.501395#map=18/31.237252/121.501395",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.501395,
+            "camLat": 31.236483,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.500502,
+            "camLat": 31.237252,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.501395,
+            "camLat": 31.238021,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.502288,
+            "camLat": 31.237252,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310109-white-magnolia-plaza",
+  "slug": "white-magnolia-plaza",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/hongkou",
+  "adcode": "310109",
+  "name": "白玉兰广场·金光中心主塔",
+  "nameEn": "White Magnolia Plaza / Sinar Mas Center",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.4936224,
+    "lat": 31.2512718,
+    "baseAltM": 2.35,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      442978949
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "白玉兰广场·金光中心主塔",
+    "officialNameEn": "White Magnolia Plaza / Sinar Mas Center",
+    "architect": "Skidmore, Owings & Merrill (SOM) / 华东建筑设计研究院",
+    "architecturalHeightM": 319.5,
+    "floors": 66,
+    "structuralSystem": "核心筒与外围框架，复杂曲面单元幕墙，顶部钢结构花瓣",
+    "keyFeaturesVerified": [
+      "SOM记载高度319.5米、66层；平面由底层向中部逐渐变宽再收窄。",
+      "实拍中蓝灰玻璃与大量细银色横肋，冠顶两端上扬、中部下凹。",
+      "沿江两个立面布置媒体灯光，冠部采用轮廓光。"
+    ],
+    "nightLighting": {
+      "signature": "横肋内透光、朝黄浦江立面LED线状灯与冠顶灯条。保留四模式，不复现实际广告或节目。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.somchina.cn/projects/%E9%87%91%E5%85%89%E4%B8%AD%E5%BF%83/",
+      "https://shanghai.nyu.edu/cn/news/students-light-shanghai-skyline",
+      "https://www.fudandesign.com/index.php?a=shows&catid=9&id=208",
+      "https://www.sohu.com/a/309716233_659680",
+      "https://www.openstreetmap.org/way/442978949"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Sinar_Mas_Center%2C_Shanghai.jpg",
+        "author": "钉钉",
+        "license": "CC BY-SA 4.0",
+        "observation": "银蓝色玻璃幕墙，银色细密横肋沿曲面连续，楼冠两角上扬，中央形成浅凹。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Sinar_Mas_Center_2.jpg",
+        "author": "钉钉",
+        "license": "CC BY-SA 4.0",
+        "observation": "由滨江步道看向塔楼，可见主塔与较矮 W 酒店，酒店顶沿平缓，圆角幕墙。"
+      }
+    ],
+    "modelingNotes": "曲面截面按OSM方形圆弧轮廓和图片比例拟合。横肋、幕墙分格与塔冠波曲为近似、屋顶直升机平台示意。精模仅主办公塔，邻接W酒店和商业裙房留给LoD2。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/white-magnolia-plaza.glb",
+    "regionPath": "asia/china/shanghai/shanghai/hongkou/landmarks/white-magnolia-plaza.glb",
+    "sha256": "7f331d2000cde3b793fc4478993911ae116845f9ad9a5a5d132d0d7be4ef8895",
+    "bytes": 5114536,
+    "vertices": 134171,
+    "triangles": 67596,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_hongkou_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

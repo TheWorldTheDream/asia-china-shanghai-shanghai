@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-9ba3aa06e9c6",
+  "id": "asia/china/shanghai/shanghai/hongkou",
+  "adcode": "310109",
+  "name": "上海市虹口区（北外滩 · 苏州河口）",
+  "nameEn": "Hongkou, Shanghai (North Bund · Suzhou Creek)",
+  "description": "北外滩至苏州河入江口的连续岸线，含上海大厦、邮政总局及白玉兰广场三座考证地标。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 121.4875,
+    "lat": 31.24815,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.4795,
+    31.2445,
+    121.4955,
+    31.2518
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "北外滩全景 · 苏州河入黄浦江",
+      "lon": 121.4875,
+      "lat": 31.2376,
+      "altM": 480,
+      "headingDeg": 0,
+      "pitchDeg": -17,
+      "distanceM": 1450
+    },
+    "drone": {
+      "name": "北外滩 · 白玉兰冠顶",
+      "lon": 121.4938,
+      "lat": 31.2484,
+      "altM": 220,
+      "headingDeg": 352,
+      "pitchDeg": 4,
+      "endLon": 121.4945,
+      "endLat": 31.2502,
+      "endAltM": 280
+    },
+    "drive": {
+      "name": "大名路 · 北外滩",
+      "lon": 121.48796,
+      "lat": 31.24796,
+      "altM": 3.26,
+      "headingDeg": 73,
+      "pitchDeg": -3,
+      "endLon": 121.49045,
+      "endLat": 31.24863,
+      "endAltM": 3.11
+    },
+    "walk": {
+      "name": "外白渡桥北端 · 上海大厦",
+      "lon": 121.48484,
+      "lat": 31.24624,
+      "altM": 3.4699999999999998,
+      "headingDeg": 108,
+      "pitchDeg": 5,
+      "endLon": 121.4857,
+      "endLat": 31.24603,
+      "endAltM": 3.44
+    },
+    "cruise": {
+      "name": "黄浦江 · 北外滩滨江巡航",
+      "lon": 121.49155,
+      "lat": 31.24468,
+      "altM": 0,
+      "headingDeg": 300,
+      "pitchDeg": 14,
+      "endLon": 121.4951,
+      "endLat": 31.24633,
+      "endAltM": 0
+    },
+    "rafting": {
+      "name": "黄浦江 · 航道",
+      "lon": 121.49238,
+      "lat": 31.2450648,
+      "altM": 0,
+      "headingDeg": 62,
+      "pitchDeg": -3,
+      "endLon": 121.4951,
+      "endLat": 31.24633,
+      "endAltM": 0
+    }
+  },
+  "stats": {
+    "buildingsCount": 280,
+    "buildingsMidCount": 277,
+    "landmarkCutouts": 3,
+    "landmarksCount": 3,
+    "heightSources": {
+      "osm": 60,
+      "dsm": 31,
+      "typology": 189
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 95,
+      "residential_balcony_tower": 121,
+      "academic_campus": 33,
+      "jiangnan_heritage": 18,
+      "tech_headquarters": 1,
+      "industrial_depot": 5,
+      "civic_arena_hub": 1,
+      "financial_gold_tower": 1,
+      "commercial_mall": 2
+    },
+    "maxBuildingHeightM": 320.0,
+    "elevationRangeM": [
+      2.323,
+      3.867
+    ],
+    "bytes": {
+      "terrainLow": 305212,
+      "terrainMid": 1182960,
+      "water": 6008,
+      "roads": 159268,
+      "buildingsLow": 440624,
+      "buildingsMid": 1244176
+    },
+    "triangles": {
+      "terrainLow": 6540,
+      "terrainMid": 29928,
+      "water": 108,
+      "roads": 1560,
+      "buildingsLow": 4666,
+      "buildingsMid": 16404
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai 2026-12-30T21:21:26Z. ODbL 1.0 extracted footprints, roads, waters and Huangpu River channel."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "notes": "Original parametric landmark geometry, based on open architectural reference observations."
+    }
+  ],
+  "waterLevelM": 0,
+  "lighting": {
+    "glassGain": 0.095,
+    "facadeGain": 0.55,
+    "roadGain": 0.16
+  }
+}

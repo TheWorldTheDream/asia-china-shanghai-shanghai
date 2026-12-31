@@ -1,0 +1,104 @@
+{
+  "usage": "已目视核验以下照片。仅提取建筑事实、立面颜色与形态；照片不随模型分发。",
+  "photos": {
+    "mag1": {
+      "title": "File:Sinar Mas Center, Shanghai.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sinar_Mas_Center%2C_Shanghai.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Sinar_Mas_Center%2C_Shanghai.jpg/500px-Sinar_Mas_Center%2C_Shanghai.jpg",
+      "observation": "银蓝色玻璃幕墙，银色细密横肋沿曲面连续，楼冠两角上扬，中央形成浅凹。"
+    },
+    "mag2": {
+      "title": "File:Sinar Mas Center 2.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sinar_Mas_Center_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Sinar_Mas_Center_2.jpg/500px-Sinar_Mas_Center_2.jpg",
+      "observation": "由滨江步道看向塔楼，可见主塔与较矮 W 酒店，酒店顶沿平缓，圆角幕墙。"
+    },
+    "mansion-day": {
+      "title": "File:Shanghai Mansion.JPG",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Livelikerw",
+      "license": "CC BY-SA 3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Mansion.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Shanghai_Mansion.JPG/960px-Shanghai_Mansion.JPG",
+      "observation": "街角仰拍。深褐色砖面矩形洞口，中央部分高、两翼逐层退台；底层暗色花岗岩。"
+    },
+    "mansion-night": {
+      "title": "File:Broadway Mansions Shanghai (2024) - img 01.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Chainwit.",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Broadway_Mansions_Shanghai_%282024%29_-_img_01.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Broadway_Mansions_Shanghai_%282024%29_-_img_01.jpg/500px-Broadway_Mansions_Shanghai_%282024%29_-_img_01.jpg",
+      "observation": "2024年街角夜照，暖金色洗墙光清晰勾勒立面竖向线条及退台，窗洞为深色。"
+    },
+    "post-near": {
+      "title": "File:General Post Office Building, Shanghai 20250501-2.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Suicasmo",
+      "license": "CC0 1.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:General_Post_Office_Building%2C_Shanghai_20250501-2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/General_Post_Office_Building%2C_Shanghai_20250501-2.jpg/960px-General_Post_Office_Building%2C_Shanghai_20250501-2.jpg",
+      "observation": "从苏州河南岸观察，浅暖灰石材，连续巨柱围合主立面，东南角的方形钟楼及铜绿色塔冠突出。"
+    },
+    "post-river": {
+      "title": "File:Shanghai General Post Office Building from Suzhou Creek.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg/960px-Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg",
+      "observation": "跨河远景见南立面长柱廊、水平厚檐口、钟楼与周围住宅/办公街区。"
+    }
+  },
+  "landmarkViews": {
+    "broadway-mansions": [
+      "mansion-day",
+      "mansion-night"
+    ],
+    "shanghai-general-post-office": [
+      "post-near",
+      "post-river"
+    ],
+    "white-magnolia-plaza": [
+      "mag1",
+      "mag2"
+    ]
+  },
+  "overrides": {
+    "488961017": {
+      "reference": "mansion-day",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "stepped",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "11629370": {
+      "reference": "post-near",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "stepped",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "442978949": {
+      "reference": "mag1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "stepped",
+      "roofMaterial": "mat_metal_anodized_silver"
+    },
+    "442978944": {
+      "reference": "mag2",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    }
+  },
+  "financialGlass": "mat_glass_curtain_sky"
+}

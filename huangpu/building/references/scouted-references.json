@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/shanghai/shanghai/huangpu",
+  "scoutedAt": "2026-12-31T13:42:51Z",
+  "landmarks": [
+    {
+      "id": "peace-hotel-north",
+      "name": "和平饭店北楼",
+      "nameEn": "Peace Hotel (Sassoon House)",
+      "lon": 121.4844947,
+      "lat": 31.2411081,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Peace Hotel - Sassoon House 20251127.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Supanut Arunoprayote",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_-_Sassoon_House_20251127.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Peace_Hotel_-_Sassoon_House_20251127.jpg/960px-Peace_Hotel_-_Sassoon_House_20251127.jpg",
+          "observation": "南京东路立面竖向花岗石窗带、窗裙和金属竖梃；底层为高拱门、深灰金属门窗与深绿雨棚，檐口几何重复纹样。"
+        },
+        {
+          "title": "File:Peace Hotel and Bank of China Building Shanghai at night 20260417.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "DvTor8303",
+          "license": "CC0-1.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_and_Bank_of_China_Building_Shanghai_at_night_20260417.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Peace_Hotel_and_Bank_of_China_Building_Shanghai_at_night_20260417.jpg/960px-Peace_Hotel_and_Bank_of_China_Building_Shanghai_at_night_20260417.jpg",
+          "observation": "从江面观察，和平饭店北楼逐级收分、青绿四坡尖顶在夜间亮绿，暖黄檐口与石墙内透光；邻接的中国银行大楼是高竖向方塔与平檐顶，石面色调相近。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.241108&lng=121.484495&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.241108&mlon=121.484495#map=18/31.241108/121.484495",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.484495,
+            "camLat": 31.240339,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.483602,
+            "camLat": 31.241108,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.484495,
+            "camLat": 31.241877,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.485388,
+            "camLat": 31.241108,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "customs-house",
+      "name": "江海关大楼",
+      "nameEn": "Shanghai Custom House",
+      "lon": 121.4854354,
+      "lat": 31.238615,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:2014.11.16.144807 HSBC Building Customs House The Bund Shanghai.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Hermann Luyken",
+          "license": "CC0-1.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg/960px-2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+          "observation": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+        },
+        {
+          "title": "File:2014.11.15.190948 Customs House Bund night Shanghai.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Hermann Luyken",
+          "license": "CC0-1.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg/960px-2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+          "observation": "海关顶部各层檐口与四面钟盘发暖白光，立面竖向槽和角柱被投光照亮。汇丰旧址穹顶整体浅暖光，塔冠发白光。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.238615&lng=121.485435&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.238615&mlon=121.485435#map=18/31.238615/121.485435",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.485435,
+            "camLat": 31.237846,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.484542,
+            "camLat": 31.238615,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.485435,
+            "camLat": 31.239384,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.486328,
+            "camLat": 31.238615,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hsbc-building",
+      "name": "汇丰银行大楼旧址",
+      "nameEn": "Former HSBC Building",
+      "lon": 121.4853538,
+      "lat": 31.2379643,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:2014.11.16.144807 HSBC Building Customs House The Bund Shanghai.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Hermann Luyken",
+          "license": "CC0-1.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg/960px-2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+          "observation": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+        },
+        {
+          "title": "File:2014.11.15.190948 Customs House Bund night Shanghai.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Hermann Luyken",
+          "license": "CC0-1.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg/960px-2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+          "observation": "海关顶部各层檐口与四面钟盘发暖白光，立面竖向槽和角柱被投光照亮。汇丰旧址穹顶整体浅暖光，塔冠发白光。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.237964&lng=121.485354&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.237964&mlon=121.485354#map=18/31.237964/121.485354",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.485354,
+            "camLat": 31.237195,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.484461,
+            "camLat": 31.237964,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.485354,
+            "camLat": 31.238733,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.486247,
+            "camLat": 31.237964,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

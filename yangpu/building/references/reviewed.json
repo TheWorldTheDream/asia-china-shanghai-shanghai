@@ -1,0 +1,177 @@
+{
+  "usage": "目视核对仅使用照片中的建筑外观和色彩参数；所有 GLB 均为独立几何，不使用影像贴图。CC0 照片记录于 Wikimedia Commons，建筑事务所公开照片另列为参考。未使用 Mapillary 私有访问凭证。",
+  "photos": {
+    "waterworks2": {
+      "title": "File:YangshupuWaterworks2.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Poiuytre",
+      "license": "CC0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/YangshupuWaterworks2.jpg/960px-YangshupuWaterworks2.jpg",
+      "observation": "深灰清水砖，红砖八角形假窗与拱窗，独立水泥米色凸线。"
+    },
+    "waterworks3": {
+      "title": "File:YangshupuWaterworks3.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Poiuytre",
+      "license": "CC0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks3.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/YangshupuWaterworks3.jpg/960px-YangshupuWaterworks3.jpg",
+      "observation": "红砖横腰线、高拱窗及压顶城垛沿院落布置。"
+    },
+    "waterworks4": {
+      "title": "File:YangshupuWaterworks4.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Poiuytre",
+      "license": "CC0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks4.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/YangshupuWaterworks4.jpg/960px-YangshupuWaterworks4.jpg",
+      "observation": "对称门楼、红色墙角砖、灰白拱形花边，后方更高的历史建筑窗列。"
+    },
+    "fisherman": {
+      "title": "东方渔人码头（一期）工程",
+      "discoveryMode": "architectProjectPhotoReview",
+      "artistHtml": "上海建筑设计研究院 / P+W",
+      "license": "Public project photography, observation only; images not distributed",
+      "descriptionUrl": "https://www.siadr.com/projectdetails/5da8107ee4d1cc0324f86375/",
+      "observation": "设计事务所竣工实拍：A区塔楼为蓝灰玻璃多层立鱼造型，有银色对角折面和局部暖金反射；B区商业楼呈卧鱼轮廓，银灰拱壳和横向玻璃。"
+    },
+    "worldskills": {
+      "title": "世界技能博物馆：新的原真",
+      "discoveryMode": "architectProjectPhotoReview",
+      "artistHtml": "同济院若本建筑工作室 / 田方方、许一凡、郑勋",
+      "license": "Public project photography, observation only; images not distributed",
+      "descriptionUrl": "https://www.archiposition.com/items/20240516030345",
+      "observation": "永安栈房沿江双体、灰暖拉毛混凝土墙面、长条高窗和新增玻璃门廊。"
+    },
+    "renren": {
+      "title": "杨浦滨江人民城市建设展示馆——人人馆",
+      "discoveryMode": "architectProjectPhotoReview",
+      "artistHtml": "同济原作设计工作室 / 章鱼见筑",
+      "license": "Public project photography, observation only; images not distributed",
+      "descriptionUrl": "https://www.gooood.cn/en/yangpu-riverside-peoples-urban-construction-exihibition-hall-original-design-studio.htm",
+      "observation": "低长条体量、暖木复合梁和水平百叶，灰色基座、细钢柱及连续玻璃。"
+    },
+    "pier": {
+      "title": "秦皇岛路码头与杨浦滨江公共空间",
+      "discoveryMode": "governmentUseReference",
+      "artistHtml": "上海市政府",
+      "license": "Public factual source; no images distributed",
+      "descriptionUrl": "https://english.shanghai.gov.cn/en-CityTour/20250325/100ec92cb0ba4c36b24c5af1d2564715.html",
+      "observation": "政府滨江工业遗产游线列出秦皇岛路游船码头，按交通公共服务建筑使用公共场馆的玻璃+石材低层体量（具体材质推算）。"
+    }
+  },
+  "landmarkViews": {
+    "yangshupu-waterworks": [
+      "waterworks2",
+      "waterworks3",
+      "waterworks4"
+    ]
+  },
+  "projectPhotoReferences": {
+    "worldskills-museum": [
+      "worldskills"
+    ],
+    "ren-ren-exhibition-hall": [
+      "renren"
+    ],
+    "oriental-fishermans-wharf": [
+      "fisherman"
+    ]
+  },
+  "overrides": {
+    "481725192": {
+      "reference": "waterworks2",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofShape": "cornice_parapet",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "481725193": {
+      "reference": "waterworks2",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofShape": "cornice_parapet",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "481725194": {
+      "reference": "waterworks2",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofShape": "cornice_parapet",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "481725195": {
+      "reference": "waterworks2",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofShape": "cornice_parapet",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "481725196": {
+      "reference": "waterworks2",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofShape": "cornice_parapet",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "481725197": {
+      "reference": "waterworks2",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofShape": "cornice_parapet",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "481725198": {
+      "reference": "waterworks2",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofShape": "cornice_parapet",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1208491566": {
+      "reference": "fisherman",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "illuminated_crown",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "heightM": 161.4,
+      "heightSource": "https://www.investsh.org.cn/cn/invest/resource/cn/view/30847320-AC96-4BBD-B6FF-217B0C2772E2"
+    },
+    "481725215": {
+      "reference": "fisherman",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "curved_canopy",
+      "roofMaterial": "mat_metal_anodized_silver"
+    },
+    "1208491565": {
+      "reference": "fisherman",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat_parapet",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "481557069": {
+      "reference": "renren",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat_parapet",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1208662450": {
+      "reference": "worldskills",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat_parapet",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "307126048": {
+      "reference": "pier",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat_parapet",
+      "roofMaterial": "mat_concrete_architectural"
+    }
+  }
+}

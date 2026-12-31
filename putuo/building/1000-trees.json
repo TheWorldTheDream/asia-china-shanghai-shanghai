@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310107-1000-trees",
+  "slug": "1000-trees",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/putuo",
+  "adcode": "310107",
+  "name": "天安千树一期",
+  "nameEn": "Tian An 1000 Trees Phase I",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.44089,
+    "lat": 31.2508705,
+    "baseAltM": 2.66,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1078943456
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "天安千树一期（西区）",
+    "officialNameEn": "1000 Trees Phase I",
+    "architect": "Heatherwick Studio / Thomas Heatherwick",
+    "structuralEngineer": "Arup",
+    "structuralHeightM": 60,
+    "architecturalHeightM": 60,
+    "floors": 9,
+    "basements": 3,
+    "structuralSystem": "9 米柱网的钢筋混凝土承重框架，局部外露柱顶扩展为混凝土花坛。楼板退台形成 45°错落立面。",
+    "keyFeaturesVerified": [
+      "工程师资料记载一期建筑高约60m，地上9层，地下3层，基本柱网9m。",
+      "北侧沿苏州河逐层收分，灰、绿色石材饰面嵌深色钢框玻璃，花坛柱从外立面升起，照片显示带横纹的圆角方形花盆。",
+      "近景入口有台阶和扶手，南立面艺术展示处的外框可见深铜色、黑色几何面板。"
+    ],
+    "modelAssumptions": [
+      "OSM way 1078943456 约251m×60m 外轮廓。一期模型由程序化9m网格和129个离散楼板单元构建，花坛185组表示柱外露及绿化；实物柱数和实际绿植种类、平台高程、玻璃和商业内部布局未经实测。",
+      "不复刻艺术品、商标、内部结构或二期未核实建筑。最高植被接近60m，模型高度按原建筑公开资料。",
+      "高位实景用于核对屋顶层次；拍摄高度未知。建筑师夜景实拍用于暖金花坛点光的视觉参照。"
+    ],
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_foliage_canopy_lush",
+      "mat_metal_champagne_bronze"
+    ],
+    "nightLighting": {
+      "signature": "照明设计 Speirs Major 与 LEOX 使用被光洗亮的花坛、树冠和柱体，生成缓慢变化的暖色点阵。模型以可变色窄带近似花坛擦亮与退台边缘光，不复现灯光控制程序。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "referenceSources": [
+      "https://heatherwick.com/project/1000trees/",
+      "https://www.archiposition.com/items/20220217051742",
+      "https://www.skyscrapercenter.com/building/1000-trees-phase-1/22912",
+      "https://speirsmajor.com/projects/2965/1000-trees",
+      "https://www.openstreetmap.org/way/1078943456"
+    ],
+    "photoReferences": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:1000_Trees_20251127_(II).jpg",
+        "author": "Supanut Arunoprayote",
+        "license": "CC BY 4.0",
+        "observation": "退台平台中央的浅色混凝土柱扩展为带层状纹理的圆角方形花坛，灰色石材与深框玻璃窗交替，底部有广场台阶与深色扶手。"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:1000_Trees_01.jpg",
+        "author": "Codas",
+        "license": "CC BY-SA 4.0",
+        "observation": "沿街入口立面为深灰石板与玻璃，外墙向上退台，邻近中远两湾城住宅有浅米色边框和多层阳台。"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:1000_Trees_03.jpg",
+        "author": "Codas",
+        "license": "CC BY-SA 4.0",
+        "observation": "隔苏州河看北向立面呈连续起伏的梯田状，花坛柱和绿植在每级平台外缘，深灰石材与明暗玻璃形成几何组合。"
+      },
+      {
+        "url": "https://heatherwick.com/project/1000trees/",
+        "imageUrl": "https://heatherwick.com/wp-content/uploads/heatherwick-1000-Trees-16466-1000x667.png",
+        "author": "Heatherwick Studio project presentation",
+        "usage": "Visual reference only; no photograph included.",
+        "observation": "高位拍摄的一期实景，南侧可见斜折的墙面与入口平面，外露混凝土柱和逐级退台清楚可辨。照片高度未公开。"
+      },
+      {
+        "url": "https://heatherwick.com/project/1000trees/",
+        "imageUrl": "https://heatherwick.com/wp-content/uploads/heatherwick-1000-Trees-16471-1000x548.png",
+        "author": "Heatherwick Studio project presentation",
+        "usage": "Visual reference only; no photograph included.",
+        "observation": "建筑师发布的苏州河对岸夜间实拍，连续的上射花坛灯与树冠泛光呈暖金色点阵。"
+      },
+      {
+        "url": "https://heatherwick.com/project/1000trees/",
+        "imageUrl": "https://heatherwick.com/wp-content/uploads/0298_heatherwick_studio_1000_Trees_N1964_large-750x1000.webp",
+        "author": "Heatherwick Studio project presentation",
+        "usage": "Visual reference only; no photograph included.",
+        "observation": "建筑师发布的高位苏州河畔俯瞰实景，可见河岸、退台屋顶的花坛柱与绿色冠层。照片高度未公开。"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/1000-trees.glb",
+    "regionPath": "asia/china/shanghai/shanghai/putuo/landmarks/1000-trees.glb",
+    "sha256": "c05ebf31c5e4f52f3b25817da1d21dded759da7df895a246006f500d9be71b0d",
+    "bytes": 7818040,
+    "vertices": 186463,
+    "triangles": 135319,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_led_accent_secondary",
+      "mat_concrete_architectural",
+      "tree_bark_brown",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_putuo_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

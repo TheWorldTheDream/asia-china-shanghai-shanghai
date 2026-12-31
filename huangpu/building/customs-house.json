@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310101-customs-house",
+  "slug": "customs-house",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/huangpu",
+  "adcode": "310101",
+  "name": "江海关大楼",
+  "nameEn": "Shanghai Custom House",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.4854354,
+    "lat": 31.238615,
+    "baseAltM": 3.98,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      178407318,
+      380339914,
+      380340023,
+      1197725294,
+      1197725298,
+      178407323,
+      178407328,
+      178407330,
+      178407333,
+      178407326
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "江海关大楼",
+    "architect": "Palmer & Turner (公和洋行)",
+    "architecturalHeightM": 79.2,
+    "structuralHeightM": 36.2,
+    "floors": 10,
+    "structuralSystem": "钢骨钢筋混凝土框架；东部高主楼、西部低翼楼及多处内天井。",
+    "keyFeaturesVerified": [
+      "新华网与央广网核实1927年江海关大楼总高79.2米，办公区域高36.2米，钟楼高43米。",
+      "四根多立克柱门廊、花岗石立面竖向石柱、铜质窗裙与四角立方退台由维护工程资料和开放照片共同核对。",
+      "四个近5m直径大钟面，钟楼方形逐层收分，夜间钟盘透光、台阶檐口呈金色；模型提供实体刻度和指针。",
+      "同一高位照片显示四角亭阁浅石色弧形四坡帽顶，已采用三段收分的低拱形近似顶。"
+    ],
+    "materialIds": [
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural"
+    ],
+    "nightLighting": {
+      "signature": "暖色檐带、钟面暖白光、钟楼收分处投光。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "materials": [
+        "mat_led_accent_primary",
+        "bund_warm_luminaires"
+      ]
+    },
+    "referenceSources": [
+      "https://www.xinhuanet.com/politics/2017-12/23/c_1122156734.htm",
+      "https://www.cnr.cn/shanghai/tt/20190717/t20190717_524694689.shtml",
+      "https://www.jianweigroup.com/site/10/category0051/afced13d2e944675ade5fbf48aabb7bf.html",
+      "https://www.openstreetmap.org/way/178407318",
+      "https://commons.wikimedia.org/wiki/File:2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+      "https://commons.wikimedia.org/wiki/File:2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+      "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Bund%2C_Viewed_from_Oriental_Pearl_Tower_06.jpg",
+      "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Bund%2C_Viewed_from_Oriental_Pearl_Tower_08.jpg"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+        "author": "Hermann Luyken",
+        "license": "CC0-1.0",
+        "observation": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+        "author": "Hermann Luyken",
+        "license": "CC0-1.0",
+        "observation": "海关顶部各层檐口与四面钟盘发暖白光，立面竖向槽和角柱被投光照亮。汇丰旧址穹顶整体浅暖光，塔冠发白光。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Bund%2C_Viewed_from_Oriental_Pearl_Tower_06.jpg",
+        "author": "Gary Lee Todd, Ph.D.",
+        "license": "CC0-1.0",
+        "observation": "海关东侧高体量、四角退台、居中钟楼及西部较低建筑；汇丰朝江正立面居中拱门、巨柱、浅灰白色穹顶，后部中央内院。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Bund%2C_Viewed_from_Oriental_Pearl_Tower_08.jpg",
+        "author": "Gary Lee Todd, Ph.D.",
+        "license": "CC0-1.0",
+        "observation": "和平饭店尖顶位于临江端，长侧屋面部分为红瓦及庭院；中山东一路与滨水人行平台连续，海关与银行屋顶相邻。"
+      }
+    ],
+    "modelingNotes": "钟塔及钟面具体各级平面尺度按实景比例，钟指针固定作静态建筑外观。主楼、低翼楼 OSM 多边形分别生成，屋角小楼实测轮廓合并，钟楼顶部旗杆造型简化。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/customs-house.glb",
+    "regionPath": "asia/china/shanghai/shanghai/huangpu/landmarks/customs-house.glb",
+    "sha256": "ce0732f74a2c6aa01fdf961081f6aaa5279749c13e2931d8215704ec8903662d",
+    "bytes": 3268096,
+    "vertices": 85529,
+    "triangles": 43196,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "bund_dark_trim",
+      "mat_led_accent_primary",
+      "bund_warm_luminaires"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_huangpu_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

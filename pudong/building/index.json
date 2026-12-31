@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/shanghai/shanghai/pudong",
+  "adcode": "310115",
+  "name": "上海市浦东新区（陆家嘴 · 黄浦江岸）",
+  "nameEn": "Pudong Lujiazui, Shanghai (Huangpu Riverfront)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 290
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-310115-shanghai-tower",
+      "slug": "shanghai-tower",
+      "tier": "LoD3-Hero",
+      "name": "上海中心大厦",
+      "nameEn": "Shanghai Tower",
+      "lon": 121.5012706,
+      "lat": 31.2355547,
+      "heightM": 632,
+      "triangles": 85798,
+      "bytes": 3596900,
+      "sha256": "0516c5a80006a0213da49e46f8b4c8bde586f414f83bbbbd42a25b815ec2c10f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/shanghai-tower.json",
+      "glbFile": "landmarks/shanghai-tower.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310115-shanghai-world-financial-center",
+      "slug": "shanghai-world-financial-center",
+      "tier": "LoD3-Hero",
+      "name": "上海环球金融中心",
+      "nameEn": "Shanghai World Financial Center",
+      "lon": 121.5030405,
+      "lat": 31.2365768,
+      "heightM": 492,
+      "triangles": 31698,
+      "bytes": 2193288,
+      "sha256": "e1001fdc50f5e065f4a6336b9534fc24fb483361c010a2e2526e12a7ec345ffb",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/shanghai-world-financial-center.json",
+      "glbFile": "landmarks/shanghai-world-financial-center.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310115-jin-mao-tower",
+      "slug": "jin-mao-tower",
+      "tier": "LoD3-Hero",
+      "name": "金茂大厦",
+      "nameEn": "Jin Mao Tower",
+      "lon": 121.5013954,
+      "lat": 31.2372519,
+      "heightM": 420.5,
+      "triangles": 40998,
+      "bytes": 2984216,
+      "sha256": "53d11db1a481d652303aa81c55a1283748e8b41864fd6dfd4d9956803c890dc6",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/jin-mao-tower.json",
+      "glbFile": "landmarks/jin-mao-tower.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-310115-osm-dsm-urban-buildings",
+      "buildingsCount": 290,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

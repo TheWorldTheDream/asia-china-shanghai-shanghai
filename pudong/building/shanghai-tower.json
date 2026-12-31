@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310115-shanghai-tower",
+  "slug": "shanghai-tower",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/pudong",
+  "adcode": "310115",
+  "name": "上海中心大厦",
+  "nameEn": "Shanghai Tower",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.5012706,
+    "lat": 31.2355547,
+    "baseAltM": 3.02,
+    "yawDeg": 0,
+    "cutoutRadiusM": 57,
+    "replacesOsmIds": [
+      165792123,
+      967281057,
+      967281058
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "上海中心大厦",
+    "officialNameEn": "Shanghai Tower",
+    "architect": "Gensler",
+    "structuralEngineer": "Thornton Tomasetti、同济大学建筑设计研究院",
+    "architecturalHeightM": 632,
+    "structuralHeightM": 580,
+    "floors": 127,
+    "basements": 5,
+    "podiumFloors": 5,
+    "podiumHeightApproxM": 35,
+    "floorCountNote": "地上层数采用上海中心官网的 127 层。Gensler 项目页标为 128 层，同济封顶报道的 125 层指 580 米主体结构平台。",
+    "structuralSystem": "混凝土核心筒通过伸臂桁架连接外围巨柱。外幕墙由支撑环梁和吊杆悬挂，室内的圆形楼层与外幕墙围出空中庭院。",
+    "keyFeaturesVerified": [
+      "Gensler 幕墙设计论文图 3、图 4 显示，外轮廓由相切圆弧组成，平面近似圆角三角形，一个角切出 V 形凹槽。外幕墙随高度旋转约 120°，截面按指数规律收小。",
+      "从街面仰视可见近乎透明的外幕墙、内筒的玻璃立面和沿凹槽上升的两道金属边。横梁分隔楼层，深色设备层带将塔身分成九区。",
+      "主体结构到 580 米，外围塔冠继续升高至 632 米。顶部斜缘在凹槽处错开，塔冠下段有通风开口和风力发电装置。",
+      "低层商业空间沿弧形玻璃外墙向广场打开，西侧五层裙房覆有金色弧面外衣。"
+    ],
+    "materialIds": [
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_foliage_canopy_lush"
+    ],
+    "nightLighting": {
+      "signature": "V 形凹槽的双列点光随塔身旋转上升。塔冠点阵屏可换色，分区交界有亮带，办公层内透较为零散。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural",
+        "shanghai_tower_luminaires"
+      ]
+    },
+    "referenceSources": [
+      "https://www.shanghaitower.com/ProjectIntroduction/2671.html",
+      "https://news.tongji.edu.cn/info/1003/38505.htm",
+      "https://www.thorntontomasetti.com/project/shanghai-tower",
+      "https://www.gensler.com/uploads/document/242/file/Shanghai_Tower_Facade_Design_Process_11_10_2011.pdf",
+      "https://www.gensler.com/projects/shanghai-tower-retail-podium",
+      "https://www.shanghaitower.com/news_2/11.html",
+      "https://www.shanghaitower.com/news_2/33.html",
+      "https://gile.gymf.com.cn/newslist/industrynews/77167",
+      "https://www.openstreetmap.org/way/165792123",
+      "https://www.openstreetmap.org/way/967281057",
+      "https://www.openstreetmap.org/way/967281058",
+      "https://www.openstreetmap.org/way/1573423826"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower_20251126.jpg",
+        "author": "Supanut Arunoprayote",
+        "license": "CC-BY-4.0",
+        "observation": "日间长焦可辨银蓝色玻璃、成组的深色横向设备层和冠顶下方的开口。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower_bottom_view_(October_1st_2022).jpg",
+        "author": "Bechology",
+        "license": "CC-BY-4.0",
+        "observation": "从路口仰视，竖向凹槽内的横向构件随立面扭转。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:20191114_Shanghai_Tower-1.jpg",
+        "author": "Balon Greyjoy",
+        "license": "CC0-1.0",
+        "observation": "幕墙下部可透视环梁，裙房金色包边弯向屋面。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower_at_dusk_20260418.jpg",
+        "author": "DvTor8303",
+        "license": "CC0-1.0",
+        "observation": "蓝色灯屏下沿水平，顶缘呈高低错口。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower_at_night_20260418.jpg",
+        "author": "DvTor8303",
+        "license": "CC0-1.0",
+        "observation": "陆家嘴环岛方向可见沿凹槽的两列点光、空中大堂暖光和金色塔冠灯屏。"
+      }
+    ],
+    "modelingNotes": "仅据照片提取形态与灯位，未使用照片贴图。采用 OpenStreetMap 轮廓核对朝向和裙房范围。实时模型合并相邻幕墙单元，分区标高、塔冠坡度、设备和裙房曲面经简化。入口及广场小品为示意。灯屏使用可换色灯条，未复现特定演出画面。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/shanghai-tower.glb",
+    "regionPath": "asia/china/shanghai/shanghai/pudong/landmarks/shanghai-tower.glb",
+    "sha256": "0516c5a80006a0213da49e46f8b4c8bde586f414f83bbbbd42a25b815ec2c10f",
+    "bytes": 3596900,
+    "vertices": 79795,
+    "triangles": 85798,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "shanghai_tower_luminaires"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_tower.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/shanghai/shanghai/yangpu",
+  "scoutedAt": "2026-12-31T13:51:34Z",
+  "landmarks": [
+    {
+      "id": "yangshupu-waterworks",
+      "name": "杨树浦水厂 · 历史沿街建筑群",
+      "nameEn": "Yangshupu Waterworks – historic streetfront",
+      "lon": 121.52298,
+      "lat": 31.2545,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:YangshupuWaterworks2.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Poiuytre",
+          "license": "CC0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks2.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/YangshupuWaterworks2.jpg/960px-YangshupuWaterworks2.jpg",
+          "observation": "深灰清水砖，红砖八角形假窗与拱窗，独立水泥米色凸线。"
+        },
+        {
+          "title": "File:YangshupuWaterworks3.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Poiuytre",
+          "license": "CC0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks3.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/YangshupuWaterworks3.jpg/960px-YangshupuWaterworks3.jpg",
+          "observation": "红砖横腰线、高拱窗及压顶城垛沿院落布置。"
+        },
+        {
+          "title": "File:YangshupuWaterworks4.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Poiuytre",
+          "license": "CC0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks4.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/YangshupuWaterworks4.jpg/960px-YangshupuWaterworks4.jpg",
+          "observation": "对称门楼、红色墙角砖、灰白拱形花边，后方更高的历史建筑窗列。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.254500&lng=121.522980&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.254500&mlon=121.522980#map=18/31.254500/121.522980",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.52298,
+            "camLat": 31.253731,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.522087,
+            "camLat": 31.2545,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.52298,
+            "camLat": 31.255269,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.523873,
+            "camLat": 31.2545,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "ren-ren-exhibition-hall",
+      "name": "人人馆 · 杨浦滨江人民城市建设展示馆",
+      "nameEn": "Ren Ren Exhibition Hall",
+      "lon": 121.5331455,
+      "lat": 31.2553965,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.255396&lng=121.533146&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.255396&mlon=121.533146#map=18/31.255396/121.533146",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.533146,
+            "camLat": 31.254628,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.532252,
+            "camLat": 31.255396,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.533146,
+            "camLat": 31.256165,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.534039,
+            "camLat": 31.255396,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "worldskills-museum",
+      "name": "世界技能博物馆（永安栈房）",
+      "nameEn": "WorldSkills Museum (Wing On Warehouses)",
+      "lon": 121.5373098,
+      "lat": 31.2579078,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.257908&lng=121.537310&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.257908&mlon=121.537310#map=18/31.257908/121.537310",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.53731,
+            "camLat": 31.257139,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.536417,
+            "camLat": 31.257908,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.53731,
+            "camLat": 31.258677,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.538203,
+            "camLat": 31.257908,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

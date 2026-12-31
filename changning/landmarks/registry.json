@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/shanghai/shanghai/changning",
+  "landmarks": [
+    {
+      "id": "cloud-nine",
+      "name": "中山公园龙之梦",
+      "nameEn": "Cloud Nine, Shanghai",
+      "category": "tower",
+      "file": "landmarks/cloud-nine.glb",
+      "lon": 121.4119715,
+      "lat": 31.2210241,
+      "baseAltM": 3.28,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        45711546,
+        93070273
+      ],
+      "heightM": 238,
+      "description": "红铜色弧形裙房连接深蓝玻璃塔楼，酒店所在的高区向内收分。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_changning.py",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "st-marys-hall",
+      "name": "圣玛利亚女中旧址钟楼与礼堂",
+      "nameEn": "St. Mary's Hall, Shanghai",
+      "category": "civic",
+      "file": "landmarks/st-marys-hall.glb",
+      "lon": 121.4099741,
+      "lat": 31.2180199,
+      "baseAltM": 3.0,
+      "yawDeg": -13.8,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        396750337,
+        396750338
+      ],
+      "heightM": 20,
+      "description": "双坡瓦屋面与成对的拱券窗连接到西北角方形钟楼。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_changning.py",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "siyan-hall",
+      "name": "思颜堂",
+      "nameEn": "Yen Hall",
+      "category": "civic",
+      "file": "landmarks/siyan-hall.glb",
+      "lon": 121.4125979,
+      "lat": 31.2278476,
+      "baseAltM": 4.05,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        494666672
+      ],
+      "heightM": 16.8,
+      "description": "砖木结构的 U 形校舍向北开敞。南立面有两层与三层相接的红砖券廊，东翼原大会堂设高拱窗。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_changning_siyan.py",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. Whole footprints selected by centroid, roads, water polygons and Suzhou Creek centerline. Derived database under ODbL 1.0."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric architecture. Photographs were studied only; see building/references/reviewed.json."
+    }
+  ]
+}

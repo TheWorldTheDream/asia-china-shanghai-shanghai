@@ -1,0 +1,136 @@
+{
+  "usage": "开放照片视觉比对，仅保留事实观察与出处；建模不嵌入影像。",
+  "photos": {
+    "long1": {
+      "title": "File:20251129 Long Museum West Bund (II).jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund_%28II%29.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/20251129_Long_Museum_West_Bund_%28II%29.jpg/960px-20251129_Long_Museum_West_Bund_%28II%29.jpg",
+      "observation": "广场正面看见成对向内出挑的清水混凝土半拱、灰色竖向金属屏风及中央老煤料斗梁柱。"
+    },
+    "long2": {
+      "title": "File:20251129 Long Museum West Bund.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/20251129_Long_Museum_West_Bund.jpg/960px-20251129_Long_Museum_West_Bund.jpg",
+      "observation": "水平屋面、圆弧形悬挑下弦和室外贯通的煤漏斗廊；广场地面保留两列铁轨痕迹。"
+    },
+    "west1": {
+      "title": "File:Appearance of west bund museum shanghai, June 2020.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Lcsun",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Appearance_of_west_bund_museum_shanghai%2C_June_2020.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Appearance_of_west_bund_museum_shanghai%2C_June_2020.jpg/960px-Appearance_of_west_bund_museum_shanghai%2C_June_2020.jpg",
+      "observation": "有细银色竖梃与横缝的浅乳白玻璃面板，大块蓝灰通透端窗，广场为灰色铺装及方形树池。"
+    },
+    "west2": {
+      "title": "File:Ladder of West Bund Museum Shanghai, Jun 2020.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Lcsun",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ladder_of_West_Bund_Museum_Shanghai%2C_Jun_2020.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Ladder_of_West_Bund_Museum_Shanghai%2C_Jun_2020.jpg/960px-Ladder_of_West_Bund_Museum_Shanghai%2C_Jun_2020.jpg",
+      "observation": "宽大露天灰石阶梯通往较低入口檐顶的层面，阶梯扶手与矮墙为独立构件。"
+    },
+    "tank1": {
+      "title": "File:Appearance of Tank Shanghai,Jul 2020.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Lcsun",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Appearance_of_Tank_Shanghai%2CJul_2020.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Appearance_of_Tank_Shanghai%2CJul_2020.jpg/960px-Appearance_of_Tank_Shanghai%2CJul_2020.jpg",
+      "observation": "白色罐体旁为下沉广场的长条玻璃门厅，矩形钢结构展厅出挑形成带窗洞的盒状体。"
+    },
+    "tank2": {
+      "title": "File:Tank Shanghai 20210209 02.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Tigerzeng",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tank_Shanghai_20210209_02.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Tank_Shanghai_20210209_02.jpg/960px-Tank_Shanghai_20210209_02.jpg",
+      "observation": "白灰涂装工业圆罐，环状焊缝、黑色细护栏、圆形和长圆形小窗及白色圆管入口。"
+    },
+    "tankplan": {
+      "title": "File:Floor Plan of Tank Shanghai.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Lcsun",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Floor_Plan_of_Tank_Shanghai.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Floor_Plan_of_Tank_Shanghai.jpg/960px-Floor_Plan_of_Tank_Shanghai.jpg",
+      "observation": "现场导览牌示意五个罐的位置及入口、相邻展廊连接形式，佐证第2罐相对方位，并与 OSM 匿名圆形轮廓核对。"
+    },
+    "river": {
+      "title": "File:Xuhui Riverside Shanghai.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Livelikerw",
+      "license": "CC BY-SA 3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Xuhui_Riverside_Shanghai.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Xuhui_Riverside_Shanghai.jpg/960px-Xuhui_Riverside_Shanghai.jpg",
+      "observation": "2014 年历史滨江视角，岸边公寓多为浅灰米色带水平阳台和小型冠部，远景为玻璃高楼。只作为风貌线索，不推定当前各楼外立面。"
+    }
+  },
+  "landmarkViews": {
+    "long-museum-west-bund": [
+      "long1",
+      "long2"
+    ],
+    "west-bund-museum": [
+      "west1",
+      "west2"
+    ],
+    "tank-shanghai": [
+      "tank1",
+      "tank2",
+      "tankplan"
+    ]
+  },
+  "overrides": {
+    "9653742": {
+      "reference": "long1",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "curved_canopy"
+    },
+    "745277168": {
+      "reference": "west1",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat"
+    },
+    "725029867": {
+      "reference": "tank1",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "dome"
+    },
+    "725029868": {
+      "reference": "tank1",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "dome"
+    },
+    "725029869": {
+      "reference": "tank2",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "dome"
+    },
+    "725029870": {
+      "reference": "tank2",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "dome"
+    }
+  }
+}

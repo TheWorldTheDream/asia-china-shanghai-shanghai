@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai/hongkou",
+  "name": "上海市虹口区（北外滩 · 苏州河口）",
+  "nameEn": "Hongkou, Shanghai (North Bund · Suzhou Creek)",
+  "wgs84Origin": {
+    "lon": 121.4875,
+    "lat": 31.24815,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.4795,
+    31.2445,
+    121.4955,
+    31.2518
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "broadway-mansions",
+      "name": "上海大厦",
+      "nameEn": "Broadway Mansions",
+      "file": "landmarks/broadway-mansions.glb",
+      "wgs84": {
+        "lon": 121.4854927,
+        "lat": 31.246321,
+        "baseAltM": 3.04
+      },
+      "threejs": {
+        "positionM": [
+          -191.208,
+          3.04,
+          202.788
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          191.208,
+          3.04,
+          202.788
+        ],
+        "worldEnuPositionM": [
+          -191.208,
+          3.04,
+          -202.788
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -20278.8,
+          -19120.76,
+          304.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "shanghai-general-post-office",
+      "name": "上海邮政总局大楼",
+      "nameEn": "Shanghai General Post Office Building",
+      "file": "landmarks/shanghai-general-post-office.glb",
+      "wgs84": {
+        "lon": 121.4805682,
+        "lat": 31.2464719,
+        "baseAltM": 3.44
+      },
+      "threejs": {
+        "positionM": [
+          -660.296,
+          3.44,
+          186.057
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          660.296,
+          3.44,
+          186.057
+        ],
+        "worldEnuPositionM": [
+          -660.296,
+          3.44,
+          -186.057
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -18605.72,
+          -66029.65,
+          344.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "white-magnolia-plaza",
+      "name": "白玉兰广场·金光中心主塔",
+      "nameEn": "White Magnolia Plaza / Sinar Mas Center",
+      "file": "landmarks/white-magnolia-plaza.glb",
+      "wgs84": {
+        "lon": 121.4936224,
+        "lat": 31.2512718,
+        "baseAltM": 2.35
+      },
+      "threejs": {
+        "positionM": [
+          583.196,
+          2.35,
+          -346.126
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -583.196,
+          2.35,
+          -346.126
+        ],
+        "worldEnuPositionM": [
+          583.196,
+          2.35,
+          346.126
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          34612.56,
+          58319.61,
+          235.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

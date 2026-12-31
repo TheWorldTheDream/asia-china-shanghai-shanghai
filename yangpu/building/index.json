@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/shanghai/shanghai/yangpu",
+  "adcode": "310110",
+  "name": "上海市杨浦区（杨树浦 · 百年工业滨江）",
+  "nameEn": "Yangpu District, Shanghai (Yangshupu Industrial Riverfront)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 215
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-310110-yangshupu-waterworks",
+      "slug": "yangshupu-waterworks",
+      "tier": "LoD3-Hero",
+      "name": "杨树浦水厂 · 历史沿街建筑群",
+      "nameEn": "Yangshupu Waterworks – historic streetfront",
+      "lon": 121.52298,
+      "lat": 31.2545,
+      "heightM": 15.95,
+      "triangles": 87418,
+      "bytes": 6676428,
+      "sha256": "bbff1cc893087ef5d412f1c5477d645f23fb6db7f3a2513254226ae10fc9a254",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/yangshupu-waterworks.json",
+      "glbFile": "landmarks/yangshupu-waterworks.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310110-ren-ren-exhibition-hall",
+      "slug": "ren-ren-exhibition-hall",
+      "tier": "LoD3-Hero",
+      "name": "人人馆 · 杨浦滨江人民城市建设展示馆",
+      "nameEn": "Ren Ren Exhibition Hall",
+      "lon": 121.5331455,
+      "lat": 31.2553965,
+      "heightM": 8.35,
+      "triangles": 26700,
+      "bytes": 2041964,
+      "sha256": "0b62d5f7564234e8c0079fe76b65ad3c993eee918a692b9db37afaae85545963",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/ren-ren-exhibition-hall.json",
+      "glbFile": "landmarks/ren-ren-exhibition-hall.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310110-worldskills-museum",
+      "slug": "worldskills-museum",
+      "tier": "LoD3-Hero",
+      "name": "世界技能博物馆（永安栈房）",
+      "nameEn": "WorldSkills Museum (Wing On Warehouses)",
+      "lon": 121.5373098,
+      "lat": 31.2579078,
+      "heightM": 26,
+      "triangles": 40892,
+      "bytes": 3989384,
+      "sha256": "e0e1e8fbc68ec9d8ee52f814a570be82cb8878976984645c6bbf60a7e4d022a9",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/worldskills-museum.json",
+      "glbFile": "landmarks/worldskills-museum.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-310110-osm-dsm-urban-buildings",
+      "buildingsCount": 215,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

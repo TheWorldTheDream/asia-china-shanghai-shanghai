@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/shanghai/shanghai/putuo",
+  "landmarks": [
+    {
+      "id": "1000-trees",
+      "name": "天安千树一期",
+      "nameEn": "Tian An 1000 Trees Phase I",
+      "category": "civic",
+      "file": "landmarks/1000-trees.glb",
+      "lon": 121.44089,
+      "lat": 31.2508705,
+      "baseAltM": 2.66,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1078943456
+      ],
+      "heightM": 60,
+      "description": "沿苏州河升起的九层退台式商业综合体。混凝土花坛柱与树冠勾勒起伏的绿色街景。",
+      "descriptionEn": "Nine-storey terraced mall with sculpted planted columns above Suzhou Creek.",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_putuo_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "triangles": 135319,
+        "vertices": 186463,
+        "bytes": 7818040,
+        "primitives": 10
+      },
+      "focusYawDeg": 132,
+      "focusPitchDeg": 14,
+      "focusDistanceM": 238
+    },
+    {
+      "id": "m50-creative-park",
+      "name": "M50 创意园入口厂房组",
+      "nameEn": "M50 Creative Park Historic Entry Buildings",
+      "category": "civic",
+      "file": "landmarks/m50-creative-park.glb",
+      "lon": 121.4444,
+      "lat": 31.24995,
+      "baseAltM": 2.77,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        206601794,
+        356865077,
+        356865093,
+        698917394,
+        698917396,
+        698917397,
+        698917395
+      ],
+      "heightM": 16.2,
+      "description": "旧纺织厂入口巷道、钢窗、外挑廊台和保留的厂房立面。",
+      "descriptionEn": "Historic textile mill entrance buildings with steel windows, walkways and factory facades.",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_putuo_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "triangles": 38368,
+        "vertices": 76726,
+        "bytes": 3438756,
+        "primitives": 7
+      },
+      "focusYawDeg": 132,
+      "focusPitchDeg": 40,
+      "focusDistanceM": 132
+    },
+    {
+      "id": "yichang-fire-station",
+      "name": "宜昌路救火会大楼旧址",
+      "nameEn": "Former Yichang Road Fire Station",
+      "category": "civic",
+      "file": "landmarks/yichang-fire-station.glb",
+      "lon": 121.4327975,
+      "lat": 31.2492205,
+      "baseAltM": 3.17,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 15,
+      "replacesOsmIds": [
+        495706415,
+        495706416
+      ],
+      "heightM": 42,
+      "description": "宜昌路与苏州河之间的四层消防站，瞭望塔向上收拢，塔顶八角敞亭内悬有铜钟。",
+      "descriptionEn": "A four-storey fire station on Suzhou Creek with a tapering watchtower and an open octagonal belfry.",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_putuo_fire_station.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "triangles": 32746,
+        "vertices": 63835,
+        "bytes": 2453644,
+        "primitives": 13
+      },
+      "focusYawDeg": -155,
+      "focusPitchDeg": 18,
+      "focusDistanceM": 100
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai snapshot 2026-12-30T21:21:26Z. Building outlines and road/water ways, including both banks of the Suzhou Creek bend. ODbL database lineage. See README.md for reconstruction."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original procedural architecture, geometry and materials. See building/ for verified observations; no reference photography distributed."
+    }
+  ]
+}

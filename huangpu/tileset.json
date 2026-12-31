@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        2.120278335,
+        0.545136139,
+        2.120400508,
+        0.545345578,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.8527632515,
+      -0.5222976516,
+      0.0,
+      0.0,
+      0.2708761182,
+      -0.4422635227,
+      0.8550024007,
+      0.0,
+      -0.446565746,
+      0.7291146272,
+      0.51862404,
+      0.0,
+      -2850825.2523,
+      4654585.3771,
+      3288673.2547,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            2.120278335,
+            0.545136139,
+            2.120400508,
+            0.545345578,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120278335,
+            0.545136139,
+            2.120400508,
+            0.545345578,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120278335,
+            0.545136139,
+            2.120400508,
+            0.545345578,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120278335,
+            0.545136139,
+            2.120400508,
+            0.545345578,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                2.120278335,
+                0.545136139,
+                2.120400508,
+                0.545345578,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120283479,
+                0.545239254,
+                2.120325367,
+                0.545281142,
+                -20.0,
+                110.79
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -191.034,
+              122.859,
+              3.79,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/peace-hotel-north.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120299897,
+                0.545195742,
+                2.120341785,
+                0.545237629,
+                -20.0,
+                113.18
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -101.418,
+              -153.56,
+              3.98,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/customs-house.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120298473,
+                0.545184385,
+                2.120340361,
+                0.545226273,
+                -20.0,
+                88.99000000000001
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -109.192,
+              -225.705,
+              3.99,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/hsbc-building.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

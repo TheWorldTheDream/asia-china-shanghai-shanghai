@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai/jingan",
+  "name": "上海市静安区（静安寺 · 南京西路）",
+  "nameEn": "Jing'an District, Shanghai (Jing'an Temple · West Nanjing Road)",
+  "wgs84Origin": {
+    "lon": 121.443,
+    "lat": 31.22475,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.436,
+    31.2215,
+    121.45,
+    31.228
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "jingan-temple",
+      "name": "静安寺",
+      "nameEn": "Jing'an Temple",
+      "file": "landmarks/jingan-temple.glb",
+      "wgs84": {
+        "lon": 121.4406555,
+        "lat": 31.2254134,
+        "baseAltM": 3.12
+      },
+      "threejs": {
+        "positionM": [
+          -223.383,
+          3.12,
+          -73.553
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          223.383,
+          3.12,
+          -73.553
+        ],
+        "worldEnuPositionM": [
+          -223.383,
+          3.12,
+          73.553
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7355.34,
+          -22338.31,
+          312.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "wheelock-square",
+      "name": "会德丰国际广场",
+      "nameEn": "Wheelock Square",
+      "file": "landmarks/wheelock-square.glb",
+      "wgs84": {
+        "lon": 121.4402308,
+        "lat": 31.2235274,
+        "baseAltM": 3.34
+      },
+      "threejs": {
+        "positionM": [
+          -263.848,
+          3.34,
+          135.554
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          263.848,
+          3.34,
+          135.554
+        ],
+        "worldEnuPositionM": [
+          -263.848,
+          3.34,
+          -135.554
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -13555.37,
+          -26384.83,
+          334.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "paramount-ballroom",
+      "name": "百乐门",
+      "nameEn": "The Paramount Ballroom",
+      "file": "landmarks/paramount-ballroom.glb",
+      "wgs84": {
+        "lon": 121.4394407,
+        "lat": 31.2254649,
+        "baseAltM": 3.22
+      },
+      "threejs": {
+        "positionM": [
+          -339.129,
+          3.22,
+          -79.263
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          339.129,
+          3.22,
+          -79.263
+        ],
+        "worldEnuPositionM": [
+          -339.129,
+          3.22,
+          79.263
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7926.33,
+          -33912.87,
+          322.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

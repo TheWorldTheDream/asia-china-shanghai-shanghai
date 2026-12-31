@@ -1,0 +1,247 @@
+{
+  "usage": "Only factual visual observation; no source photographs are embedded or included in distribution.",
+  "photos": {
+    "paramount-modern": {
+      "title": "File:Paramount Ballroom.JPG",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Fayhoo",
+      "license": "CC BY-SA 3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Paramount_Ballroom.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Paramount_Ballroom.JPG/960px-Paramount_Ballroom.JPG",
+      "observation": "现存转角圆形流线与竖向分隔金属玻璃饰面，白色分节塔冠；主体翼楼层高显著。"
+    },
+    "paramount-history": {
+      "title": "File:Paramount-百樂門 Theatre.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Onedesign23",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Paramount-%E7%99%BE%E6%A8%82%E9%96%80_Theatre.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Paramount-%E7%99%BE%E6%A8%82%E9%96%80_Theatre.jpg/960px-Paramount-%E7%99%BE%E6%A8%82%E9%96%80_Theatre.jpg",
+      "observation": "1994年早期街景照片，未覆盖镜面玻璃时的三层主体、细长窗、转角高耸圆柱冠塔。"
+    },
+    "wheelock-front": {
+      "title": "File:Shanghai Wheelock Square 20260417.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "DvTor8303",
+      "license": "CC0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Wheelock_Square_20260417.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Shanghai_Wheelock_Square_20260417.jpg/960px-Shanghai_Wheelock_Square_20260417.jpg",
+      "observation": "华山路地面视角，带深灰避难层带的蓝灰玻璃面，顶缘向角部逐段降低，底层大堂折出。"
+    },
+    "wheelock-side": {
+      "title": "File:Shanghai Wheelock Square 20260418.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "DvTor8303",
+      "license": "CC0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Wheelock_Square_20260418.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Shanghai_Wheelock_Square_20260418.jpg/960px-Shanghai_Wheelock_Square_20260418.jpg",
+      "observation": "延安高架视角，塔体两侧大尺度平面与细窄转角；银蓝玻璃与顶部局部遮蔽深色设备层。"
+    },
+    "temple-courtyard": {
+      "title": "File:2024-Apr Jing-an Temple 静安寺 Shanghai 01.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Chainwit.",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_01.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_01.jpg/960px-2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_01.jpg",
+      "observation": "内院透视，柚木深褐立柱、浅色栏杆和檐口，两层重檐铜瓦，东西侧厢房屋面偏深。"
+    },
+    "temple-close": {
+      "title": "File:2024-Apr Jing-an Temple 静安寺 Shanghai 05.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Chainwit.",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_05.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_05.jpg/960px-2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_05.jpg",
+      "observation": "木格窗、石柱、白色连廊雕栏分层结构。"
+    },
+    "temple-night": {
+      "title": "File:Side view and pagoda of Jing'an Temple, Shanghai, at night.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "David Leo Veksler",
+      "license": "CC BY-SA 2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Side_view_and_pagoda_of_Jing%27an_Temple%2C_Shanghai%2C_at_night.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Side_view_and_pagoda_of_Jing%27an_Temple%2C_Shanghai%2C_at_night.jpg/960px-Side_view_and_pagoda_of_Jing%27an_Temple%2C_Shanghai%2C_at_night.jpg",
+      "observation": "实拍宝塔与大殿屋檐、梁柱层间金黄色灯带和亮金塔刹。"
+    }
+  },
+  "landmarkViews": {
+    "jingan-temple": [
+      "temple-courtyard",
+      "temple-close",
+      "temple-night"
+    ],
+    "wheelock-square": [
+      "wheelock-front",
+      "wheelock-side"
+    ],
+    "paramount-ballroom": [
+      "paramount-modern",
+      "paramount-history"
+    ]
+  },
+  "overrides": {
+    "185830584": {
+      "reference": "wheelock-front",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "illuminated_crown",
+      "roofMaterial": "mat_metal_anodized_silver"
+    },
+    "206349164": {
+      "reference": "paramount-modern",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "illuminated_crown",
+      "roofMaterial": "mat_metal_anodized_silver"
+    },
+    "1246090668": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090669": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090670": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090671": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090672": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090673": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090674": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090675": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090676": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090677": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090678": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090679": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090680": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090681": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090682": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090683": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090684": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090685": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090686": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090687": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    },
+    "1246090688": {
+      "reference": "temple-courtyard",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "pitched_hip",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan"
+    }
+  },
+  "financialGlass": "mat_glass_curtain_sky"
+}

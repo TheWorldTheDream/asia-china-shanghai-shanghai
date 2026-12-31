@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai/yangpu",
+  "name": "上海市杨浦区（杨树浦 · 百年工业滨江）",
+  "nameEn": "Yangpu District, Shanghai (Yangshupu Industrial Riverfront)",
+  "wgs84Origin": {
+    "lon": 121.526,
+    "lat": 31.2559,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.513,
+    31.2488,
+    121.539,
+    31.263
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "yangshupu-waterworks",
+      "name": "杨树浦水厂 · 历史沿街建筑群",
+      "nameEn": "Yangshupu Waterworks – historic streetfront",
+      "file": "landmarks/yangshupu-waterworks.glb",
+      "wgs84": {
+        "lon": 121.52298,
+        "lat": 31.2545,
+        "baseAltM": 3.902
+      },
+      "threejs": {
+        "positionM": [
+          -287.65,
+          3.902,
+          155.223
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          287.65,
+          3.902,
+          155.223
+        ],
+        "worldEnuPositionM": [
+          -287.65,
+          3.902,
+          -155.223
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -15522.34,
+          -28765.0,
+          390.2
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "ren-ren-exhibition-hall",
+      "name": "人人馆 · 杨浦滨江人民城市建设展示馆",
+      "nameEn": "Ren Ren Exhibition Hall",
+      "file": "landmarks/ren-ren-exhibition-hall.glb",
+      "wgs84": {
+        "lon": 121.5331455,
+        "lat": 31.2553965,
+        "baseAltM": 4.024
+      },
+      "threejs": {
+        "positionM": [
+          680.597,
+          4.024,
+          55.825
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -680.597,
+          4.024,
+          55.825
+        ],
+        "worldEnuPositionM": [
+          680.597,
+          4.024,
+          -55.825
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -5582.5,
+          68059.71,
+          402.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "worldskills-museum",
+      "name": "世界技能博物馆（永安栈房）",
+      "nameEn": "WorldSkills Museum (Wing On Warehouses)",
+      "file": "landmarks/worldskills-museum.glb",
+      "wgs84": {
+        "lon": 121.5373098,
+        "lat": 31.2579078,
+        "baseAltM": 4.548
+      },
+      "threejs": {
+        "positionM": [
+          1077.24,
+          4.548,
+          -222.613
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1077.24,
+          4.548,
+          -222.613
+        ],
+        "worldEnuPositionM": [
+          1077.24,
+          4.548,
+          222.613
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          22261.25,
+          107723.98,
+          454.8
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

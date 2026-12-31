@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310107-yichang-fire-station",
+  "slug": "yichang-fire-station",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/putuo",
+  "adcode": "310107",
+  "name": "宜昌路救火会大楼旧址",
+  "nameEn": "Former Yichang Road Fire Station",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.4327975,
+    "lat": 31.2492205,
+    "baseAltM": 3.17,
+    "yawDeg": 0,
+    "cutoutRadiusM": 15,
+    "replacesOsmIds": [
+      495706415,
+      495706416
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "宜昌路救火会大楼旧址",
+    "officialNameEn": "Former Yichang Road Fire Station",
+    "address": "上海市普陀区宜昌路216号",
+    "yearBuilt": 1932,
+    "architecturalHeightM": 42,
+    "structuralHeightM": 42,
+    "floors": 4,
+    "towerLevels": 13,
+    "structuralSystem": "钢筋混凝土主楼以竖向窗间墙组织立面。主楼原有四层，局部增至六层。中庭设逐层向内收分的方形瞭望塔。",
+    "keyFeaturesVerified": [
+      "主楼正面朝宜昌路弯道，底层三樘红色车库门各有四扇。上部三组竖向窗带与车库对齐。",
+      "浅色墙面衬托红褐面砖和白色勾缝。二、三层细长方窗之间有贯通的浅色竖向壁柱，四层为组合钢窗。",
+      "苏州河一侧墙体加高，沿河立面有成对竖窗与横向檐口。屋顶可见低矮女儿墙和外置设备。",
+      "普陀区政府记载瞭望塔高 42 米。方塔正面有成对狭窗，顶部设八角形敞亭，内悬铜钟。"
+    ],
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush"
+    ],
+    "nightLighting": {
+      "signature": "夜景照片显示暖白檐口、暖色亭顶及车库上方的立面照明。模型以青色塔身泛光近似“梦幻苏河”光影秀的蓝色阶段，场景模式可改变色调。灯具规格及安装位置为推断，未复刻投影动画。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "yichang_luminaires"
+      ]
+    },
+    "referenceSources": [
+      "https://www.shpt.gov.cn/sp/ptljz/20251010/964162.html",
+      "https://www.shanghai.gov.cn/gwk/search/content/7ff2b05f22f7408db854798f52b91b4e",
+      "https://www.shpt.gov.cn/zhengwu/wbcg-wljwhyc/2024/106/163758/b91c233608204309aad9254cfbfef98a.pdf#page=2",
+      "https://www.openstreetmap.org/way/495706415",
+      "https://www.openstreetmap.org/way/495706416"
+    ],
+    "photoReferences": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:IChang_Road_Fire_Station.jpg",
+        "author": "Legolas1024",
+        "license": "CC-BY-SA-4.0",
+        "observation": "街口看正立面，三开间车库、窗格、浅色窗间墙和方塔轴线清晰可见。"
+      },
+      {
+        "url": "https://www.shpt.gov.cn/sp/ptljz/20251010/964162.html",
+        "observation": "新近实景中车库门上部为红框玻璃，下部为红、深灰两段，门楣为红色横带。"
+      },
+      {
+        "url": "https://www.shpt.gov.cn/bm-ms/20250723/961963.html",
+        "observation": "从苏州河方向核对塔身收分、沿河侧增建楼层、屋面、成排窄窗及空调机组。"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_20327357",
+        "observation": "“梦幻苏河”小节两张照片可见塔身投影、八角亭与主楼檐口夜景。"
+      }
+    ],
+    "modelAssumptions": [
+      "照片仅供目视考证。塔楼和主楼位置采用 OpenStreetMap 的两个轮廓，塔身按实拍恢复为方形。采用普陀区政府公布的 42 米塔高，取亭顶为最高点，略去天线。",
+      "主楼屋面约 17.5 米、沿河增建部分约 21.5 米。除塔高外，楼层标高、开间、设备和背街立面由照片与占地轮廓估算，未做实地测绘。"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/yichang-fire-station.glb",
+    "regionPath": "asia/china/shanghai/shanghai/putuo/landmarks/yichang-fire-station.glb",
+    "sha256": "0ae9c9b7b6c2ea44a12dad6b30b81647542e8e3b78dc5a3f73605c220a1a74b7",
+    "bytes": 2453644,
+    "vertices": 63835,
+    "triangles": 32746,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "yichang_luminaires"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_putuo_fire_station.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

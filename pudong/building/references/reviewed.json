@@ -1,0 +1,158 @@
+{
+  "usage": "目视比对建筑外观、材质与灯光。仅保留出处与观察记录，照片不随模型分发。",
+  "photos": {
+    "river": {
+      "title": "File:Shanghai, China skyline.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai%2C_China_skyline.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Shanghai%2C_China_skyline.jpg/960px-Shanghai%2C_China_skyline.jpg",
+      "observation": "从外滩东望。震旦大厦反射金色，花旗大厦玻璃偏深，未来资产大厦偏青绿。香格里拉酒店外墙较浅，南侧住宅有连续的水平阳台。"
+    },
+    "night": {
+      "title": "File:Lujiazui skyline across the Huangpu River at night Shanghai dllu.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Daniel Lu (dllu)",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg/960px-Lujiazui_skyline_across_the_Huangpu_River_at_night_Shanghai_dllu.jpg",
+      "observation": "电视塔球面亮粉紫色，上海中心塔顶可见蓝色光带，环球金融中心的发光棱线围合梯形开口，金茂尖顶明亮。"
+    },
+    "street": {
+      "title": "File:Shanghai Tower, Shanghai World Financial Center and Jin Mao Tower 20251126.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg/960px-Shanghai_Tower%2C_Shanghai_World_Financial_Center_and_Jin_Mao_Tower_20251126.jpg",
+      "observation": "花园石桥路附近仰视三塔。上海中心的玻璃幕墙向上扭转，裙房呈暖金色，金茂大厦的金属竖梃和密檐清晰可见。"
+    },
+    "aerial": {
+      "title": "File:20191114 Lujiazui from Shanghai Tower-1.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Balon Greyjoy",
+      "license": "CC0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20191114_Lujiazui_from_Shanghai_Tower-1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/20191114_Lujiazui_from_Shanghai_Tower-1.jpg/960px-20191114_Lujiazui_from_Shanghai_Tower-1.jpg",
+      "observation": "从上海中心俯视，环球金融中心的屋面为狭长设备平台。北侧有深色玻璃、石材和局部金属装饰的塔楼，沿江住宅多为浅色。"
+    },
+    "ring": {
+      "title": "File:Lujiazui Roundabout eastward view 20231209153318.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "XiaYZ2023",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lujiazui_Roundabout_eastward_view_20231209153318.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Lujiazui_Roundabout_eastward_view_20231209153318.jpg/960px-Lujiazui_Roundabout_eastward_view_20231209153318.jpg",
+      "observation": "陆家嘴环岛向东，国金中心两座塔楼呈银蓝色，商业裙房退入高架步道后方。街道两侧有成排树木。"
+    }
+  },
+  "landmarkViews": {
+    "shanghai-tower": [
+      "street",
+      "river",
+      "night",
+      "ring"
+    ],
+    "jin-mao-tower": [
+      "street",
+      "night",
+      "river"
+    ],
+    "shanghai-world-financial-center": [
+      "street",
+      "aerial",
+      "night",
+      "river"
+    ]
+  },
+  "overrides": {
+    "164970992": {
+      "reference": "river",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_gold",
+      "roofShape": "illuminated_crown",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "520990202": {
+      "reference": "river",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofShape": "illuminated_crown",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "448242492": {
+      "reference": "river",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofShape": "illuminated_crown",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "281580982": {
+      "reference": "river",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "stepped_parapet",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "281583582": {
+      "reference": "river",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "stepped_parapet",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "164968674": {
+      "reference": "ring",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "illuminated_crown",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "423304682": {
+      "reference": "ring",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "illuminated_crown",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "526005642": {
+      "reference": "ring",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "skylight_atrium",
+      "roofMaterial": "mat_concrete_architectural",
+      "podiumMaterial": "mat_facade_retail_podium"
+    },
+    "40778038": {
+      "reference": "night",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_clear_structural",
+      "roofShape": "antenna",
+      "roofMaterial": "mat_concrete_architectural",
+      "profile": "oriental-pearl"
+    },
+    "10691100": {
+      "reference": "street",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "landmark_cutout",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "165792123": {
+      "reference": "street",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "landmark_cutout",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "376075961": {
+      "reference": "street",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "landmark_cutout",
+      "roofMaterial": "mat_concrete_architectural"
+    }
+  },
+  "financialGlass": "mat_glass_curtain_sky"
+}

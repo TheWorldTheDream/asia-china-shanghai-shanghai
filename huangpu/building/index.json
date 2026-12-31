@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/shanghai/shanghai/huangpu",
+  "adcode": "310101",
+  "name": "上海市黄浦区（外滩 · 苏州河口）",
+  "nameEn": "Huangpu, Shanghai (The Bund and Suzhou Creek)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 228
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-310101-peace-hotel-north",
+      "slug": "peace-hotel-north",
+      "tier": "LoD3-Hero",
+      "name": "和平饭店北楼",
+      "nameEn": "Peace Hotel (Sassoon House)",
+      "lon": 121.4844947,
+      "lat": 31.2411081,
+      "heightM": 77,
+      "triangles": 59300,
+      "bytes": 4525548,
+      "sha256": "11437a6503ef96ab2d58070aaebb0c0d4006d5a2e0267c90191a5b3fb7e80d80",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/peace-hotel-north.json",
+      "glbFile": "landmarks/peace-hotel-north.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310101-customs-house",
+      "slug": "customs-house",
+      "tier": "LoD3-Hero",
+      "name": "江海关大楼",
+      "nameEn": "Shanghai Custom House",
+      "lon": 121.4854354,
+      "lat": 31.238615,
+      "heightM": 79.2,
+      "triangles": 43196,
+      "bytes": 3268096,
+      "sha256": "ce0732f74a2c6aa01fdf961081f6aaa5279749c13e2931d8215704ec8903662d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/customs-house.json",
+      "glbFile": "landmarks/customs-house.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310101-hsbc-building",
+      "slug": "hsbc-building",
+      "tier": "LoD3-Hero",
+      "name": "汇丰银行大楼旧址",
+      "nameEn": "Former HSBC Building",
+      "lon": 121.4853538,
+      "lat": 31.2379643,
+      "heightM": 55,
+      "triangles": 46294,
+      "bytes": 3308880,
+      "sha256": "6b96e2ef3aeb4f49211515e86c6eff448d14613d077c9717d0bbf13c92108a13",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hsbc-building.json",
+      "glbFile": "landmarks/hsbc-building.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-310101-osm-dsm-urban-buildings",
+      "buildingsCount": 228,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

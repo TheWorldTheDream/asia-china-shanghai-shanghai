@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        2.120365602,
+        0.545118685,
+        2.120714668,
+        0.545394447,
+        -30.0,
+        665.89
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.8525945645,
+      -0.5225729696,
+      0.0,
+      0.0,
+      0.2710111065,
+      -0.4421633145,
+      0.8550114522,
+      0.0,
+      -0.4468058736,
+      0.7289781168,
+      0.5186091173,
+      0.0,
+      -2852358.0522,
+      4653713.6681,
+      3288578.457,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            2.120365602,
+            0.545118685,
+            2.120714668,
+            0.545394447,
+            -30.0,
+            665.89
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120365602,
+            0.545118685,
+            2.120714668,
+            0.545394447,
+            -30.0,
+            665.89
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120365602,
+            0.545118685,
+            2.120714668,
+            0.545394447,
+            -30.0,
+            665.89
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.120365602,
+            0.545118685,
+            2.120714668,
+            0.545394447,
+            -30.0,
+            665.89
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                2.120365602,
+                0.545118685,
+                2.120714668,
+                0.545394447,
+                -30.0,
+                665.89
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120576273,
+                0.545142329,
+                2.120618161,
+                0.545184217,
+                -20.0,
+                665.02
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -355.282,
+              -381.993,
+              3.02,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/shanghai-tower.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120607164,
+                0.545160168,
+                2.120649052,
+                0.545202056,
+                -20.0,
+                525.26
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -186.672,
+              -268.669,
+              3.26,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/shanghai-world-financial-center.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.120578452,
+                0.545171951,
+                2.120620339,
+                0.545213839,
+                -20.0,
+                453.8
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -343.393,
+              -193.818,
+              3.3,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/jin-mao-tower.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

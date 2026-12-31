@@ -1,0 +1,2880 @@
+{
+  "schemaVersion": "theworld.metro-engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai",
+  "buildId": "metro-3c7b8d129816",
+  "name": "上海市中心城区 · 黄浦江与苏州河",
+  "nameEn": "Central Shanghai",
+  "wgs84Origin": {
+    "lon": 121.4725,
+    "lat": 31.213,
+    "altM": 0
+  },
+  "bounds": [
+    121.404,
+    31.161,
+    121.541,
+    31.265
+  ],
+  "waterLevelM": 0.0,
+  "ogc3DTileset": "tileset.json",
+  "ogc3DTilesetLow": "tileset-low.json",
+  "coordinateConventions": {
+    "sourceGlb": "Right-handed glTF meters (+X East, +Y Up, -Z North).",
+    "unity": "Left-handed glTFast meters (-X East, +Y Up, -Z North).",
+    "unreal": "Left-handed UE5 centimeters (+X North, +Y East, +Z Up).",
+    "placement": "All positions are relative to the city origin. Apply translation and axis scale on the parent, then rotate its child GLB locally (T S R). Landmark positions already include the district offset.",
+    "verticalDatum": "EGM2008 orthometric",
+    "ecef": "One tangent plane at the city origin. Origin altitude used directly, without a geoid correction or Earth curvature within the scene."
+  },
+  "loadPolicy": {
+    "selection": "Choose one complete tier. All file paths resolve from this directory.",
+    "low": "Context terrain.low, water and buildings.low across the entire city.",
+    "high": "Context terrain.mid, water, roads and buildings.mid outside district cores, plus all districtLayers buildings.mid and all landmarks."
+  },
+  "contextTiles": [
+    {
+      "id": "r0c0",
+      "bounds": [
+        121.404,
+        31.230333333333334,
+        121.44966666666666,
+        31.265
+      ],
+      "wgs84Origin": {
+        "lon": 121.42683333333332,
+        "lat": 31.247666666666667,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c0/terrain/terrain-low.glb",
+          "mid": "r0c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c0/buildings/low.glb",
+          "mid": "r0c0/buildings/mid.glb"
+        },
+        "water": "r0c0/water/water.glb",
+        "roads": "r0c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -4351.641,
+          0.0,
+          -3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unity": {
+        "positionM": [
+          4351.641,
+          0.0,
+          -3843.601
+        ],
+        "worldEnuPositionM": [
+          -4351.641,
+          0.0,
+          3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          384360.12,
+          -435164.05,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994603356,
+          1.000365133558,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r0c1",
+      "bounds": [
+        121.44966666666666,
+        31.230333333333334,
+        121.49533333333333,
+        31.265
+      ],
+      "wgs84Origin": {
+        "lon": 121.4725,
+        "lat": 31.247666666666667,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c1/terrain/terrain-low.glb",
+          "mid": "r0c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c1/buildings/low.glb",
+          "mid": "r0c1/buildings/mid.glb"
+        },
+        "water": "r0c1/water/water.glb",
+        "roads": "r0c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          0.0,
+          0.0,
+          -3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -0.0,
+          0.0,
+          -3843.601
+        ],
+        "worldEnuPositionM": [
+          0.0,
+          0.0,
+          3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          384360.12,
+          0.0,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994603356,
+          1.000365133558,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r0c2",
+      "bounds": [
+        121.49533333333333,
+        31.230333333333334,
+        121.541,
+        31.265
+      ],
+      "wgs84Origin": {
+        "lon": 121.51816666666667,
+        "lat": 31.247666666666667,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c2/terrain/terrain-low.glb",
+          "mid": "r0c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c2/buildings/low.glb",
+          "mid": "r0c2/buildings/mid.glb"
+        },
+        "water": "r0c2/water/water.glb",
+        "roads": "r0c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          4351.641,
+          0.0,
+          -3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4351.641,
+          0.0,
+          -3843.601
+        ],
+        "worldEnuPositionM": [
+          4351.641,
+          0.0,
+          3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          384360.12,
+          435164.05,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994603356,
+          1.000365133558,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r1c0",
+      "bounds": [
+        121.404,
+        31.195666666666668,
+        121.44966666666666,
+        31.230333333333334
+      ],
+      "wgs84Origin": {
+        "lon": 121.42683333333332,
+        "lat": 31.213,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c0/terrain/terrain-low.glb",
+          "mid": "r1c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c0/buildings/low.glb",
+          "mid": "r1c0/buildings/mid.glb"
+        },
+        "water": "r1c0/water/water.glb",
+        "roads": "r1c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -4351.641,
+          0.0,
+          -0.0
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unity": {
+        "positionM": [
+          4351.641,
+          0.0,
+          -0.0
+        ],
+        "worldEnuPositionM": [
+          -4351.641,
+          0.0,
+          0.0
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          0.0,
+          -435164.05,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r1c1",
+      "bounds": [
+        121.44966666666666,
+        31.195666666666668,
+        121.49533333333333,
+        31.230333333333334
+      ],
+      "wgs84Origin": {
+        "lon": 121.4725,
+        "lat": 31.213,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c1/terrain/terrain-low.glb",
+          "mid": "r1c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c1/buildings/low.glb",
+          "mid": "r1c1/buildings/mid.glb"
+        },
+        "water": "r1c1/water/water.glb",
+        "roads": "r1c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "worldEnuPositionM": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r1c2",
+      "bounds": [
+        121.49533333333333,
+        31.195666666666668,
+        121.541,
+        31.230333333333334
+      ],
+      "wgs84Origin": {
+        "lon": 121.51816666666667,
+        "lat": 31.213,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c2/terrain/terrain-low.glb",
+          "mid": "r1c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c2/buildings/low.glb",
+          "mid": "r1c2/buildings/low.glb"
+        },
+        "water": "r1c2/water/water.glb",
+        "roads": "r1c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          4351.641,
+          0.0,
+          -0.0
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4351.641,
+          0.0,
+          -0.0
+        ],
+        "worldEnuPositionM": [
+          4351.641,
+          0.0,
+          0.0
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          0.0,
+          435164.05,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r2c0",
+      "bounds": [
+        121.404,
+        31.161,
+        121.44966666666666,
+        31.195666666666668
+      ],
+      "wgs84Origin": {
+        "lon": 121.42683333333332,
+        "lat": 31.178333333333335,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c0/terrain/terrain-low.glb",
+          "mid": "r2c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c0/buildings/low.glb",
+          "mid": "r2c0/buildings/low.glb"
+        },
+        "water": "r2c0/water/water.glb",
+        "roads": "r2c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -4351.641,
+          0.0,
+          3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unity": {
+        "positionM": [
+          4351.641,
+          0.0,
+          3843.601
+        ],
+        "worldEnuPositionM": [
+          -4351.641,
+          0.0,
+          -3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -384360.12,
+          -435164.05,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005393244,
+          0.99963549889,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r2c1",
+      "bounds": [
+        121.44966666666666,
+        31.161,
+        121.49533333333333,
+        31.195666666666668
+      ],
+      "wgs84Origin": {
+        "lon": 121.4725,
+        "lat": 31.178333333333335,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c1/terrain/terrain-low.glb",
+          "mid": "r2c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c1/buildings/low.glb",
+          "mid": "r2c1/buildings/mid.glb"
+        },
+        "water": "r2c1/water/water.glb",
+        "roads": "r2c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          0.0,
+          0.0,
+          3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -0.0,
+          0.0,
+          3843.601
+        ],
+        "worldEnuPositionM": [
+          0.0,
+          0.0,
+          -3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -384360.12,
+          0.0,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005393244,
+          0.99963549889,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r2c2",
+      "bounds": [
+        121.49533333333333,
+        31.161,
+        121.541,
+        31.195666666666668
+      ],
+      "wgs84Origin": {
+        "lon": 121.51816666666667,
+        "lat": 31.178333333333335,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c2/terrain/terrain-low.glb",
+          "mid": "r2c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c2/buildings/low.glb",
+          "mid": "r2c2/buildings/low.glb"
+        },
+        "water": "r2c2/water/water.glb",
+        "roads": "r2c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          4351.641,
+          0.0,
+          3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4351.641,
+          0.0,
+          3843.601
+        ],
+        "worldEnuPositionM": [
+          4351.641,
+          0.0,
+          -3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -384360.12,
+          435164.05,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005393244,
+          0.99963549889,
+          1
+        ]
+      }
+    }
+  ],
+  "districtLayers": [
+    {
+      "id": "asia/china/shanghai/shanghai/hongkou",
+      "bounds": [
+        121.4795,
+        31.2445,
+        121.4955,
+        31.2518
+      ],
+      "wgs84Origin": {
+        "lon": 121.4875,
+        "lat": 31.24815,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../hongkou/buildings/mid.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          1429.371,
+          0.0,
+          -3897.19
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000370228838,
+          1,
+          0.999994528091
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1429.371,
+          0.0,
+          -3897.19
+        ],
+        "worldEnuPositionM": [
+          1429.371,
+          0.0,
+          3897.19
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000370228838,
+          1,
+          0.999994528091
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          389718.99,
+          142937.1,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994528091,
+          1.000370228838,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/huangpu",
+      "bounds": [
+        121.483,
+        31.234,
+        121.49,
+        31.246
+      ],
+      "wgs84Origin": {
+        "lon": 121.4865,
+        "lat": 31.24,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "districts/huangpu-mid.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          1334.08,
+          0.0,
+          -2993.574
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00028432835,
+          1,
+          0.999995797137
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1334.08,
+          0.0,
+          -2993.574
+        ],
+        "worldEnuPositionM": [
+          1334.08,
+          0.0,
+          2993.574
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00028432835,
+          1,
+          0.999995797137
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          299357.4,
+          133407.96,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995797137,
+          1.00028432835,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/pudong",
+      "bounds": [
+        121.488,
+        31.233,
+        121.508,
+        31.2488
+      ],
+      "wgs84Origin": {
+        "lon": 121.505,
+        "lat": 31.239,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "districts/pudong-mid.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          3096.97,
+          0.0,
+          -2882.701
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000273790824,
+          1,
+          0.999995952836
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3096.97,
+          0.0,
+          -2882.701
+        ],
+        "worldEnuPositionM": [
+          3096.97,
+          0.0,
+          2882.701
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000273790824,
+          1,
+          0.999995952836
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          288270.09,
+          309697.04,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995952836,
+          1.000273790824,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/changning",
+      "bounds": [
+        121.408,
+        31.2174,
+        121.4176,
+        31.2281
+      ],
+      "wgs84Origin": {
+        "lon": 121.4128,
+        "lat": 31.22275,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../changning/buildings/mid.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          -5688.896,
+          0.0,
+          -1081.013
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000102629847,
+          1,
+          0.999998482537
+        ]
+      },
+      "unity": {
+        "positionM": [
+          5688.896,
+          0.0,
+          -1081.013
+        ],
+        "worldEnuPositionM": [
+          -5688.896,
+          0.0,
+          1081.013
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000102629847,
+          1,
+          0.999998482537
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          108101.28,
+          -568889.65,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998482537,
+          1.000102629847,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/jingan",
+      "bounds": [
+        121.436,
+        31.2215,
+        121.45,
+        31.228
+      ],
+      "wgs84Origin": {
+        "lon": 121.443,
+        "lat": 31.22475,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../jingan/buildings/mid.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          -2811.096,
+          0.0,
+          -1302.759
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000123688309,
+          1,
+          0.99999817123
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2811.096,
+          0.0,
+          -1302.759
+        ],
+        "worldEnuPositionM": [
+          -2811.096,
+          0.0,
+          1302.759
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000123688309,
+          1,
+          0.99999817123
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          130275.91,
+          -281109.63,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999817123,
+          1.000123688309,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/putuo",
+      "bounds": [
+        121.43,
+        31.246,
+        121.447,
+        31.256
+      ],
+      "wgs84Origin": {
+        "lon": 121.4385,
+        "lat": 31.251,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../putuo/buildings/mid.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          -3239.908,
+          0.0,
+          -4213.178
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00040027592,
+          1,
+          0.999994084269
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3239.908,
+          0.0,
+          -4213.178
+        ],
+        "worldEnuPositionM": [
+          -3239.908,
+          0.0,
+          4213.178
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00040027592,
+          1,
+          0.999994084269
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          421317.82,
+          -323990.75,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994084269,
+          1.00040027592,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/xuhui",
+      "bounds": [
+        121.452,
+        31.164,
+        121.471,
+        31.188
+      ],
+      "wgs84Origin": {
+        "lon": 121.4615,
+        "lat": 31.176,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../xuhui/buildings/mid.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          -1048.205,
+          0.0,
+          4102.305
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999610987854,
+          1,
+          1.000005756128
+        ]
+      },
+      "unity": {
+        "positionM": [
+          1048.205,
+          0.0,
+          4102.305
+        ],
+        "worldEnuPositionM": [
+          -1048.205,
+          0.0,
+          -4102.305
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999610987854,
+          1,
+          1.000005756128
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -410230.51,
+          -104820.54,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005756128,
+          0.999610987854,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/yangpu",
+      "bounds": [
+        121.513,
+        31.2488,
+        121.539,
+        31.263
+      ],
+      "wgs84Origin": {
+        "lon": 121.526,
+        "lat": 31.2559,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../yangpu/buildings/mid.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          5098.09,
+          0.0,
+          -4756.456
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000451945824,
+          1,
+          0.999993321155
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5098.09,
+          0.0,
+          -4756.456
+        ],
+        "worldEnuPositionM": [
+          5098.09,
+          0.0,
+          4756.456
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000451945824,
+          1,
+          0.999993321155
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          475645.65,
+          509808.98,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999993321155,
+          1.000451945824,
+          1
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "broadway-mansions",
+      "districtId": "asia/china/shanghai/shanghai/hongkou",
+      "file": "../hongkou/landmarks/broadway-mansions.glb",
+      "name": "上海大厦",
+      "nameEn": "Broadway Mansions",
+      "wgs84": {
+        "lon": 121.4854927,
+        "lat": 31.246321,
+        "baseAltM": 3.04
+      },
+      "threejs": {
+        "positionM": [
+          1238.093,
+          3.04,
+          -3694.403
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000370228838,
+          1,
+          0.999994528091
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1238.093,
+          3.04,
+          -3694.403
+        ],
+        "worldEnuPositionM": [
+          1238.093,
+          3.04,
+          3694.403
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000370228838,
+          1,
+          0.999994528091
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          369440.29,
+          123809.26,
+          304.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994528091,
+          1.000370228838,
+          1
+        ]
+      }
+    },
+    {
+      "id": "shanghai-general-post-office",
+      "districtId": "asia/china/shanghai/shanghai/hongkou",
+      "file": "../hongkou/landmarks/shanghai-general-post-office.glb",
+      "name": "上海邮政总局大楼",
+      "nameEn": "Shanghai General Post Office Building",
+      "wgs84": {
+        "lon": 121.4805682,
+        "lat": 31.2464719,
+        "baseAltM": 3.44
+      },
+      "threejs": {
+        "positionM": [
+          768.83,
+          3.44,
+          -3711.134
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000370228838,
+          1,
+          0.999994528091
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -768.83,
+          3.44,
+          -3711.134
+        ],
+        "worldEnuPositionM": [
+          768.83,
+          3.44,
+          3711.134
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000370228838,
+          1,
+          0.999994528091
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          371113.37,
+          76883.01,
+          344.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994528091,
+          1.000370228838,
+          1
+        ]
+      }
+    },
+    {
+      "id": "white-magnolia-plaza",
+      "districtId": "asia/china/shanghai/shanghai/hongkou",
+      "file": "../hongkou/landmarks/white-magnolia-plaza.glb",
+      "name": "白玉兰广场·金光中心主塔",
+      "nameEn": "White Magnolia Plaza / Sinar Mas Center",
+      "wgs84": {
+        "lon": 121.4936224,
+        "lat": 31.2512718,
+        "baseAltM": 2.35
+      },
+      "threejs": {
+        "positionM": [
+          2012.783,
+          2.35,
+          -4243.314
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000370228838,
+          1,
+          0.999994528091
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2012.783,
+          2.35,
+          -4243.314
+        ],
+        "worldEnuPositionM": [
+          2012.783,
+          2.35,
+          4243.314
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000370228838,
+          1,
+          0.999994528091
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          424331.35,
+          201278.3,
+          235.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994528091,
+          1.000370228838,
+          1
+        ]
+      }
+    },
+    {
+      "id": "peace-hotel-north",
+      "districtId": "asia/china/shanghai/shanghai/huangpu",
+      "file": "../huangpu/landmarks/peace-hotel-north.glb",
+      "name": "和平饭店北楼",
+      "nameEn": "Peace Hotel (Sassoon House)",
+      "wgs84": {
+        "lon": 121.4844947,
+        "lat": 31.2411081,
+        "baseAltM": 3.79
+      },
+      "threejs": {
+        "positionM": [
+          1142.992,
+          3.79,
+          -3116.432
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00028432835,
+          1,
+          0.999995797137
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1142.992,
+          3.79,
+          -3116.432
+        ],
+        "worldEnuPositionM": [
+          1142.992,
+          3.79,
+          3116.432
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00028432835,
+          1,
+          0.999995797137
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          311643.25,
+          114299.17,
+          379.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995797137,
+          1.00028432835,
+          1
+        ]
+      }
+    },
+    {
+      "id": "customs-house",
+      "districtId": "asia/china/shanghai/shanghai/huangpu",
+      "file": "../huangpu/landmarks/customs-house.glb",
+      "name": "江海关大楼",
+      "nameEn": "Shanghai Custom House",
+      "wgs84": {
+        "lon": 121.4854354,
+        "lat": 31.238615,
+        "baseAltM": 3.98
+      },
+      "threejs": {
+        "positionM": [
+          1232.632,
+          3.98,
+          -2840.015
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00028432835,
+          1,
+          0.999995797137
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1232.632,
+          3.98,
+          -2840.015
+        ],
+        "worldEnuPositionM": [
+          1232.632,
+          3.98,
+          2840.015
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00028432835,
+          1,
+          0.999995797137
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          284001.47,
+          123263.24,
+          398.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995797137,
+          1.00028432835,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hsbc-building",
+      "districtId": "asia/china/shanghai/shanghai/huangpu",
+      "file": "../huangpu/landmarks/hsbc-building.glb",
+      "name": "汇丰银行大楼旧址",
+      "nameEn": "Former HSBC Building",
+      "wgs84": {
+        "lon": 121.4853538,
+        "lat": 31.2379643,
+        "baseAltM": 3.99
+      },
+      "threejs": {
+        "positionM": [
+          1224.857,
+          3.99,
+          -2767.87
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00028432835,
+          1,
+          0.999995797137
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1224.857,
+          3.99,
+          -2767.87
+        ],
+        "worldEnuPositionM": [
+          1224.857,
+          3.99,
+          2767.87
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00028432835,
+          1,
+          0.999995797137
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          276786.96,
+          122485.66,
+          399.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995797137,
+          1.00028432835,
+          1
+        ]
+      }
+    },
+    {
+      "id": "shanghai-tower",
+      "districtId": "asia/china/shanghai/shanghai/pudong",
+      "file": "../pudong/landmarks/shanghai-tower.glb",
+      "name": "上海中心大厦",
+      "nameEn": "Shanghai Tower",
+      "wgs84": {
+        "lon": 121.5012706,
+        "lat": 31.2355547,
+        "baseAltM": 3.02
+      },
+      "threejs": {
+        "positionM": [
+          2741.591,
+          3.02,
+          -2500.71
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000273790824,
+          1,
+          0.999995952836
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2741.591,
+          3.02,
+          -2500.71
+        ],
+        "worldEnuPositionM": [
+          2741.591,
+          3.02,
+          2500.71
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000273790824,
+          1,
+          0.999995952836
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          250070.98,
+          274159.07,
+          302.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995952836,
+          1.000273790824,
+          1
+        ]
+      }
+    },
+    {
+      "id": "shanghai-world-financial-center",
+      "districtId": "asia/china/shanghai/shanghai/pudong",
+      "file": "../pudong/landmarks/shanghai-world-financial-center.glb",
+      "name": "上海环球金融中心",
+      "nameEn": "Shanghai World Financial Center",
+      "wgs84": {
+        "lon": 121.5030405,
+        "lat": 31.2365768,
+        "baseAltM": 3.26
+      },
+      "threejs": {
+        "positionM": [
+          2910.247,
+          3.26,
+          -2614.033
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000273790824,
+          1,
+          0.999995952836
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2910.247,
+          3.26,
+          -2614.033
+        ],
+        "worldEnuPositionM": [
+          2910.247,
+          3.26,
+          2614.033
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000273790824,
+          1,
+          0.999995952836
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          261403.32,
+          291024.7,
+          326.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995952836,
+          1.000273790824,
+          1
+        ]
+      }
+    },
+    {
+      "id": "jin-mao-tower",
+      "districtId": "asia/china/shanghai/shanghai/pudong",
+      "file": "../pudong/landmarks/jin-mao-tower.glb",
+      "name": "金茂大厦",
+      "nameEn": "Jin Mao Tower",
+      "wgs84": {
+        "lon": 121.5013954,
+        "lat": 31.2372519,
+        "baseAltM": 3.3
+      },
+      "threejs": {
+        "positionM": [
+          2753.483,
+          3.3,
+          -2688.884
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000273790824,
+          1,
+          0.999995952836
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2753.483,
+          3.3,
+          -2688.884
+        ],
+        "worldEnuPositionM": [
+          2753.483,
+          3.3,
+          2688.884
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000273790824,
+          1,
+          0.999995952836
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          268888.36,
+          275348.31,
+          330.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995952836,
+          1.000273790824,
+          1
+        ]
+      }
+    },
+    {
+      "id": "cloud-nine",
+      "districtId": "asia/china/shanghai/shanghai/changning",
+      "file": "../changning/landmarks/cloud-nine.glb",
+      "name": "中山公园龙之梦",
+      "nameEn": "Cloud Nine, Shanghai",
+      "wgs84": {
+        "lon": 121.4119715,
+        "lat": 31.2210241,
+        "baseAltM": 3.28
+      },
+      "threejs": {
+        "positionM": [
+          -5767.845,
+          3.28,
+          -889.657
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000102629847,
+          1,
+          0.999998482537
+        ]
+      },
+      "unity": {
+        "positionM": [
+          5767.845,
+          3.28,
+          -889.657
+        ],
+        "worldEnuPositionM": [
+          -5767.845,
+          3.28,
+          889.657
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000102629847,
+          1,
+          0.999998482537
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          88965.69,
+          -576784.54,
+          328.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998482537,
+          1.000102629847,
+          1
+        ]
+      }
+    },
+    {
+      "id": "st-marys-hall",
+      "districtId": "asia/china/shanghai/shanghai/changning",
+      "file": "../changning/landmarks/st-marys-hall.glb",
+      "name": "圣玛利亚女中旧址钟楼与礼堂",
+      "nameEn": "St. Mary's Hall, Shanghai",
+      "wgs84": {
+        "lon": 121.4099741,
+        "lat": 31.2180199,
+        "baseAltM": 3.0
+      },
+      "threejs": {
+        "positionM": [
+          -5958.18,
+          3.0,
+          -556.572
+        ],
+        "rotationYDeg": -13.8,
+        "scale": [
+          1.000102629847,
+          1,
+          0.999998482537
+        ]
+      },
+      "unity": {
+        "positionM": [
+          5958.18,
+          3.0,
+          -556.572
+        ],
+        "worldEnuPositionM": [
+          -5958.18,
+          3.0,
+          556.572
+        ],
+        "rotationEulerDeg": [
+          0,
+          13.8,
+          0
+        ],
+        "scale": [
+          1.000102629847,
+          1,
+          0.999998482537
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          55657.19,
+          -595818.04,
+          300.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          13.8,
+          0
+        ],
+        "scale": [
+          0.999998482537,
+          1.000102629847,
+          1
+        ]
+      }
+    },
+    {
+      "id": "siyan-hall",
+      "districtId": "asia/china/shanghai/shanghai/changning",
+      "file": "../changning/landmarks/siyan-hall.glb",
+      "name": "思颜堂",
+      "nameEn": "Yen Hall",
+      "wgs84": {
+        "lon": 121.4125979,
+        "lat": 31.2278476,
+        "baseAltM": 4.05
+      },
+      "threejs": {
+        "positionM": [
+          -5708.155,
+          4.05,
+          -1646.2
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000102629847,
+          1,
+          0.999998482537
+        ]
+      },
+      "unity": {
+        "positionM": [
+          5708.155,
+          4.05,
+          -1646.2
+        ],
+        "worldEnuPositionM": [
+          -5708.155,
+          4.05,
+          1646.2
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000102629847,
+          1,
+          0.999998482537
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          164619.96,
+          -570815.49,
+          405.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998482537,
+          1.000102629847,
+          1
+        ]
+      }
+    },
+    {
+      "id": "jingan-temple",
+      "districtId": "asia/china/shanghai/shanghai/jingan",
+      "file": "../jingan/landmarks/jingan-temple.glb",
+      "name": "静安寺",
+      "nameEn": "Jing'an Temple",
+      "wgs84": {
+        "lon": 121.4406555,
+        "lat": 31.2254134,
+        "baseAltM": 3.12
+      },
+      "threejs": {
+        "positionM": [
+          -3034.507,
+          3.12,
+          -1376.312
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000123688309,
+          1,
+          0.99999817123
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3034.507,
+          3.12,
+          -1376.312
+        ],
+        "worldEnuPositionM": [
+          -3034.507,
+          3.12,
+          1376.312
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000123688309,
+          1,
+          0.99999817123
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          137631.23,
+          -303450.69,
+          312.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999817123,
+          1.000123688309,
+          1
+        ]
+      }
+    },
+    {
+      "id": "wheelock-square",
+      "districtId": "asia/china/shanghai/shanghai/jingan",
+      "file": "../jingan/landmarks/wheelock-square.glb",
+      "name": "会德丰国际广场",
+      "nameEn": "Wheelock Square",
+      "wgs84": {
+        "lon": 121.4402308,
+        "lat": 31.2235274,
+        "baseAltM": 3.34
+      },
+      "threejs": {
+        "positionM": [
+          -3074.977,
+          3.34,
+          -1167.206
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000123688309,
+          1,
+          0.99999817123
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3074.977,
+          3.34,
+          -1167.206
+        ],
+        "worldEnuPositionM": [
+          -3074.977,
+          3.34,
+          1167.206
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000123688309,
+          1,
+          0.99999817123
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          116720.56,
+          -307497.72,
+          334.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999817123,
+          1.000123688309,
+          1
+        ]
+      }
+    },
+    {
+      "id": "paramount-ballroom",
+      "districtId": "asia/china/shanghai/shanghai/jingan",
+      "file": "../jingan/landmarks/paramount-ballroom.glb",
+      "name": "百乐门",
+      "nameEn": "The Paramount Ballroom",
+      "wgs84": {
+        "lon": 121.4394407,
+        "lat": 31.2254649,
+        "baseAltM": 3.22
+      },
+      "threejs": {
+        "positionM": [
+          -3150.267,
+          3.22,
+          -1382.022
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000123688309,
+          1,
+          0.99999817123
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3150.267,
+          3.22,
+          -1382.022
+        ],
+        "worldEnuPositionM": [
+          -3150.267,
+          3.22,
+          1382.022
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000123688309,
+          1,
+          0.99999817123
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          138202.22,
+          -315026.69,
+          322.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999817123,
+          1.000123688309,
+          1
+        ]
+      }
+    },
+    {
+      "id": "1000-trees",
+      "districtId": "asia/china/shanghai/shanghai/putuo",
+      "file": "../putuo/landmarks/1000-trees.glb",
+      "name": "天安千树一期",
+      "nameEn": "Tian An 1000 Trees Phase I",
+      "wgs84": {
+        "lon": 121.44089,
+        "lat": 31.2508705,
+        "baseAltM": 2.66
+      },
+      "threejs": {
+        "positionM": [
+          -3012.161,
+          2.66,
+          -4198.82
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00040027592,
+          1,
+          0.999994084269
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3012.161,
+          2.66,
+          -4198.82
+        ],
+        "worldEnuPositionM": [
+          -3012.161,
+          2.66,
+          4198.82
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00040027592,
+          1,
+          0.999994084269
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          419882.02,
+          -301216.11,
+          266.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994084269,
+          1.00040027592,
+          1
+        ]
+      }
+    },
+    {
+      "id": "m50-creative-park",
+      "districtId": "asia/china/shanghai/shanghai/putuo",
+      "file": "../putuo/landmarks/m50-creative-park.glb",
+      "name": "M50 创意园入口厂房组",
+      "nameEn": "M50 Creative Park Historic Entry Buildings",
+      "wgs84": {
+        "lon": 121.4444,
+        "lat": 31.24995,
+        "baseAltM": 2.77
+      },
+      "threejs": {
+        "positionM": [
+          -2677.688,
+          2.77,
+          -4096.761
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00040027592,
+          1,
+          0.999994084269
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2677.688,
+          2.77,
+          -4096.761
+        ],
+        "worldEnuPositionM": [
+          -2677.688,
+          2.77,
+          4096.761
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00040027592,
+          1,
+          0.999994084269
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          409676.15,
+          -267768.83,
+          277.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994084269,
+          1.00040027592,
+          1
+        ]
+      }
+    },
+    {
+      "id": "yichang-fire-station",
+      "districtId": "asia/china/shanghai/shanghai/putuo",
+      "file": "../putuo/landmarks/yichang-fire-station.glb",
+      "name": "宜昌路救火会大楼旧址",
+      "nameEn": "Former Yichang Road Fire Station",
+      "wgs84": {
+        "lon": 121.4327975,
+        "lat": 31.2492205,
+        "baseAltM": 3.17
+      },
+      "threejs": {
+        "positionM": [
+          -3783.307,
+          3.17,
+          -4015.88
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00040027592,
+          1,
+          0.999994084269
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3783.307,
+          3.17,
+          -4015.88
+        ],
+        "worldEnuPositionM": [
+          -3783.307,
+          3.17,
+          4015.88
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00040027592,
+          1,
+          0.999994084269
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          401587.95,
+          -378330.67,
+          317.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994084269,
+          1.00040027592,
+          1
+        ]
+      }
+    },
+    {
+      "id": "long-museum-west-bund",
+      "districtId": "asia/china/shanghai/shanghai/xuhui",
+      "file": "../xuhui/landmarks/long-museum-west-bund.glb",
+      "name": "龙美术馆（西岸馆）",
+      "nameEn": "Long Museum West Bund",
+      "wgs84": {
+        "lon": 121.460216,
+        "lat": 31.1859154,
+        "baseAltM": 3.35
+      },
+      "threejs": {
+        "positionM": [
+          -1170.56,
+          3.35,
+          3002.954
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999610987854,
+          1,
+          1.000005756128
+        ]
+      },
+      "unity": {
+        "positionM": [
+          1170.56,
+          3.35,
+          3002.954
+        ],
+        "worldEnuPositionM": [
+          -1170.56,
+          3.35,
+          -3002.954
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999610987854,
+          1,
+          1.000005756128
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -300295.39,
+          -117055.95,
+          335.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005756128,
+          0.999610987854,
+          1
+        ]
+      }
+    },
+    {
+      "id": "west-bund-museum",
+      "districtId": "asia/china/shanghai/shanghai/xuhui",
+      "file": "../xuhui/landmarks/west-bund-museum.glb",
+      "name": "西岸美术馆",
+      "nameEn": "West Bund Museum",
+      "wgs84": {
+        "lon": 121.4593046,
+        "lat": 31.1695533,
+        "baseAltM": 3.38
+      },
+      "threejs": {
+        "positionM": [
+          -1257.408,
+          3.38,
+          4817.071
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999610987854,
+          1,
+          1.000005756128
+        ]
+      },
+      "unity": {
+        "positionM": [
+          1257.408,
+          3.38,
+          4817.071
+        ],
+        "worldEnuPositionM": [
+          -1257.408,
+          3.38,
+          -4817.071
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999610987854,
+          1,
+          1.000005756128
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -481707.08,
+          -125740.81,
+          338.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005756128,
+          0.999610987854,
+          1
+        ]
+      }
+    },
+    {
+      "id": "tank-shanghai",
+      "districtId": "asia/china/shanghai/shanghai/xuhui",
+      "file": "../xuhui/landmarks/tank-shanghai.glb",
+      "name": "上海油罐艺术中心",
+      "nameEn": "TANK Shanghai",
+      "wgs84": {
+        "lon": 121.45935,
+        "lat": 31.16665,
+        "baseAltM": 3.11
+      },
+      "threejs": {
+        "positionM": [
+          -1253.082,
+          3.11,
+          5138.969
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999610987854,
+          1,
+          1.000005756128
+        ]
+      },
+      "unity": {
+        "positionM": [
+          1253.082,
+          3.11,
+          5138.969
+        ],
+        "worldEnuPositionM": [
+          -1253.082,
+          3.11,
+          -5138.969
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999610987854,
+          1,
+          1.000005756128
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -513896.87,
+          -125308.19,
+          311.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005756128,
+          0.999610987854,
+          1
+        ]
+      }
+    },
+    {
+      "id": "yangshupu-waterworks",
+      "districtId": "asia/china/shanghai/shanghai/yangpu",
+      "file": "../yangpu/landmarks/yangshupu-waterworks.glb",
+      "name": "杨树浦水厂 · 历史沿街建筑群",
+      "nameEn": "Yangshupu Waterworks – historic streetfront",
+      "wgs84": {
+        "lon": 121.52298,
+        "lat": 31.2545,
+        "baseAltM": 3.902
+      },
+      "threejs": {
+        "positionM": [
+          4810.31,
+          3.902,
+          -4601.234
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000451945824,
+          1,
+          0.999993321155
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4810.31,
+          3.902,
+          -4601.234
+        ],
+        "worldEnuPositionM": [
+          4810.31,
+          3.902,
+          4601.234
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000451945824,
+          1,
+          0.999993321155
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          460123.41,
+          481030.98,
+          390.2
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999993321155,
+          1.000451945824,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ren-ren-exhibition-hall",
+      "districtId": "asia/china/shanghai/shanghai/yangpu",
+      "file": "../yangpu/landmarks/ren-ren-exhibition-hall.glb",
+      "name": "人人馆 · 杨浦滨江人民城市建设展示馆",
+      "nameEn": "Ren Ren Exhibition Hall",
+      "wgs84": {
+        "lon": 121.5331455,
+        "lat": 31.2553965,
+        "baseAltM": 4.024
+      },
+      "threejs": {
+        "positionM": [
+          5778.994,
+          4.024,
+          -4700.632
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000451945824,
+          1,
+          0.999993321155
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5778.994,
+          4.024,
+          -4700.632
+        ],
+        "worldEnuPositionM": [
+          5778.994,
+          4.024,
+          4700.632
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000451945824,
+          1,
+          0.999993321155
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          470063.19,
+          577899.45,
+          402.4
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999993321155,
+          1.000451945824,
+          1
+        ]
+      }
+    },
+    {
+      "id": "worldskills-museum",
+      "districtId": "asia/china/shanghai/shanghai/yangpu",
+      "file": "../yangpu/landmarks/worldskills-museum.glb",
+      "name": "世界技能博物馆（永安栈房）",
+      "nameEn": "WorldSkills Museum (Wing On Warehouses)",
+      "wgs84": {
+        "lon": 121.5373098,
+        "lat": 31.2579078,
+        "baseAltM": 4.548
+      },
+      "threejs": {
+        "positionM": [
+          6175.816,
+          4.548,
+          -4979.068
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000451945824,
+          1,
+          0.999993321155
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6175.816,
+          4.548,
+          -4979.068
+        ],
+        "worldEnuPositionM": [
+          6175.816,
+          4.548,
+          4979.068
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000451945824,
+          1,
+          0.999993321155
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          497906.75,
+          617581.65,
+          454.8
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999993321155,
+          1.000451945824,
+          1
+        ]
+      }
+    }
+  ],
+  "provenance": "provenance.json",
+  "license": "ODbL-1.0 + CC-BY-4.0 (assets) / MIT (pipeline & SDK)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. WGS84 footprints, surface roads, water polygons and Huangpu / Suzhou Creek centerlines. Derived database under ODbL 1.0. See metro/README.md."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric geometry. See each district's building/ directory for photo credits and metro/provenance.json for tile checksums and deduplication."
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/shanghai/shanghai/jingan",
+  "scoutedAt": "2026-12-31T13:44:29Z",
+  "landmarks": [
+    {
+      "id": "jingan-temple",
+      "name": "静安寺",
+      "nameEn": "Jing'an Temple",
+      "lon": 121.4406555,
+      "lat": 31.2254134,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:2024-Apr Jing-an Temple 静安寺 Shanghai 01.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Chainwit.",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_01.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_01.jpg/960px-2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_01.jpg",
+          "observation": "内院透视，柚木深褐立柱、浅色栏杆和檐口，两层重檐铜瓦，东西侧厢房屋面偏深。"
+        },
+        {
+          "title": "File:2024-Apr Jing-an Temple 静安寺 Shanghai 05.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Chainwit.",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_05.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_05.jpg/960px-2024-Apr_Jing-an_Temple_%E9%9D%99%E5%AE%89%E5%AF%BA_Shanghai_05.jpg",
+          "observation": "木格窗、石柱、白色连廊雕栏分层结构。"
+        },
+        {
+          "title": "File:Side view and pagoda of Jing'an Temple, Shanghai, at night.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "David Leo Veksler",
+          "license": "CC BY-SA 2.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Side_view_and_pagoda_of_Jing%27an_Temple%2C_Shanghai%2C_at_night.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Side_view_and_pagoda_of_Jing%27an_Temple%2C_Shanghai%2C_at_night.jpg/960px-Side_view_and_pagoda_of_Jing%27an_Temple%2C_Shanghai%2C_at_night.jpg",
+          "observation": "实拍宝塔与大殿屋檐、梁柱层间金黄色灯带和亮金塔刹。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.225413&lng=121.440656&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.225413&mlon=121.440656#map=18/31.225413/121.440656",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.440656,
+            "camLat": 31.224644,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.439763,
+            "camLat": 31.225413,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.440656,
+            "camLat": 31.226182,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.441548,
+            "camLat": 31.225413,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "wheelock-square",
+      "name": "会德丰国际广场",
+      "nameEn": "Wheelock Square",
+      "lon": 121.4402308,
+      "lat": 31.2235274,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Shanghai Wheelock Square 20260417.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "DvTor8303",
+          "license": "CC0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Wheelock_Square_20260417.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Shanghai_Wheelock_Square_20260417.jpg/960px-Shanghai_Wheelock_Square_20260417.jpg",
+          "observation": "华山路地面视角，带深灰避难层带的蓝灰玻璃面，顶缘向角部逐段降低，底层大堂折出。"
+        },
+        {
+          "title": "File:Shanghai Wheelock Square 20260418.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "DvTor8303",
+          "license": "CC0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Wheelock_Square_20260418.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Shanghai_Wheelock_Square_20260418.jpg/960px-Shanghai_Wheelock_Square_20260418.jpg",
+          "observation": "延安高架视角，塔体两侧大尺度平面与细窄转角；银蓝玻璃与顶部局部遮蔽深色设备层。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.223527&lng=121.440231&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.223527&mlon=121.440231#map=18/31.223527/121.440231",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.440231,
+            "camLat": 31.222758,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.439338,
+            "camLat": 31.223527,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.440231,
+            "camLat": 31.224296,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.441124,
+            "camLat": 31.223527,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "paramount-ballroom",
+      "name": "百乐门",
+      "nameEn": "The Paramount Ballroom",
+      "lon": 121.4394407,
+      "lat": 31.2254649,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Paramount Ballroom.JPG",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Fayhoo",
+          "license": "CC BY-SA 3.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Paramount_Ballroom.JPG",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Paramount_Ballroom.JPG/960px-Paramount_Ballroom.JPG",
+          "observation": "现存转角圆形流线与竖向分隔金属玻璃饰面，白色分节塔冠；主体翼楼层高显著。"
+        },
+        {
+          "title": "File:Paramount-百樂門 Theatre.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Onedesign23",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Paramount-%E7%99%BE%E6%A8%82%E9%96%80_Theatre.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Paramount-%E7%99%BE%E6%A8%82%E9%96%80_Theatre.jpg/960px-Paramount-%E7%99%BE%E6%A8%82%E9%96%80_Theatre.jpg",
+          "observation": "1994年早期街景照片，未覆盖镜面玻璃时的三层主体、细长窗、转角高耸圆柱冠塔。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.225465&lng=121.439441&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.225465&mlon=121.439441#map=18/31.225465/121.439441",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.439441,
+            "camLat": 31.224696,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.438548,
+            "camLat": 31.225465,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.439441,
+            "camLat": 31.226234,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.440334,
+            "camLat": 31.225465,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/shanghai/shanghai/changning",
+  "scoutedAt": "2026-12-31T13:44:32Z",
+  "landmarks": [
+    {
+      "id": "cloud-nine",
+      "name": "中山公园龙之梦",
+      "nameEn": "Cloud Nine, Shanghai",
+      "lon": 121.4119715,
+      "lat": 31.2210241,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Cloud Nine entrance, Shanghai.JPG",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Jpbowen",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cloud_Nine_entrance%2C_Shanghai.JPG",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Cloud_Nine_entrance%2C_Shanghai.JPG/960px-Cloud_Nine_entrance%2C_Shanghai.JPG",
+          "observation": "弧形玻璃入口两侧有红铜色墙板，顶边高于玻璃面，幕墙前有短挑檐与拉杆。"
+        },
+        {
+          "title": "File:Renaissance Shanghai Zhongshan Park Hotel Building.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Roberto.anta.rodriguez",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Renaissance_Shanghai_Zhongshan_Park_Hotel_Building.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Renaissance_Shanghai_Zhongshan_Park_Hotel_Building.jpg/960px-Renaissance_Shanghai_Zhongshan_Park_Hotel_Building.jpg",
+          "observation": "塔楼下部深灰玻璃翼在半高处截平。主塔天蓝色幕墙一侧上收，竖向线脚连续。"
+        },
+        {
+          "title": "File:Zhongshan Park.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Jucember",
+          "license": "CC BY-SA 3.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Zhongshan_Park.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Zhongshan_Park.jpg/960px-Zhongshan_Park.jpg",
+          "observation": "汇川路两侧的商业综合体。龙之梦一侧为铜色分段面板，玫瑰坊一侧为弧形玻璃和浅色水平分带。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.221024&lng=121.411972&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.221024&mlon=121.411972#map=18/31.221024/121.411972",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.411972,
+            "camLat": 31.220255,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.411079,
+            "camLat": 31.221024,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.411972,
+            "camLat": 31.221793,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.412864,
+            "camLat": 31.221024,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "st-marys-hall",
+      "name": "圣玛利亚女中旧址钟楼与礼堂",
+      "nameEn": "St. Mary's Hall, Shanghai",
+      "lon": 121.4099741,
+      "lat": 31.2180199,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:St. Mary's Hall.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Fayhoo",
+          "license": "CC BY-SA 3.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_Hall.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/St._Mary%27s_Hall.jpg/960px-St._Mary%27s_Hall.jpg",
+          "observation": "方形钟楼有上下两排双拱洞，主厅双坡顶覆红瓦，附廊压低，入口另加小山花。"
+        },
+        {
+          "title": "File:圣玛利亚女中4.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Antigng",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%9C%A3%E7%8E%9B%E5%88%A9%E4%BA%9A%E5%A5%B3%E4%B8%AD4.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/%E5%9C%A3%E7%8E%9B%E5%88%A9%E4%BA%9A%E5%A5%B3%E4%B8%AD4.jpg/960px-%E5%9C%A3%E7%8E%9B%E5%88%A9%E4%BA%9A%E5%A5%B3%E4%B8%AD4.jpg",
+          "observation": "山墙与长厅比例、钟楼四坡顶和檐下凸线，周围可见浅色住宅。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.218020&lng=121.409974&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.218020&mlon=121.409974#map=18/31.218020/121.409974",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.409974,
+            "camLat": 31.217251,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.409081,
+            "camLat": 31.21802,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.409974,
+            "camLat": 31.218789,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.410867,
+            "camLat": 31.21802,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "siyan-hall",
+      "name": "思颜堂",
+      "nameEn": "Yen Hall",
+      "lon": 121.4125979,
+      "lat": 31.2278476,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:St Johns College Shanghai.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Frank L. Norris, China (1908)",
+          "license": "Public domain (US)",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:St_Johns_College_Shanghai.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/St_Johns_College_Shanghai.jpg/960px-St_Johns_College_Shanghai.jpg",
+          "observation": "从东南侧核对低区四跨券廊及东侧高窗，原屋角起翘。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.227848&lng=121.412598&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.227848&mlon=121.412598#map=18/31.227848/121.412598",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.412598,
+            "camLat": 31.227079,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.411705,
+            "camLat": 31.227848,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.412598,
+            "camLat": 31.228617,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.413491,
+            "camLat": 31.227848,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

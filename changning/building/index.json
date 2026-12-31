@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/shanghai/shanghai/changning",
+  "adcode": "310105",
+  "name": "上海市长宁区（中山公园 · 苏州河）",
+  "nameEn": "Zhongshan Park and Suzhou Creek, Changning, Shanghai",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 270
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-310105-cloud-nine",
+      "slug": "cloud-nine",
+      "tier": "LoD3-Hero",
+      "name": "中山公园龙之梦",
+      "nameEn": "Cloud Nine, Shanghai",
+      "lon": 121.4119715,
+      "lat": 31.2210241,
+      "heightM": 238,
+      "triangles": 26952,
+      "bytes": 1965992,
+      "sha256": "842fbdd322f88f7ebfef61c96f652195312a3149007395f64203f51bfe3e727d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/cloud-nine.json",
+      "glbFile": "landmarks/cloud-nine.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310105-st-marys-hall",
+      "slug": "st-marys-hall",
+      "tier": "LoD3-Hero",
+      "name": "圣玛利亚女中旧址钟楼与礼堂",
+      "nameEn": "St. Mary's Hall, Shanghai",
+      "lon": 121.4099741,
+      "lat": 31.2180199,
+      "heightM": 20,
+      "triangles": 33811,
+      "bytes": 2574224,
+      "sha256": "272fdd0140d4582751ae1fb605e495c097ac75edbba6730f91f0030c51d77662",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/st-marys-hall.json",
+      "glbFile": "landmarks/st-marys-hall.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310105-siyan-hall",
+      "slug": "siyan-hall",
+      "tier": "LoD3-Hero",
+      "name": "思颜堂",
+      "nameEn": "Yen Hall",
+      "lon": 121.4125979,
+      "lat": 31.2278476,
+      "heightM": 16.8,
+      "triangles": 33861,
+      "bytes": 2199980,
+      "sha256": "0f7348ca5de7608928cc094d2307ab79750db202be7b1ba434698627207f1584",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/siyan-hall.json",
+      "glbFile": "landmarks/siyan-hall.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-310105-osm-dsm-urban-buildings",
+      "buildingsCount": 270,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

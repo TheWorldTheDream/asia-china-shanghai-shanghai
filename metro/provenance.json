@@ -1,0 +1,810 @@
+{
+  "schemaVersion": "theworld.metro-provenance/v1",
+  "bounds": [
+    121.404,
+    31.161,
+    121.541,
+    31.265
+  ],
+  "compiler": "pipeline/build_shanghai_metro_context.py",
+  "osmTimestamp": "2026-12-30T21:21:26Z",
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. WGS84 footprints, surface roads, water polygons and Huangpu / Suzhou Creek centerlines. Derived database under ODbL 1.0. See metro/README.md."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric geometry. See each district's building/ directory for photo credits and metro/provenance.json for tile checksums and deduplication."
+    }
+  ],
+  "groundProcessing": {
+    "method": "Positive non-water DSM lower quartile, 33-cell neighbourhood sampled at stride 3, limited to ±1.5 m around the regional quartile, Gaussian sigma 11 cells. District fits are blended over the citywide estimate. No surveyed spot heights.",
+    "districtBounds": {
+      "huangpu": [
+        121.483,
+        31.234,
+        121.49,
+        31.246
+      ],
+      "xuhui": [
+        121.452,
+        31.164,
+        121.471,
+        31.188
+      ],
+      "jingan": [
+        121.436,
+        31.2215,
+        121.45,
+        31.228
+      ],
+      "changning": [
+        121.408,
+        31.2174,
+        121.4176,
+        31.2281
+      ],
+      "putuo": [
+        121.43,
+        31.246,
+        121.447,
+        31.256
+      ],
+      "hongkou": [
+        121.4795,
+        31.2445,
+        121.4955,
+        31.2518
+      ],
+      "yangpu": [
+        121.513,
+        31.2488,
+        121.539,
+        31.263
+      ],
+      "pudong": [
+        121.488,
+        31.233,
+        121.508,
+        31.2488
+      ]
+    },
+    "transitionM": 200.0
+  },
+  "inputSha256": {
+    "osm.zip": "8ee87040d70e909136dffa560f567b4d75d9e95c7b454db49fecbc54a8164322",
+    "raster/dem.json": "c97ab8d6731fbf2d4c95f3192d877407ea734619f2891737fd0be0bcd2a1a715",
+    "raster/ground.json": "ed67e939bcfd28a84e4efced13cba6402a05a4cfce8d9cfe9d1b42db25b533d1",
+    "raster/landcover.json": "57c029b0487fea278191a9be679351005ca629b934d3afd61027d3f97a4f70c8"
+  },
+  "districtBuildingLedgers": [
+    "hongkou/building/index.json",
+    "huangpu/building/index.json",
+    "pudong/building/index.json",
+    "changning/building/index.json",
+    "jingan/building/index.json",
+    "putuo/building/index.json",
+    "xuhui/building/index.json",
+    "yangpu/building/index.json"
+  ],
+  "method": "Assign complete OSM polygons by type, ID and centroid. Resolve overlapping district views in priority order. Keep distinct parts of the same OSM object at distinct centroids. Verify district counts, unchanged landmark cutout counts and no removed replacement IDs. Clip road centerlines and water polygons to each grid cell. Sample one shared ground grid.",
+  "districtPriority": [
+    "hongkou",
+    "huangpu",
+    "pudong",
+    "changning",
+    "jingan",
+    "putuo",
+    "xuhui",
+    "yangpu"
+  ],
+  "districtVariants": {
+    "huangpu": {
+      "buildings": {
+        "mid": "../metro/districts/huangpu-mid.glb"
+      }
+    },
+    "pudong": {
+      "buildings": {
+        "mid": "../metro/districts/pudong-mid.glb"
+      }
+    }
+  },
+  "excludedCopies": {
+    "huangpu": 16,
+    "pudong": 32
+  },
+  "excludedFootprints": [
+    {
+      "osm": "way/11636804",
+      "centroid": [
+        121.4838353,
+        31.2451291
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/24476069",
+      "centroid": [
+        121.4864262,
+        31.2457654
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/160152533",
+      "centroid": [
+        121.4842459,
+        31.2448898
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/177928803",
+      "centroid": [
+        121.484081,
+        31.2451294
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/178564468",
+      "centroid": [
+        121.4861928,
+        31.244564
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/293504471",
+      "centroid": [
+        121.4831347,
+        31.2452262
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/293504476",
+      "centroid": [
+        121.4842431,
+        31.2453565
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/293504479",
+      "centroid": [
+        121.4873797,
+        31.2457106
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/405326599",
+      "centroid": [
+        121.4877488,
+        31.2458412
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/446933510",
+      "centroid": [
+        121.488109,
+        31.2457095
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/446933512",
+      "centroid": [
+        121.4873353,
+        31.2457645
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/446934736",
+      "centroid": [
+        121.4834175,
+        31.2446631
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/446934740",
+      "centroid": [
+        121.4833543,
+        31.2449532
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/446934778",
+      "centroid": [
+        121.4833656,
+        31.2452673
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/446944633",
+      "centroid": [
+        121.4831723,
+        31.2446338
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/494084421",
+      "centroid": [
+        121.4830928,
+        31.2449268
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "huangpu"
+    },
+    {
+      "osm": "way/177714724",
+      "centroid": [
+        121.4913101,
+        31.2483747
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/177714739",
+      "centroid": [
+        121.4913706,
+        31.2485371
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/189037696",
+      "centroid": [
+        121.488284,
+        31.2470679
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/189037696",
+      "centroid": [
+        121.489006,
+        31.2474186
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446933510",
+      "centroid": [
+        121.488109,
+        31.2457095
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446933519",
+      "centroid": [
+        121.4894208,
+        31.2468456
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446933527",
+      "centroid": [
+        121.4900123,
+        31.247165
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446933532",
+      "centroid": [
+        121.4883171,
+        31.2460024
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446933542",
+      "centroid": [
+        121.488162,
+        31.2462309
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939476",
+      "centroid": [
+        121.489373,
+        31.2484763
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939477",
+      "centroid": [
+        121.4881824,
+        31.248715
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939502",
+      "centroid": [
+        121.4888288,
+        31.2486508
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939509",
+      "centroid": [
+        121.4883299,
+        31.2486359
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939512",
+      "centroid": [
+        121.489624,
+        31.2487186
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939526",
+      "centroid": [
+        121.4881001,
+        31.2482202
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939567",
+      "centroid": [
+        121.4881129,
+        31.2485438
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939575",
+      "centroid": [
+        121.4899483,
+        31.24876
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939578",
+      "centroid": [
+        121.4885527,
+        31.2486422
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939589",
+      "centroid": [
+        121.4882119,
+        31.2484284
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939594",
+      "centroid": [
+        121.4888992,
+        31.2485414
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939607",
+      "centroid": [
+        121.4887563,
+        31.2487581
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939627",
+      "centroid": [
+        121.4901839,
+        31.2487323
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939628",
+      "centroid": [
+        121.4884063,
+        31.2485133
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939631",
+      "centroid": [
+        121.4880509,
+        31.2483459
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939635",
+      "centroid": [
+        121.4882894,
+        31.2482854
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939648",
+      "centroid": [
+        121.4880933,
+        31.2486572
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939653",
+      "centroid": [
+        121.4885277,
+        31.2483374
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939656",
+      "centroid": [
+        121.4892409,
+        31.2486466
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/446939657",
+      "centroid": [
+        121.4887267,
+        31.2483646
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/656626139",
+      "centroid": [
+        121.4922498,
+        31.2485383
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/656626142",
+      "centroid": [
+        121.4928889,
+        31.2482693
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    },
+    {
+      "osm": "way/1561003242",
+      "centroid": [
+        121.4888241,
+        31.2464664
+      ],
+      "keptIn": "hongkou",
+      "omittedFrom": "pudong"
+    }
+  ],
+  "below18SquareMetres": [
+    {
+      "osm": "way/440429838",
+      "centroid": [
+        121.4524311,
+        31.218877
+      ],
+      "areaM2": 14.387
+    }
+  ],
+  "stats": {
+    "buildingsCount": 35953,
+    "contextBuildingsCount": 33989,
+    "inputFootprints": 35954,
+    "districtFootprints": 1964,
+    "districtDuplicatesRemoved": 48,
+    "districtBuildingsMidCount": 1884,
+    "landmarksCount": 24,
+    "landmarkCutouts": 80,
+    "roadWaysClipped": 13377,
+    "waterPolygons": 243
+  },
+  "artifacts": {
+    "metro/districts/huangpu-mid.glb": {
+      "bytes": 866304,
+      "sha256": "59749d2c9d0e8149987abdc4960076c36ae00db16e6e00cb04a4513bfd444723"
+    },
+    "metro/districts/pudong-mid.glb": {
+      "bytes": 1692556,
+      "sha256": "63453e7b10ec49da4c43e4a1f85be111ddbe8dfc472114acaae570ab4bd25f94"
+    },
+    "metro/r0c0/buildings/low.glb": {
+      "bytes": 7293168,
+      "sha256": "206b9bdb1916b4aceed7a73e48069a65e3b863688c3c7551e82ea7b10d09ab98"
+    },
+    "metro/r0c0/buildings/mid.glb": {
+      "bytes": 6790648,
+      "sha256": "9a12c1295a33975644338a15b93f103fc7645695e73e6e7139da37ec5abcd375"
+    },
+    "metro/r0c0/roads/roads.glb": {
+      "bytes": 1261700,
+      "sha256": "f09d5b0841dd24fe368dab1edc40e1f6d57c5a571b83778a0cf926b1d8e3c717"
+    },
+    "metro/r0c0/terrain/terrain-low.glb": {
+      "bytes": 735752,
+      "sha256": "69354f26d38b31ef7d3893504e1b2d1138dbf7093d1e612f1fbcc0fcace01c1c"
+    },
+    "metro/r0c0/terrain/terrain-mid.glb": {
+      "bytes": 1928728,
+      "sha256": "9bfd32208fbb7ce90b6fd7005ce1c8a989bedda092181758525d33011c28d8a5"
+    },
+    "metro/r0c0/water/water.glb": {
+      "bytes": 48428,
+      "sha256": "d2adab78085a707c5d4050aef5224eb1c7c566ac57f00ebe423357fd91528385"
+    },
+    "metro/r0c1/buildings/low.glb": {
+      "bytes": 5921128,
+      "sha256": "3d10eccd5e97e811d66f64280dd544079286fdfdc0c85c412b5526682a253bfc"
+    },
+    "metro/r0c1/buildings/mid.glb": {
+      "bytes": 5047468,
+      "sha256": "0e58433236e1fec9db02f70144d8482d97e32570c610c08e2c4082689b2d9e2e"
+    },
+    "metro/r0c1/roads/roads.glb": {
+      "bytes": 1997096,
+      "sha256": "2ffea9fd011f4217b15b776480529c2175d124a89e218b22996fadc537cdc170"
+    },
+    "metro/r0c1/terrain/terrain-low.glb": {
+      "bytes": 687388,
+      "sha256": "f7ea4357aa5ecd80babe4d4de65b860f805c7ba71036942d53093b9f15d085f7"
+    },
+    "metro/r0c1/terrain/terrain-mid.glb": {
+      "bytes": 1800636,
+      "sha256": "adc511b22c9afb8c2e0a20097e10c6126cbf6ff3d403a0eed54d4640432c9bb7"
+    },
+    "metro/r0c1/water/water.glb": {
+      "bytes": 46312,
+      "sha256": "eb4488caf1c45529fc777ea4f46de4af2642b026eae44907ce4e969bcce211f9"
+    },
+    "metro/r0c2/buildings/low.glb": {
+      "bytes": 3735460,
+      "sha256": "52c26c6dc46613d6d2db4be6140bc5e15422045db66e7b4a2bd0c3ac3346aec2"
+    },
+    "metro/r0c2/buildings/mid.glb": {
+      "bytes": 2987484,
+      "sha256": "8085c1602342882edfb602e191a56abbea1cc872637542b8ae8147f78fc1d2d8"
+    },
+    "metro/r0c2/roads/roads.glb": {
+      "bytes": 1401884,
+      "sha256": "27359db64320859bea3852037a56ac0aff6b63f466580a81ec924f52dc1fddfc"
+    },
+    "metro/r0c2/terrain/terrain-low.glb": {
+      "bytes": 579324,
+      "sha256": "3ac47a911c0a24e2dfeeb3082e4681a8b0d659e5784f97a32f4355383197c9e5"
+    },
+    "metro/r0c2/terrain/terrain-mid.glb": {
+      "bytes": 1588904,
+      "sha256": "2abcc7e75b23ea7aa8065a015e89be2066414f5f95bf4b9f9d2ac49a44c570cf"
+    },
+    "metro/r0c2/water/water.glb": {
+      "bytes": 37620,
+      "sha256": "78634fa721fefc83179d3f6b31c297fa022112dfb000e360334cf50f7b3c68ca"
+    },
+    "metro/r1c0/buildings/low.glb": {
+      "bytes": 9692572,
+      "sha256": "fdcb925bde71640c1f00538c153eb27e062db26bedc67111d034c65e363b4cb9"
+    },
+    "metro/r1c0/buildings/mid.glb": {
+      "bytes": 8952700,
+      "sha256": "61dd456b79c928175eba2a1f8b00a564c246515cd15acbc917149043a0aa82b2"
+    },
+    "metro/r1c0/roads/roads.glb": {
+      "bytes": 1423096,
+      "sha256": "c9ac48ded8d30df83069e7e5a794fb6f23c11c7ce2a611ee384c08717a05b82d"
+    },
+    "metro/r1c0/terrain/terrain-low.glb": {
+      "bytes": 466860,
+      "sha256": "76c63682582b86d2556c63c87b35673786e12038581181dc667883a3acb7a9a8"
+    },
+    "metro/r1c0/terrain/terrain-mid.glb": {
+      "bytes": 1553192,
+      "sha256": "c8812f965ebf94a499f65b4f7ab4b59acea476d3226aa76d757d0c7a79dbd262"
+    },
+    "metro/r1c0/water/water.glb": {
+      "bytes": 22920,
+      "sha256": "7465f19753a2b122dc6f6b937743c73a480d2c7b724096802bc17424a3cb1a60"
+    },
+    "metro/r1c1/buildings/low.glb": {
+      "bytes": 10038756,
+      "sha256": "d2bfe9a5d1e85ab4f97a4c86f2d6289e12739b7235f1dd7718e4f9640e2c1e68"
+    },
+    "metro/r1c1/buildings/mid.glb": {
+      "bytes": 10026172,
+      "sha256": "d6a1be12d1a75b829729ee77c052da9ecd775a30589d2bd66709025eed93fc5d"
+    },
+    "metro/r1c1/roads/roads.glb": {
+      "bytes": 1913296,
+      "sha256": "49409a937e78e16f3815168cff07ba3574de579a8a5e79e2283f158ae00c5cf1"
+    },
+    "metro/r1c1/terrain/terrain-low.glb": {
+      "bytes": 523144,
+      "sha256": "f0a4631a61df4220a4c80f577d1cc22b38f52a7a4899cd2c9a5a4f1561429e22"
+    },
+    "metro/r1c1/terrain/terrain-mid.glb": {
+      "bytes": 1579136,
+      "sha256": "0b1d7ef8f01b6942b8faf7c763f414470d103f24713d344492a28043335c1408"
+    },
+    "metro/r1c1/water/water.glb": {
+      "bytes": 33272,
+      "sha256": "149a1e4391e5d68af9842e045718056b8997e8b1b988c175bd8f6baa77a0c419"
+    },
+    "metro/r1c2/buildings/low.glb": {
+      "bytes": 3673780,
+      "sha256": "d31cd596a5ba258899c23bf97a6974683106e7dba90fbbe123533d94c0affef8"
+    },
+    "metro/r1c2/roads/roads.glb": {
+      "bytes": 1444488,
+      "sha256": "225c54a37cedb61395d02bdfc16ba42aa3b5bc2f99a29f43399bd024360b35cd"
+    },
+    "metro/r1c2/terrain/terrain-low.glb": {
+      "bytes": 785544,
+      "sha256": "a7c3d1bd0bbbbd128c8c68f7c757e94d208fda7f24313f007198de1caaf13e8c"
+    },
+    "metro/r1c2/terrain/terrain-mid.glb": {
+      "bytes": 1905740,
+      "sha256": "72d4ce276659042228d058c7f1cdbb0ef6b3168b3bb15870c3a098f7dc8f223b"
+    },
+    "metro/r1c2/water/water.glb": {
+      "bytes": 57140,
+      "sha256": "b8e6634d74834bdd1a3fc40b5c955b96c99e5e085e5fa771be6fc99e956fdc08"
+    },
+    "metro/r2c0/buildings/low.glb": {
+      "bytes": 5887932,
+      "sha256": "79f04cfcdfc62dc2885f4044c3b4ca2a84e2b9a2a66feca3abdfa818f4205291"
+    },
+    "metro/r2c0/roads/roads.glb": {
+      "bytes": 805288,
+      "sha256": "2d061c1b76346af0a5dec8a7fd007f72a2b541207a667eaa75d2693fbc780cde"
+    },
+    "metro/r2c0/terrain/terrain-low.glb": {
+      "bytes": 359724,
+      "sha256": "26eb757ebc631c0db3703ebf8beca19c04c022bc30cddb9a728f7dbd8cc6c25f"
+    },
+    "metro/r2c0/terrain/terrain-mid.glb": {
+      "bytes": 1431136,
+      "sha256": "176ff3e4ee4f354aa103d89e718e61ada62f859f881a89e37cb03d2337088357"
+    },
+    "metro/r2c0/water/water.glb": {
+      "bytes": 9748,
+      "sha256": "78b8f69a0b3bc565565e2a9dcfd7bac3fb7f6865fa802575adc6b898c311f2a1"
+    },
+    "metro/r2c1/buildings/low.glb": {
+      "bytes": 3611608,
+      "sha256": "f3c00f7135d6b183b2e586e495ddf60d8dd386deb01a668d2d15554a53d1c10f"
+    },
+    "metro/r2c1/buildings/mid.glb": {
+      "bytes": 3028412,
+      "sha256": "446dbe89413d54ccec1f3830df230d592d5ee562e69cbeff2736af6d9688edc5"
+    },
+    "metro/r2c1/roads/roads.glb": {
+      "bytes": 672484,
+      "sha256": "5a2411dea242aa7c44e07e14574e26d8968309f06ec40b7337de382af3350c85"
+    },
+    "metro/r2c1/terrain/terrain-low.glb": {
+      "bytes": 959992,
+      "sha256": "2e59d853b4b883ff0d2b89226856b11f80d4b9f71402468281acaa5eba19d0b9"
+    },
+    "metro/r2c1/terrain/terrain-mid.glb": {
+      "bytes": 2021408,
+      "sha256": "b1cb1fcb28126bd6eb87c08fbf339d839cad1ec2b1dbf649ffdceaa3f949117d"
+    },
+    "metro/r2c1/water/water.glb": {
+      "bytes": 82660,
+      "sha256": "75e3049a703f409806d3949aba50dec124ee394039dbb6d7560b3890a08f6fd0"
+    },
+    "metro/r2c2/buildings/low.glb": {
+      "bytes": 4263464,
+      "sha256": "fc16a4b5db070ee2c8705ba29b7bfef1ba3f8a88d44ca4a8b3fd30d003515344"
+    },
+    "metro/r2c2/roads/roads.glb": {
+      "bytes": 625080,
+      "sha256": "57de6d5faaaa23805c55abaec9b6e482582a35416818e0d534359709db46009a"
+    },
+    "metro/r2c2/terrain/terrain-low.glb": {
+      "bytes": 1029676,
+      "sha256": "918b2c5c38fb88c3c1d7a370a7226864d16e3e2a4a5635df710650ef4a62d1a8"
+    },
+    "metro/r2c2/terrain/terrain-mid.glb": {
+      "bytes": 2295492,
+      "sha256": "1769c698eca370d68ab6db15573f823f2b97e2cbef2323284b1a441c57d71710"
+    },
+    "metro/r2c2/water/water.glb": {
+      "bytes": 79532,
+      "sha256": "6090ad33253da475d9c79699e64b5c24ed89e013e094f31a0172c6db879ef4f1"
+    }
+  }
+}

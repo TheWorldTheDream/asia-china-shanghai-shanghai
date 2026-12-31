@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/shanghai/shanghai/jingan",
+  "adcode": "310106",
+  "name": "上海市静安区（静安寺 · 南京西路）",
+  "nameEn": "Jing'an District, Shanghai (Jing'an Temple · West Nanjing Road)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 207
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-310106-jingan-temple",
+      "slug": "jingan-temple",
+      "tier": "LoD3-Hero",
+      "name": "静安寺",
+      "nameEn": "Jing'an Temple",
+      "lon": 121.4406555,
+      "lat": 31.2254134,
+      "heightM": 48,
+      "triangles": 102588,
+      "bytes": 7054724,
+      "sha256": "77afe12fdd40fbd19e2c943cc14db63365715e2acdf4e03ab63e3acd7789cfdc",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/jingan-temple.json",
+      "glbFile": "landmarks/jingan-temple.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310106-wheelock-square",
+      "slug": "wheelock-square",
+      "tier": "LoD3-Hero",
+      "name": "会德丰国际广场",
+      "nameEn": "Wheelock Square",
+      "lon": 121.4402308,
+      "lat": 31.2235274,
+      "heightM": 270.5,
+      "triangles": 62170,
+      "bytes": 4706056,
+      "sha256": "e095e8889a3e88f602a268dc92609472fe3b8d07ce061ae889a0427086c50503",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/wheelock-square.json",
+      "glbFile": "landmarks/wheelock-square.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310106-paramount-ballroom",
+      "slug": "paramount-ballroom",
+      "tier": "LoD3-Hero",
+      "name": "百乐门",
+      "nameEn": "The Paramount Ballroom",
+      "lon": 121.4394407,
+      "lat": 31.2254649,
+      "heightM": 32,
+      "triangles": 65429,
+      "bytes": 4953736,
+      "sha256": "55ce315200fb18df7d5015745a5fb69704f2a46397b63d5168799f5f50902a9f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/paramount-ballroom.json",
+      "glbFile": "landmarks/paramount-ballroom.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-310106-osm-dsm-urban-buildings",
+      "buildingsCount": 207,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

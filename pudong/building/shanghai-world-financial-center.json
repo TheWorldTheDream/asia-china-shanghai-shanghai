@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310115-shanghai-world-financial-center",
+  "slug": "shanghai-world-financial-center",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/pudong",
+  "adcode": "310115",
+  "name": "上海环球金融中心",
+  "nameEn": "Shanghai World Financial Center",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.5030405,
+    "lat": 31.2365768,
+    "baseAltM": 3.26,
+    "yawDeg": 0,
+    "cutoutRadiusM": 46,
+    "replacesOsmIds": [
+      10691100,
+      165591946
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "上海环球金融中心",
+    "officialNameEn": "Shanghai World Financial Center",
+    "architect": "Kohn Pedersen Fox Associates (KPF) / 华东建筑设计研究院 (ECADI)",
+    "architecturalHeightM": 492,
+    "structuralHeightM": 492,
+    "roofHeightM": 487,
+    "floors": 101,
+    "podiumHeightM": 15.8,
+    "structuralSystem": "钢骨混凝土核心筒由伸臂桁架连接外围巨型框架。巨型柱、斜撑与带状桁架共同抵抗水平荷载。",
+    "keyFeaturesVerified": [
+      "地上 101 层。上海市土木工程学会记载的屋面高为 487 米，同济大学试验资料中的结构总高和业主公布的建筑总高均为 492 米。",
+      "标准层平面边长约 58 米。两道弧面从相对的角部向上切入，形成六边形截面，最终向西南至东北方向的屋脊收拢。",
+      "94、97、100 层设观光设施。塔顶倒梯形开口上宽下窄，底部有玻璃顶棚，顶部是标高 474 米、长约 55 米的观光天阁。",
+      "竖向立面有连续的横向金属压条。第 18、30、42、54、66、78、90 层为避难层。外部可见成组的深色百叶带。",
+      "世纪大道一侧是约 15 米高的挑空玻璃门厅。商场和会议中心位于低区，东泰路一侧有观光入口。"
+    ],
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_foliage_canopy_lush"
+    ],
+    "nightLighting": {
+      "signature": "世纪大道夜景照片中两侧棱线和中间弧面灯带呈蓝色，竖直幕墙上的水平光带呈暖白色。模型用两组独立灯带接入场景灯光模式，色彩随 SDK 的场景预设变化。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "swfc_luminaires"
+      ]
+    },
+    "referenceSources": [
+      "https://www.swfc-shanghai.com/about_intro.php?l=en",
+      "https://www.swfc-shanghai.com/pdf/swfc_project_brochure_cn.pdf#page=5",
+      "https://www.swfc-shanghai.com/pdf/swfc_project_brochure_cn.pdf#page=6",
+      "https://www.swfc-shanghai.com/pdf/swfc_project_brochure_cn.pdf#page=11",
+      "https://www.swfc-shanghai.com/space_leasing_office.php",
+      "https://www.swfc-shanghai.com/up_pdf/1318565882_17134.pdf#page=9",
+      "https://www.cnssce.org/50/201308/1222.html",
+      "https://pubs.cstam.org.cn/article/doi/10.3969/j.issn.1000-1301.2004.03.008",
+      "https://pubs.cstam.org.cn/data/article/wee/preview/pdf/sjdzgc200702020.pdf#page=2",
+      "https://jzgc.cug.edu.cn/info/1060/1949.htm",
+      "https://www.openstreetmap.org/way/10691100",
+      "https://www.openstreetmap.org/way/279942892",
+      "https://www.openstreetmap.org/way/165591946"
+    ],
+    "photoReferences": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Shanghai_World_Financial_Center_20260418.jpg",
+        "author": "DvTor8303",
+        "license": "CC0-1.0",
+        "observation": "世纪大道仰视。蓝灰玻璃、细竖梃、层间深色横梁及明亮棱线。"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Shanghai_World_Financial_Center_at_night_20260418.jpg",
+        "author": "DvTor8303",
+        "license": "CC0-1.0",
+        "observation": "夜间窄蓝边灯贯穿全高，两色水平灯带在弧面与竖直面的交界处分开。"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:20191114_SWFC_from_Shanghai_Tower-1.jpg",
+        "author": "Balon Greyjoy",
+        "license": "CC0-1.0",
+        "observation": "从上海中心俯瞰。狭长的屋顶设备槽、风洞下缘的玻璃顶棚、东南侧裙房的平屋面与成排设备。"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Shanghai_World_Financial_Center_(Top).jpg",
+        "author": "Gerbil",
+        "license": "CC-BY-SA-3.0",
+        "observation": "风洞内侧有竖向框格。上方观光长廊玻璃外挑，长廊下有分段的暗色底板。"
+      }
+    ],
+    "modelAssumptions": [
+      "照片只用于目视核对，模型和材质不含摄影图像。外轮廓、风洞净宽和玻璃分格依据照片比例近似。楼层线按观光层等已知标高插值，内部结构未建模。",
+      "塔楼以 OSM 主体轮廓为中心，按顶层长轴约 40° 的方位角预旋转。底层边长采用官方标准层图示的 58 米。",
+      "OSM 将裙房标为 5 层。按中国地质大学建筑工程教学资料采用 4 层、约 15.8 米。简化裙房边界、广场、入口、设备和绿化，不含地下空间与跨街连廊。"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/shanghai-world-financial-center.glb",
+    "regionPath": "asia/china/shanghai/shanghai/pudong/landmarks/shanghai-world-financial-center.glb",
+    "sha256": "e1001fdc50f5e065f4a6336b9534fc24fb483361c010a2e2526e12a7ec345ffb",
+    "bytes": 2193288,
+    "vertices": 56217,
+    "triangles": 31698,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "swfc_luminaires"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_swfc.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

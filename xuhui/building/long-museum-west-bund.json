@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310104-long-museum-west-bund",
+  "slug": "long-museum-west-bund",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/shanghai/shanghai/xuhui",
+  "adcode": "310104",
+  "name": "龙美术馆（西岸馆）",
+  "nameEn": "Long Museum West Bund",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.460216,
+    "lat": 31.1859154,
+    "baseAltM": 3.35,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      9653742
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "龙美术馆（西岸馆）",
+    "officialNameEn": "Long Museum West Bund",
+    "architect": "柳亦春 / 大舍建筑设计事务所（Atelier Deshaus）",
+    "architecturalHeightM": 12.8,
+    "floors": 2,
+    "structuralSystem": "现浇清水混凝土独立墙式悬臂伞拱与旧煤料斗槽桥，利用原地下结构。",
+    "heightNote": "公开建筑设计数据。",
+    "keyFeaturesVerified": [
+      "地上两层，清水混凝土墙与可向两侧挑出的曲线伞拱构成独立空间。",
+      "保留原码头约 110×10×8m 的煤料斗卸载桥；伞拱与旧工业梁柱对照。",
+      "西北广场可见灰色垂直筛网金属面板、老桥梁柱与铺装轨道痕迹。"
+    ],
+    "nightLighting": {
+      "signature": "伞拱檐下的暖光与低位引导灯为场景近似，依据外观确认其布置范围。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary"
+      ]
+    },
+    "modelScope": "12.8m 高伞拱作为主要体量模型高度；跨度、屏风、庭院小品与局部屋面细节为照片及 OSM 形态辅助近似，未复建完整地下展厅。照明为檐下暖光与地面引导灯的场景估计，并非实际灯位测绘。",
+    "referenceSources": [
+      "https://www.westbund.com/cn/index/Visitors_guide/Location/Long-Museum-West-Bund.html",
+      "https://www.archdaily.com/zh/778009/long-mei-zhu-guan-xi-an-guan-da-she-jian-zhu",
+      "https://jzgc.cug.edu.cn/__local/9/14/2E/FDBBB677DBD92B4A6B0B604636C_4891D1AE_4ED073.pdf?e=.pdf",
+      "https://www.openstreetmap.org/relation/9653742"
+    ],
+    "photoReferences": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund_%28II%29.jpg",
+        "credit": "Supanut Arunoprayote, CC BY 4.0",
+        "observation": "广场正面看见成对向内出挑的清水混凝土半拱、灰色竖向金属屏风及中央老煤料斗梁柱。"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund.jpg",
+        "credit": "Supanut Arunoprayote, CC BY 4.0",
+        "observation": "水平屋面、圆弧形悬挑下弦和室外贯通的煤漏斗廊；广场地面保留两列铁轨痕迹。"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/long-museum-west-bund.glb",
+    "regionPath": "asia/china/shanghai/shanghai/xuhui/landmarks/long-museum-west-bund.glb",
+    "sha256": "72ddd249aa282b48162630abfbfbca973060e8b28d05828c5983ac1b3c2f180e",
+    "bytes": 2186796,
+    "vertices": 56268,
+    "triangles": 31244,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "west_bund_anodized_dark",
+      "mat_glass_clear_structural",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_xuhui_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

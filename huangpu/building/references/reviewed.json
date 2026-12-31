@@ -1,0 +1,211 @@
+{
+  "usage": "照片经目视比对；原图片仅用于参考，绝不烘焙进纹理或发布。 历史建筑群 LoD2 匹配为区段风貌推断，非对每栋普通楼宇逐幢照片核验；三座 LoD3 均有逐幢考证。",
+  "photos": {
+    "bund-day": {
+      "title": "File:2014.11.16.144807 HSBC Building Customs House The Bund Shanghai.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Hermann Luyken",
+      "license": "CC0-1.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg/960px-2014.11.16.144807_HSBC_Building_Customs_House_The_Bund_Shanghai.jpg",
+      "observation": "汇丰旧址大段灰色石材对称立面，中央巨柱与圆顶；海关大楼前楼立柱与四面钟塔，顶部四角有退台。外滩整体为浅灰米色花岗石，而非现代金玻璃。"
+    },
+    "bund-night": {
+      "title": "File:2014.11.15.190948 Customs House Bund night Shanghai.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Hermann Luyken",
+      "license": "CC0-1.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg/960px-2014.11.15.190948_Customs_House_Bund_night_Shanghai.jpg",
+      "observation": "海关顶部各层檐口与四面钟盘发暖白光，立面竖向槽和角柱被投光照亮。汇丰旧址穹顶整体浅暖光，塔冠发白光。"
+    },
+    "peace-day": {
+      "title": "File:Peace Hotel - Sassoon House 20251127.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_-_Sassoon_House_20251127.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Peace_Hotel_-_Sassoon_House_20251127.jpg/960px-Peace_Hotel_-_Sassoon_House_20251127.jpg",
+      "observation": "南京东路立面竖向花岗石窗带、窗裙和金属竖梃；底层为高拱门、深灰金属门窗与深绿雨棚，檐口几何重复纹样。"
+    },
+    "peace-night": {
+      "title": "File:Peace Hotel and Bank of China Building Shanghai at night 20260417.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "DvTor8303",
+      "license": "CC0-1.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_and_Bank_of_China_Building_Shanghai_at_night_20260417.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Peace_Hotel_and_Bank_of_China_Building_Shanghai_at_night_20260417.jpg/960px-Peace_Hotel_and_Bank_of_China_Building_Shanghai_at_night_20260417.jpg",
+      "observation": "从江面观察，和平饭店北楼逐级收分、青绿四坡尖顶在夜间亮绿，暖黄檐口与石墙内透光；邻接的中国银行大楼是高竖向方塔与平檐顶，石面色调相近。"
+    }
+  },
+  "landmarkViews": {
+    "peace-hotel-north": [
+      "peace-day",
+      "peace-night"
+    ],
+    "customs-house": [
+      "bund-day",
+      "bund-night"
+    ],
+    "hsbc-building": [
+      "bund-day",
+      "bund-night"
+    ]
+  },
+  "overrides": {
+    "177930855": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "177930858": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "177930859": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "177930861": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "177931019": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "177993356": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "177995050": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "peace-night"
+    },
+    "177998982": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178405872": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178405874": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178405875": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178408810": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178408816": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178408820": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178408821": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178408827": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178410323": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "178410325": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "493784117": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "1196704496": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "1196704497": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    },
+    "1196704498": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet",
+      "reference": "bund-day"
+    }
+  }
+}

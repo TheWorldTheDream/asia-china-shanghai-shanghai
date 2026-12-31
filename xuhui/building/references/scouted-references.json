@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/shanghai/shanghai/xuhui",
+  "scoutedAt": "2026-12-31T13:50:24Z",
+  "landmarks": [
+    {
+      "id": "long-museum-west-bund",
+      "name": "龙美术馆（西岸馆）",
+      "nameEn": "Long Museum West Bund",
+      "lon": 121.460216,
+      "lat": 31.1859154,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:20251129 Long Museum West Bund (II).jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Supanut Arunoprayote",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund_%28II%29.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/20251129_Long_Museum_West_Bund_%28II%29.jpg/960px-20251129_Long_Museum_West_Bund_%28II%29.jpg",
+          "observation": "广场正面看见成对向内出挑的清水混凝土半拱、灰色竖向金属屏风及中央老煤料斗梁柱。"
+        },
+        {
+          "title": "File:20251129 Long Museum West Bund.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Supanut Arunoprayote",
+          "license": "CC BY 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/20251129_Long_Museum_West_Bund.jpg/960px-20251129_Long_Museum_West_Bund.jpg",
+          "observation": "水平屋面、圆弧形悬挑下弦和室外贯通的煤漏斗廊；广场地面保留两列铁轨痕迹。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.185915&lng=121.460216&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.185915&mlon=121.460216#map=18/31.185915/121.460216",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.460216,
+            "camLat": 31.185146,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.459323,
+            "camLat": 31.185915,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.460216,
+            "camLat": 31.186684,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.461109,
+            "camLat": 31.185915,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "west-bund-museum",
+      "name": "西岸美术馆",
+      "nameEn": "West Bund Museum",
+      "lon": 121.4593046,
+      "lat": 31.1695533,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Appearance of west bund museum shanghai, June 2020.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Lcsun",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Appearance_of_west_bund_museum_shanghai%2C_June_2020.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Appearance_of_west_bund_museum_shanghai%2C_June_2020.jpg/960px-Appearance_of_west_bund_museum_shanghai%2C_June_2020.jpg",
+          "observation": "有细银色竖梃与横缝的浅乳白玻璃面板，大块蓝灰通透端窗，广场为灰色铺装及方形树池。"
+        },
+        {
+          "title": "File:Ladder of West Bund Museum Shanghai, Jun 2020.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Lcsun",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ladder_of_West_Bund_Museum_Shanghai%2C_Jun_2020.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Ladder_of_West_Bund_Museum_Shanghai%2C_Jun_2020.jpg/960px-Ladder_of_West_Bund_Museum_Shanghai%2C_Jun_2020.jpg",
+          "observation": "宽大露天灰石阶梯通往较低入口檐顶的层面，阶梯扶手与矮墙为独立构件。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.169553&lng=121.459305&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.169553&mlon=121.459305#map=18/31.169553/121.459305",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.459305,
+            "camLat": 31.168784,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.458412,
+            "camLat": 31.169553,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.459305,
+            "camLat": 31.170322,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.460197,
+            "camLat": 31.169553,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "tank-shanghai",
+      "name": "上海油罐艺术中心",
+      "nameEn": "TANK Shanghai",
+      "lon": 121.45935,
+      "lat": 31.16665,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Appearance of Tank Shanghai,Jul 2020.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Lcsun",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Appearance_of_Tank_Shanghai%2CJul_2020.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Appearance_of_Tank_Shanghai%2CJul_2020.jpg/960px-Appearance_of_Tank_Shanghai%2CJul_2020.jpg",
+          "observation": "白色罐体旁为下沉广场的长条玻璃门厅，矩形钢结构展厅出挑形成带窗洞的盒状体。"
+        },
+        {
+          "title": "File:Tank Shanghai 20210209 02.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Tigerzeng",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tank_Shanghai_20210209_02.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Tank_Shanghai_20210209_02.jpg/960px-Tank_Shanghai_20210209_02.jpg",
+          "observation": "白灰涂装工业圆罐，环状焊缝、黑色细护栏、圆形和长圆形小窗及白色圆管入口。"
+        },
+        {
+          "title": "File:Floor Plan of Tank Shanghai.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Lcsun",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Floor_Plan_of_Tank_Shanghai.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Floor_Plan_of_Tank_Shanghai.jpg/960px-Floor_Plan_of_Tank_Shanghai.jpg",
+          "observation": "现场导览牌示意五个罐的位置及入口、相邻展廊连接形式，佐证第2罐相对方位，并与 OSM 匿名圆形轮廓核对。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=31.166650&lng=121.459350&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=31.166650&mlon=121.459350#map=18/31.166650/121.459350",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 121.45935,
+            "camLat": 31.165881,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 121.458458,
+            "camLat": 31.16665,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 121.45935,
+            "camLat": 31.167419,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 121.460242,
+            "camLat": 31.16665,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

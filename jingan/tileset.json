@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        2.11945803,
+        0.544917972,
+        2.119702377,
+        0.545031419,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.8531595436,
+      -0.5216500677,
+      0.0,
+      0.0,
+      0.2704215442,
+      -0.4422748803,
+      0.8551404088,
+      0.0,
+      -0.4460840522,
+      0.7295712008,
+      0.5183964519,
+      0.0,
+      -2847747.9196,
+      4657496.4054,
+      3287227.4825,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            2.11945803,
+            0.544917972,
+            2.119702377,
+            0.545031419,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.11945803,
+            0.544917972,
+            2.119702377,
+            0.545031419,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.11945803,
+            0.544917972,
+            2.119702377,
+            0.545031419,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.11945803,
+            0.544917972,
+            2.119702377,
+            0.545031419,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                2.11945803,
+                0.544917972,
+                2.119702377,
+                0.545031419,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.11951834,
+                0.54496533,
+                2.119560228,
+                0.545007218,
+                -20.0,
+                81.12
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -223.383,
+              73.553,
+              3.12,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/jingan-temple.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.119510928,
+                0.544932413,
+                2.119552816,
+                0.544974301,
+                -20.0,
+                303.84
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -263.848,
+              -135.554,
+              3.34,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/wheelock-square.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.119497138,
+                0.544966229,
+                2.119539026,
+                0.545008117,
+                -20.0,
+                65.22
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -339.129,
+              79.263,
+              3.22,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/paramount-ballroom.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

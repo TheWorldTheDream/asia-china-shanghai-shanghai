@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai/changning",
+  "name": "上海市长宁区（中山公园 · 苏州河）",
+  "nameEn": "Zhongshan Park and Suzhou Creek, Changning, Shanghai",
+  "wgs84Origin": {
+    "lon": 121.4128,
+    "lat": 31.22275,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.408,
+    31.2174,
+    121.4176,
+    31.2281
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "cloud-nine",
+      "name": "中山公园龙之梦",
+      "nameEn": "Cloud Nine, Shanghai",
+      "file": "landmarks/cloud-nine.glb",
+      "wgs84": {
+        "lon": 121.4119715,
+        "lat": 31.2210241,
+        "baseAltM": 3.28
+      },
+      "threejs": {
+        "positionM": [
+          -78.941,
+          3.28,
+          191.356
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          78.941,
+          3.28,
+          191.356
+        ],
+        "worldEnuPositionM": [
+          -78.941,
+          3.28,
+          -191.356
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19135.62,
+          -7894.08,
+          328.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "st-marys-hall",
+      "name": "圣玛利亚女中旧址钟楼与礼堂",
+      "nameEn": "St. Mary's Hall, Shanghai",
+      "file": "landmarks/st-marys-hall.glb",
+      "wgs84": {
+        "lon": 121.4099741,
+        "lat": 31.2180199,
+        "baseAltM": 3.0
+      },
+      "threejs": {
+        "positionM": [
+          -269.256,
+          3.0,
+          524.442
+        ],
+        "rotationYDeg": -13.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          269.256,
+          3.0,
+          524.442
+        ],
+        "worldEnuPositionM": [
+          -269.256,
+          3.0,
+          -524.442
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          13.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -52444.17,
+          -26925.63,
+          300.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          13.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "siyan-hall",
+      "name": "思颜堂",
+      "nameEn": "Yen Hall",
+      "file": "landmarks/siyan-hall.glb",
+      "wgs84": {
+        "lon": 121.4125979,
+        "lat": 31.2278476,
+        "baseAltM": 4.05
+      },
+      "threejs": {
+        "positionM": [
+          -19.256,
+          4.05,
+          -565.188
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          19.256,
+          4.05,
+          -565.188
+        ],
+        "worldEnuPositionM": [
+          -19.256,
+          4.05,
+          565.188
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          56518.76,
+          -1925.64,
+          405.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}
