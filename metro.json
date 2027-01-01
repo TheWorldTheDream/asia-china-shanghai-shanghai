@@ -1,18 +1,18 @@
 {
   "schemaVersion": "theworld.metro/v1",
-  "buildId": "metro-3c7b8d129816",
+  "buildId": "metro-505bc0792cf7",
   "id": "asia/china/shanghai/shanghai",
-  "name": "上海市中心城区 · 黄浦江与苏州河",
-  "nameEn": "Central Shanghai",
+  "name": "上海市中心城区与虹桥国际机场",
+  "nameEn": "Central Shanghai and Hongqiao International Airport",
+  "description": "从虹桥国际机场与高铁综合枢纽，穿过上海西部城区，沿苏州河抵达外滩、陆家嘴和杨浦滨江的连续地表。",
   "adcode": "310000",
-  "description": "从徐汇滨江到杨浦大桥，经外滩和陆家嘴，沿苏州河西行至中山公园。",
   "origin": {
-    "lon": 121.4725,
+    "lon": 121.42247971602433,
     "lat": 31.213,
     "altM": 0
   },
   "bounds": [
-    121.404,
+    121.30395943204867,
     31.161,
     121.541,
     31.265
@@ -94,6 +94,26 @@
       "endLon": 121.4891524,
       "endLat": 31.2374997,
       "endAltM": 0
+    },
+    "airportDrone": {
+      "name": "航站楼与东侧停机坪上空",
+      "lon": 121.3378,
+      "lat": 31.1954,
+      "altM": 86.44,
+      "headingDeg": 270,
+      "pitchDeg": -13,
+      "endLon": 121.3262,
+      "endLat": 31.1964,
+      "endAltM": 86.34
+    },
+    "airportOverview": {
+      "name": "虹桥枢纽与双跑道全景",
+      "lon": 121.33075,
+      "lat": 31.1775,
+      "altM": 1701.72,
+      "headingDeg": 0,
+      "pitchDeg": -34,
+      "distanceM": 3600
     }
   },
   "districts": [
@@ -104,7 +124,8 @@
     "asia/china/shanghai/shanghai/jingan",
     "asia/china/shanghai/shanghai/putuo",
     "asia/china/shanghai/shanghai/xuhui",
-    "asia/china/shanghai/shanghai/yangpu"
+    "asia/china/shanghai/shanghai/yangpu",
+    "asia/china/shanghai/shanghai/hongqiao-airport"
   ],
   "districtLayers": {
     "huangpu": {
@@ -116,19 +137,26 @@
       "buildings": {
         "mid": "../metro/districts/pudong-mid.glb"
       }
+    },
+    "hongqiao-airport": {
+      "airfield": "airfield/airfield.glb",
+      "airfieldNetwork": "airfield/network.json",
+      "roads": "roads/roads.glb",
+      "ambientPaths": "roads/ambient-paths.json",
+      "roadNetwork": "roads/network.json"
     }
   },
   "contextTiles": [
     {
       "id": "r0c0",
       "bounds": [
-        121.404,
+        121.30395943204867,
         31.230333333333334,
-        121.44966666666666,
+        121.3434661933739,
         31.265
       ],
       "origin": {
-        "lon": 121.42683333333332,
+        "lon": 121.32371281271128,
         "lat": 31.247666666666667,
         "altM": 0
       },
@@ -140,39 +168,39 @@
         "roads": "metro/r0c0/roads/roads.glb",
         "buildings": {
           "low": "metro/r0c0/buildings/low.glb",
-          "mid": "metro/r0c0/buildings/mid.glb"
+          "mid": "metro/r0c0/buildings/low.glb"
         },
         "water": "metro/r0c0/water/water.glb"
       },
       "stats": {
-        "inputFootprints": 4017,
-        "buildingsCount": 4017,
-        "contextBuildingsCount": 3782,
-        "roadSegments": 1436,
+        "inputFootprints": 1407,
+        "buildingsCount": 1407,
+        "contextBuildingsCount": 1407,
+        "roadSegments": 653,
         "heightSources": {
-          "osm": 572,
-          "dsm": 131,
-          "typology": 3314
+          "osm": 1,
+          "dsm": 19,
+          "typology": 1387
         },
-        "maxBuildingHeightM": 160.0,
+        "maxBuildingHeightM": 75.5,
         "triangles": {
-          "low": 78546,
-          "mid": 73061,
-          "roads": 12584,
-          "water": 1039
+          "low": 18597,
+          "mid": 18597,
+          "roads": 18294,
+          "water": 280
         }
       }
     },
     {
       "id": "r0c1",
       "bounds": [
-        121.44966666666666,
+        121.3434661933739,
         31.230333333333334,
-        121.49533333333333,
+        121.38297295469911,
         31.265
       ],
       "origin": {
-        "lon": 121.4725,
+        "lon": 121.3632195740365,
         "lat": 31.247666666666667,
         "altM": 0
       },
@@ -184,39 +212,39 @@
         "roads": "metro/r0c1/roads/roads.glb",
         "buildings": {
           "low": "metro/r0c1/buildings/low.glb",
-          "mid": "metro/r0c1/buildings/mid.glb"
+          "mid": "metro/r0c1/buildings/low.glb"
         },
         "water": "metro/r0c1/water/water.glb"
       },
       "stats": {
-        "inputFootprints": 4097,
-        "buildingsCount": 4097,
-        "contextBuildingsCount": 3561,
-        "roadSegments": 2148,
+        "inputFootprints": 612,
+        "buildingsCount": 604,
+        "contextBuildingsCount": 604,
+        "roadSegments": 955,
         "heightSources": {
-          "osm": 798,
-          "dsm": 225,
-          "typology": 3074
+          "osm": 25,
+          "dsm": 18,
+          "typology": 561
         },
-        "maxBuildingHeightM": 468.0,
+        "maxBuildingHeightM": 77.7,
         "triangles": {
-          "low": 62634,
-          "mid": 53013,
-          "roads": 19938,
-          "water": 1012
+          "low": 9217,
+          "mid": 9217,
+          "roads": 26300,
+          "water": 112
         }
       }
     },
     {
       "id": "r0c2",
       "bounds": [
-        121.49533333333333,
+        121.38297295469911,
         31.230333333333334,
-        121.541,
+        121.42247971602433,
         31.265
       ],
       "origin": {
-        "lon": 121.51816666666667,
+        "lon": 121.40272633536172,
         "lat": 31.247666666666667,
         "altM": 0
       },
@@ -228,40 +256,172 @@
         "roads": "metro/r0c2/roads/roads.glb",
         "buildings": {
           "low": "metro/r0c2/buildings/low.glb",
-          "mid": "metro/r0c2/buildings/mid.glb"
+          "mid": "metro/r0c2/buildings/low.glb"
         },
         "water": "metro/r0c2/water/water.glb"
       },
       "stats": {
-        "inputFootprints": 2153,
-        "buildingsCount": 2153,
-        "contextBuildingsCount": 1724,
-        "roadSegments": 1533,
+        "inputFootprints": 2880,
+        "buildingsCount": 2879,
+        "contextBuildingsCount": 2879,
+        "roadSegments": 1212,
         "heightSources": {
-          "osm": 123,
-          "dsm": 52,
-          "typology": 1977,
-          "reference": 1
+          "osm": 537,
+          "dsm": 31,
+          "typology": 2311
+        },
+        "maxBuildingHeightM": 160.0,
+        "triangles": {
+          "low": 51509,
+          "mid": 51509,
+          "roads": 33934,
+          "water": 514
+        }
+      }
+    },
+    {
+      "id": "r0c3",
+      "bounds": [
+        121.42247971602433,
+        31.230333333333334,
+        121.46198647734956,
+        31.265
+      ],
+      "origin": {
+        "lon": 121.44223309668695,
+        "lat": 31.247666666666667,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r0c3/terrain/terrain-low.glb",
+          "mid": "metro/r0c3/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r0c3/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r0c3/buildings/low.glb",
+          "mid": "metro/r0c3/buildings/mid.glb"
+        },
+        "water": "metro/r0c3/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 2865,
+        "buildingsCount": 2865,
+        "contextBuildingsCount": 2630,
+        "roadSegments": 1510,
+        "heightSources": {
+          "osm": 228,
+          "dsm": 150,
+          "typology": 2487
+        },
+        "maxBuildingHeightM": 128.0,
+        "triangles": {
+          "low": 56253,
+          "mid": 50768,
+          "roads": 40934,
+          "water": 769
+        }
+      }
+    },
+    {
+      "id": "r0c4",
+      "bounds": [
+        121.46198647734956,
+        31.230333333333334,
+        121.50149323867478,
+        31.265
+      ],
+      "origin": {
+        "lon": 121.48173985801216,
+        "lat": 31.247666666666667,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r0c4/terrain/terrain-low.glb",
+          "mid": "metro/r0c4/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r0c4/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r0c4/buildings/low.glb",
+          "mid": "metro/r0c4/buildings/mid.glb"
+        },
+        "water": "metro/r0c4/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 3640,
+        "buildingsCount": 3640,
+        "contextBuildingsCount": 3018,
+        "roadSegments": 1839,
+        "heightSources": {
+          "osm": 803,
+          "dsm": 187,
+          "typology": 2650
         },
         "maxBuildingHeightM": 632.0,
         "triangles": {
-          "low": 40058,
-          "mid": 32030,
-          "roads": 13986,
-          "water": 800
+          "low": 57128,
+          "mid": 45516,
+          "roads": 44554,
+          "water": 1080
+        }
+      }
+    },
+    {
+      "id": "r0c5",
+      "bounds": [
+        121.50149323867478,
+        31.230333333333334,
+        121.541,
+        31.265
+      ],
+      "origin": {
+        "lon": 121.52124661933739,
+        "lat": 31.247666666666667,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r0c5/terrain/terrain-low.glb",
+          "mid": "metro/r0c5/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r0c5/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r0c5/buildings/low.glb",
+          "mid": "metro/r0c5/buildings/mid.glb"
+        },
+        "water": "metro/r0c5/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 1908,
+        "buildingsCount": 1908,
+        "contextBuildingsCount": 1565,
+        "roadSegments": 1268,
+        "heightSources": {
+          "osm": 81,
+          "dsm": 45,
+          "typology": 1781,
+          "reference": 1
+        },
+        "maxBuildingHeightM": 492.0,
+        "triangles": {
+          "low": 34809,
+          "mid": 28772,
+          "roads": 34112,
+          "water": 637
         }
       }
     },
     {
       "id": "r1c0",
       "bounds": [
-        121.404,
+        121.30395943204867,
         31.195666666666668,
-        121.44966666666666,
+        121.3434661933739,
         31.230333333333334
       ],
       "origin": {
-        "lon": 121.42683333333332,
+        "lon": 121.32371281271128,
         "lat": 31.213,
         "altM": 0
       },
@@ -278,34 +438,35 @@
         "water": "metro/r1c0/water/water.glb"
       },
       "stats": {
-        "inputFootprints": 6751,
-        "buildingsCount": 6751,
-        "contextBuildingsCount": 6283,
-        "roadSegments": 1777,
+        "inputFootprints": 440,
+        "buildingsCount": 440,
+        "contextBuildingsCount": 431,
+        "roadSegments": 529,
         "heightSources": {
-          "osm": 668,
-          "dsm": 105,
-          "typology": 5978
+          "osm": 3,
+          "dsm": 6,
+          "typology": 422,
+          "reference": 9
         },
-        "maxBuildingHeightM": 288.0,
+        "maxBuildingHeightM": 77.7,
         "triangles": {
-          "low": 101965,
-          "mid": 94099,
-          "roads": 14198,
-          "water": 475
+          "low": 6272,
+          "mid": 5762,
+          "roads": 15164,
+          "water": 535
         }
       }
     },
     {
       "id": "r1c1",
       "bounds": [
-        121.44966666666666,
+        121.3434661933739,
         31.195666666666668,
-        121.49533333333333,
+        121.38297295469911,
         31.230333333333334
       ],
       "origin": {
-        "lon": 121.4725,
+        "lon": 121.3632195740365,
         "lat": 31.213,
         "altM": 0
       },
@@ -322,34 +483,35 @@
         "water": "metro/r1c1/water/water.glb"
       },
       "stats": {
-        "inputFootprints": 7549,
-        "buildingsCount": 7548,
-        "contextBuildingsCount": 7539,
-        "roadSegments": 2579,
+        "inputFootprints": 777,
+        "buildingsCount": 777,
+        "contextBuildingsCount": 775,
+        "roadSegments": 973,
         "heightSources": {
-          "osm": 892,
-          "dsm": 139,
-          "typology": 6517
+          "osm": 241,
+          "dsm": 18,
+          "typology": 516,
+          "reference": 2
         },
-        "maxBuildingHeightM": 250.0,
+        "maxBuildingHeightM": 76.9,
         "triangles": {
-          "low": 104652,
-          "mid": 104520,
-          "roads": 19100,
-          "water": 703
+          "low": 14172,
+          "mid": 14152,
+          "roads": 27514,
+          "water": 901
         }
       }
     },
     {
       "id": "r1c2",
       "bounds": [
-        121.49533333333333,
+        121.38297295469911,
         31.195666666666668,
-        121.541,
+        121.42247971602433,
         31.230333333333334
       ],
       "origin": {
-        "lon": 121.51816666666667,
+        "lon": 121.40272633536172,
         "lat": 31.213,
         "altM": 0
       },
@@ -361,39 +523,171 @@
         "roads": "metro/r1c2/roads/roads.glb",
         "buildings": {
           "low": "metro/r1c2/buildings/low.glb",
-          "mid": "metro/r1c2/buildings/low.glb"
+          "mid": "metro/r1c2/buildings/mid.glb"
         },
         "water": "metro/r1c2/water/water.glb"
       },
       "stats": {
-        "inputFootprints": 2131,
-        "buildingsCount": 2131,
-        "contextBuildingsCount": 2131,
-        "roadSegments": 1635,
+        "inputFootprints": 4419,
+        "buildingsCount": 4415,
+        "contextBuildingsCount": 4145,
+        "roadSegments": 1303,
         "heightSources": {
-          "osm": 119,
-          "dsm": 66,
-          "typology": 1946
+          "osm": 1896,
+          "dsm": 62,
+          "typology": 2457
+        },
+        "maxBuildingHeightM": 180.0,
+        "triangles": {
+          "low": 73310,
+          "mid": 68534,
+          "roads": 36588,
+          "water": 1419
+        }
+      }
+    },
+    {
+      "id": "r1c3",
+      "bounds": [
+        121.42247971602433,
+        31.195666666666668,
+        121.46198647734956,
+        31.230333333333334
+      ],
+      "origin": {
+        "lon": 121.44223309668695,
+        "lat": 31.213,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r1c3/terrain/terrain-low.glb",
+          "mid": "metro/r1c3/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r1c3/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r1c3/buildings/low.glb",
+          "mid": "metro/r1c3/buildings/mid.glb"
+        },
+        "water": "metro/r1c3/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 7739,
+        "buildingsCount": 7738,
+        "contextBuildingsCount": 7531,
+        "roadSegments": 1483,
+        "heightSources": {
+          "osm": 472,
+          "dsm": 80,
+          "typology": 7186
+        },
+        "maxBuildingHeightM": 288.0,
+        "triangles": {
+          "low": 106672,
+          "mid": 103450,
+          "roads": 38268,
+          "water": 212
+        }
+      }
+    },
+    {
+      "id": "r1c4",
+      "bounds": [
+        121.46198647734956,
+        31.195666666666668,
+        121.50149323867478,
+        31.230333333333334
+      ],
+      "origin": {
+        "lon": 121.48173985801216,
+        "lat": 31.213,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r1c4/terrain/terrain-low.glb",
+          "mid": "metro/r1c4/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r1c4/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r1c4/buildings/low.glb",
+          "mid": "metro/r1c4/buildings/low.glb"
+        },
+        "water": "metro/r1c4/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 4107,
+        "buildingsCount": 4107,
+        "contextBuildingsCount": 4107,
+        "roadSegments": 2273,
+        "heightSources": {
+          "osm": 558,
+          "dsm": 125,
+          "typology": 3424
+        },
+        "maxBuildingHeightM": 250.0,
+        "triangles": {
+          "low": 62058,
+          "mid": 62058,
+          "roads": 51376,
+          "water": 772
+        }
+      }
+    },
+    {
+      "id": "r1c5",
+      "bounds": [
+        121.50149323867478,
+        31.195666666666668,
+        121.541,
+        31.230333333333334
+      ],
+      "origin": {
+        "lon": 121.52124661933739,
+        "lat": 31.213,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r1c5/terrain/terrain-low.glb",
+          "mid": "metro/r1c5/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r1c5/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r1c5/buildings/low.glb",
+          "mid": "metro/r1c5/buildings/low.glb"
+        },
+        "water": "metro/r1c5/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 1970,
+        "buildingsCount": 1970,
+        "contextBuildingsCount": 1970,
+        "roadSegments": 1441,
+        "heightSources": {
+          "osm": 76,
+          "dsm": 64,
+          "typology": 1830
         },
         "maxBuildingHeightM": 232.0,
         "triangles": {
-          "low": 39373,
-          "mid": 39373,
-          "roads": 14412,
-          "water": 1230
+          "low": 36770,
+          "mid": 36770,
+          "roads": 39662,
+          "water": 1092
         }
       }
     },
     {
       "id": "r2c0",
       "bounds": [
-        121.404,
+        121.30395943204867,
         31.161,
-        121.44966666666666,
+        121.3434661933739,
         31.195666666666668
       ],
       "origin": {
-        "lon": 121.42683333333332,
+        "lon": 121.32371281271128,
         "lat": 31.178333333333335,
         "altM": 0
       },
@@ -405,39 +699,40 @@
         "roads": "metro/r2c0/roads/roads.glb",
         "buildings": {
           "low": "metro/r2c0/buildings/low.glb",
-          "mid": "metro/r2c0/buildings/low.glb"
+          "mid": "metro/r2c0/buildings/mid.glb"
         },
         "water": "metro/r2c0/water/water.glb"
       },
       "stats": {
-        "inputFootprints": 3816,
-        "buildingsCount": 3816,
-        "contextBuildingsCount": 3816,
-        "roadSegments": 1003,
+        "inputFootprints": 176,
+        "buildingsCount": 176,
+        "contextBuildingsCount": 166,
+        "roadSegments": 537,
         "heightSources": {
-          "osm": 47,
-          "dsm": 94,
-          "typology": 3675
+          "osm": 4,
+          "dsm": 13,
+          "typology": 149,
+          "reference": 10
         },
-        "maxBuildingHeightM": 112.0,
+        "maxBuildingHeightM": 74.0,
         "triangles": {
-          "low": 62424,
-          "mid": 62424,
-          "roads": 8020,
-          "water": 177
+          "low": 3059,
+          "mid": 2899,
+          "roads": 16474,
+          "water": 282
         }
       }
     },
     {
       "id": "r2c1",
       "bounds": [
-        121.44966666666666,
+        121.3434661933739,
         31.161,
-        121.49533333333333,
+        121.38297295469911,
         31.195666666666668
       ],
       "origin": {
-        "lon": 121.4725,
+        "lon": 121.3632195740365,
         "lat": 31.178333333333335,
         "altM": 0
       },
@@ -449,39 +744,39 @@
         "roads": "metro/r2c1/roads/roads.glb",
         "buildings": {
           "low": "metro/r2c1/buildings/low.glb",
-          "mid": "metro/r2c1/buildings/mid.glb"
+          "mid": "metro/r2c1/buildings/low.glb"
         },
         "water": "metro/r2c1/water/water.glb"
       },
       "stats": {
-        "inputFootprints": 2279,
-        "buildingsCount": 2279,
-        "contextBuildingsCount": 1992,
-        "roadSegments": 828,
+        "inputFootprints": 607,
+        "buildingsCount": 607,
+        "contextBuildingsCount": 607,
+        "roadSegments": 709,
         "heightSources": {
-          "osm": 31,
-          "dsm": 97,
-          "typology": 2151
+          "osm": 5,
+          "dsm": 10,
+          "typology": 592
         },
-        "maxBuildingHeightM": 279.0,
+        "maxBuildingHeightM": 77.9,
         "triangles": {
-          "low": 38390,
-          "mid": 32049,
-          "roads": 6692,
-          "water": 1812
+          "low": 9187,
+          "mid": 9187,
+          "roads": 23946,
+          "water": 330
         }
       }
     },
     {
       "id": "r2c2",
       "bounds": [
-        121.49533333333333,
+        121.38297295469911,
         31.161,
-        121.541,
+        121.42247971602433,
         31.195666666666668
       ],
       "origin": {
-        "lon": 121.51816666666667,
+        "lon": 121.40272633536172,
         "lat": 31.178333333333335,
         "altM": 0
       },
@@ -498,49 +793,190 @@
         "water": "metro/r2c2/water/water.glb"
       },
       "stats": {
-        "inputFootprints": 3161,
-        "buildingsCount": 3161,
-        "contextBuildingsCount": 3161,
-        "roadSegments": 925,
+        "inputFootprints": 2300,
+        "buildingsCount": 2295,
+        "contextBuildingsCount": 2295,
+        "roadSegments": 698,
         "heightSources": {
-          "osm": 18,
-          "dsm": 92,
-          "typology": 3051
+          "osm": 66,
+          "dsm": 56,
+          "typology": 2173
+        },
+        "maxBuildingHeightM": 120.0,
+        "triangles": {
+          "low": 34494,
+          "mid": 34494,
+          "roads": 22150,
+          "water": 253
+        }
+      }
+    },
+    {
+      "id": "r2c3",
+      "bounds": [
+        121.42247971602433,
+        31.161,
+        121.46198647734956,
+        31.195666666666668
+      ],
+      "origin": {
+        "lon": 121.44223309668695,
+        "lat": 31.178333333333335,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r2c3/terrain/terrain-low.glb",
+          "mid": "metro/r2c3/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r2c3/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r2c3/buildings/low.glb",
+          "mid": "metro/r2c3/buildings/mid.glb"
+        },
+        "water": "metro/r2c3/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 2734,
+        "buildingsCount": 2734,
+        "contextBuildingsCount": 2537,
+        "roadSegments": 954,
+        "heightSources": {
+          "osm": 24,
+          "dsm": 74,
+          "typology": 2636
+        },
+        "maxBuildingHeightM": 279.0,
+        "triangles": {
+          "low": 47665,
+          "mid": 42824,
+          "roads": 30582,
+          "water": 321
+        }
+      }
+    },
+    {
+      "id": "r2c4",
+      "bounds": [
+        121.46198647734956,
+        31.161,
+        121.50149323867478,
+        31.195666666666668
+      ],
+      "origin": {
+        "lon": 121.48173985801216,
+        "lat": 31.178333333333335,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r2c4/terrain/terrain-low.glb",
+          "mid": "metro/r2c4/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r2c4/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r2c4/buildings/low.glb",
+          "mid": "metro/r2c4/buildings/mid.glb"
+        },
+        "water": "metro/r2c4/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 2212,
+        "buildingsCount": 2212,
+        "contextBuildingsCount": 2122,
+        "roadSegments": 729,
+        "heightSources": {
+          "osm": 24,
+          "dsm": 96,
+          "typology": 2092
+        },
+        "maxBuildingHeightM": 276.0,
+        "triangles": {
+          "low": 36706,
+          "mid": 35206,
+          "roads": 21500,
+          "water": 1692
+        }
+      }
+    },
+    {
+      "id": "r2c5",
+      "bounds": [
+        121.50149323867478,
+        31.161,
+        121.541,
+        31.195666666666668
+      ],
+      "origin": {
+        "lon": 121.52124661933739,
+        "lat": 31.178333333333335,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r2c5/terrain/terrain-low.glb",
+          "mid": "metro/r2c5/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r2c5/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r2c5/buildings/low.glb",
+          "mid": "metro/r2c5/buildings/low.glb"
+        },
+        "water": "metro/r2c5/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 2629,
+        "buildingsCount": 2629,
+        "contextBuildingsCount": 2629,
+        "roadSegments": 782,
+        "heightSources": {
+          "osm": 14,
+          "dsm": 80,
+          "typology": 2535
         },
         "maxBuildingHeightM": 75.1,
         "triangles": {
-          "low": 44513,
-          "mid": 44513,
-          "roads": 6218,
-          "water": 1754
+          "low": 35281,
+          "mid": 35281,
+          "roads": 22020,
+          "water": 1601
         }
       }
     }
   ],
   "provenance": "metro/provenance.json",
+  "tileGrid": {
+    "cols": 6,
+    "rows": 3,
+    "matchLodEdges": true
+  },
   "stats": {
-    "buildingsCount": 35953,
-    "contextBuildingsCount": 33989,
-    "inputFootprints": 35954,
-    "districtFootprints": 1964,
+    "buildingsCount": 43403,
+    "contextBuildingsCount": 41418,
+    "inputFootprints": 43422,
+    "districtFootprints": 1985,
     "districtDuplicatesRemoved": 48,
-    "districtBuildingsMidCount": 1884,
-    "landmarksCount": 24,
-    "landmarkCutouts": 80,
-    "roadWaysClipped": 13377,
-    "waterPolygons": 243,
+    "districtBuildingsMidCount": 1902,
+    "landmarksCount": 28,
+    "landmarkBuildingsCount": 27,
+    "landmarkCutouts": 83,
+    "roadWaysClipped": 19035,
+    "waterPolygons": 293,
+    "airportFunctionalFootprints": 21,
+    "archivedSourceFootprints": 35954,
+    "newWestSourceFootprints": 7468,
     "heightSources": {
-      "osm": 3268,
-      "dsm": 1001,
-      "typology": 31683,
-      "reference": 1
+      "osm": 5058,
+      "dsm": 1134,
+      "typology": 37189,
+      "reference": 22
     },
     "maxBuildingHeightM": 632.0,
     "elevationRangeM": [
-      2.238,
+      0.954,
       5.236
     ],
-    "contextBytes": 127703432
+    "contextBytes": 186212200
   },
   "license": "ODbL-1.0 + CC-BY-4.0 (assets) / MIT (pipeline & SDK)",
   "attribution": [
@@ -550,7 +986,7 @@
       "url": "https://www.openstreetmap.org/copyright",
       "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
       "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
-      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. WGS84 footprints, surface roads, water polygons and Huangpu / Suzhou Creek centerlines. Derived database under ODbL 1.0. See metro/README.md."
+      "notes": "Geofabrik Shanghai snapshot 2026-12-30T21:21:26Z. Expanded central Shanghai and Hongqiao transport precinct. OpenStreetMap derived geometry under ODbL 1.0."
     },
     {
       "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
@@ -572,7 +1008,7 @@
       "name": "TheWorld Contributors",
       "license": "CC-BY-4.0",
       "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
-      "notes": "Original parametric geometry. See each district's building/ directory for photo credits and metro/provenance.json for tile checksums and deduplication."
+      "notes": "Original parametric geometry. See district building ledgers, airport transport dossier and this metropolitan provenance."
     }
   ]
 }

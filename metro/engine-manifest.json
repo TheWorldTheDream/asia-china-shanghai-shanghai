@@ -1,16 +1,16 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/shanghai/shanghai",
-  "buildId": "metro-3c7b8d129816",
-  "name": "上海市中心城区 · 黄浦江与苏州河",
-  "nameEn": "Central Shanghai",
+  "buildId": "metro-505bc0792cf7",
+  "name": "上海市中心城区与虹桥国际机场",
+  "nameEn": "Central Shanghai and Hongqiao International Airport",
   "wgs84Origin": {
-    "lon": 121.4725,
+    "lon": 121.42247971602433,
     "lat": 31.213,
     "altM": 0
   },
   "bounds": [
-    121.404,
+    121.30395943204867,
     31.161,
     121.541,
     31.265
@@ -35,13 +35,13 @@
     {
       "id": "r0c0",
       "bounds": [
-        121.404,
+        121.30395943204867,
         31.230333333333334,
-        121.44966666666666,
+        121.3434661933739,
         31.265
       ],
       "wgs84Origin": {
-        "lon": 121.42683333333332,
+        "lon": 121.32371281271128,
         "lat": 31.247666666666667,
         "altM": 0
       },
@@ -52,14 +52,14 @@
         },
         "buildings": {
           "low": "r0c0/buildings/low.glb",
-          "mid": "r0c0/buildings/mid.glb"
+          "mid": "r0c0/buildings/low.glb"
         },
         "water": "r0c0/water/water.glb",
         "roads": "r0c0/roads/roads.glb"
       },
       "threejs": {
         "positionM": [
-          -4351.641,
+          -9411.636,
           0.0,
           -3843.601
         ],
@@ -72,12 +72,12 @@
       },
       "unity": {
         "positionM": [
-          4351.641,
+          9411.636,
           0.0,
           -3843.601
         ],
         "worldEnuPositionM": [
-          -4351.641,
+          -9411.636,
           0.0,
           3843.601
         ],
@@ -95,7 +95,7 @@
       "unreal": {
         "locationCm": [
           384360.12,
-          -435164.05,
+          -941163.63,
           0.0
         ],
         "rotationPYRDeg": [
@@ -113,13 +113,13 @@
     {
       "id": "r0c1",
       "bounds": [
-        121.44966666666666,
+        121.3434661933739,
         31.230333333333334,
-        121.49533333333333,
+        121.38297295469911,
         31.265
       ],
       "wgs84Origin": {
-        "lon": 121.4725,
+        "lon": 121.3632195740365,
         "lat": 31.247666666666667,
         "altM": 0
       },
@@ -130,14 +130,14 @@
         },
         "buildings": {
           "low": "r0c1/buildings/low.glb",
-          "mid": "r0c1/buildings/mid.glb"
+          "mid": "r0c1/buildings/low.glb"
         },
         "water": "r0c1/water/water.glb",
         "roads": "r0c1/roads/roads.glb"
       },
       "threejs": {
         "positionM": [
-          0.0,
+          -5646.982,
           0.0,
           -3843.601
         ],
@@ -150,12 +150,12 @@
       },
       "unity": {
         "positionM": [
-          -0.0,
+          5646.982,
           0.0,
           -3843.601
         ],
         "worldEnuPositionM": [
-          0.0,
+          -5646.982,
           0.0,
           3843.601
         ],
@@ -173,7 +173,7 @@
       "unreal": {
         "locationCm": [
           384360.12,
-          0.0,
+          -564698.18,
           0.0
         ],
         "rotationPYRDeg": [
@@ -191,13 +191,13 @@
     {
       "id": "r0c2",
       "bounds": [
-        121.49533333333333,
+        121.38297295469911,
         31.230333333333334,
-        121.541,
+        121.42247971602433,
         31.265
       ],
       "wgs84Origin": {
-        "lon": 121.51816666666667,
+        "lon": 121.40272633536172,
         "lat": 31.247666666666667,
         "altM": 0
       },
@@ -208,14 +208,14 @@
         },
         "buildings": {
           "low": "r0c2/buildings/low.glb",
-          "mid": "r0c2/buildings/mid.glb"
+          "mid": "r0c2/buildings/low.glb"
         },
         "water": "r0c2/water/water.glb",
         "roads": "r0c2/roads/roads.glb"
       },
       "threejs": {
         "positionM": [
-          4351.641,
+          -1882.327,
           0.0,
           -3843.601
         ],
@@ -228,12 +228,12 @@
       },
       "unity": {
         "positionM": [
-          -4351.641,
+          1882.327,
           0.0,
           -3843.601
         ],
         "worldEnuPositionM": [
-          4351.641,
+          -1882.327,
           0.0,
           3843.601
         ],
@@ -251,7 +251,241 @@
       "unreal": {
         "locationCm": [
           384360.12,
-          435164.05,
+          -188232.73,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994603356,
+          1.000365133558,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r0c3",
+      "bounds": [
+        121.42247971602433,
+        31.230333333333334,
+        121.46198647734956,
+        31.265
+      ],
+      "wgs84Origin": {
+        "lon": 121.44223309668695,
+        "lat": 31.247666666666667,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c3/terrain/terrain-low.glb",
+          "mid": "r0c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c3/buildings/low.glb",
+          "mid": "r0c3/buildings/mid.glb"
+        },
+        "water": "r0c3/water/water.glb",
+        "roads": "r0c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          1882.327,
+          0.0,
+          -3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1882.327,
+          0.0,
+          -3843.601
+        ],
+        "worldEnuPositionM": [
+          1882.327,
+          0.0,
+          3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          384360.12,
+          188232.73,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994603356,
+          1.000365133558,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r0c4",
+      "bounds": [
+        121.46198647734956,
+        31.230333333333334,
+        121.50149323867478,
+        31.265
+      ],
+      "wgs84Origin": {
+        "lon": 121.48173985801216,
+        "lat": 31.247666666666667,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c4/terrain/terrain-low.glb",
+          "mid": "r0c4/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c4/buildings/low.glb",
+          "mid": "r0c4/buildings/mid.glb"
+        },
+        "water": "r0c4/water/water.glb",
+        "roads": "r0c4/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          5646.982,
+          0.0,
+          -3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5646.982,
+          0.0,
+          -3843.601
+        ],
+        "worldEnuPositionM": [
+          5646.982,
+          0.0,
+          3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          384360.12,
+          564698.18,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999994603356,
+          1.000365133558,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r0c5",
+      "bounds": [
+        121.50149323867478,
+        31.230333333333334,
+        121.541,
+        31.265
+      ],
+      "wgs84Origin": {
+        "lon": 121.52124661933739,
+        "lat": 31.247666666666667,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c5/terrain/terrain-low.glb",
+          "mid": "r0c5/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c5/buildings/low.glb",
+          "mid": "r0c5/buildings/mid.glb"
+        },
+        "water": "r0c5/water/water.glb",
+        "roads": "r0c5/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          9411.636,
+          0.0,
+          -3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -9411.636,
+          0.0,
+          -3843.601
+        ],
+        "worldEnuPositionM": [
+          9411.636,
+          0.0,
+          3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000365133558,
+          1,
+          0.999994603356
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          384360.12,
+          941163.63,
           0.0
         ],
         "rotationPYRDeg": [
@@ -269,13 +503,13 @@
     {
       "id": "r1c0",
       "bounds": [
-        121.404,
+        121.30395943204867,
         31.195666666666668,
-        121.44966666666666,
+        121.3434661933739,
         31.230333333333334
       ],
       "wgs84Origin": {
-        "lon": 121.42683333333332,
+        "lon": 121.32371281271128,
         "lat": 31.213,
         "altM": 0
       },
@@ -293,7 +527,7 @@
       },
       "threejs": {
         "positionM": [
-          -4351.641,
+          -9411.636,
           0.0,
           -0.0
         ],
@@ -306,12 +540,12 @@
       },
       "unity": {
         "positionM": [
-          4351.641,
+          9411.636,
           0.0,
           -0.0
         ],
         "worldEnuPositionM": [
-          -4351.641,
+          -9411.636,
           0.0,
           0.0
         ],
@@ -329,7 +563,7 @@
       "unreal": {
         "locationCm": [
           0.0,
-          -435164.05,
+          -941163.63,
           0.0
         ],
         "rotationPYRDeg": [
@@ -347,13 +581,13 @@
     {
       "id": "r1c1",
       "bounds": [
-        121.44966666666666,
+        121.3434661933739,
         31.195666666666668,
-        121.49533333333333,
+        121.38297295469911,
         31.230333333333334
       ],
       "wgs84Origin": {
-        "lon": 121.4725,
+        "lon": 121.3632195740365,
         "lat": 31.213,
         "altM": 0
       },
@@ -371,7 +605,7 @@
       },
       "threejs": {
         "positionM": [
-          0.0,
+          -5646.982,
           0.0,
           -0.0
         ],
@@ -384,12 +618,12 @@
       },
       "unity": {
         "positionM": [
-          -0.0,
+          5646.982,
           0.0,
           -0.0
         ],
         "worldEnuPositionM": [
-          0.0,
+          -5646.982,
           0.0,
           0.0
         ],
@@ -407,7 +641,7 @@
       "unreal": {
         "locationCm": [
           0.0,
-          0.0,
+          -564698.18,
           0.0
         ],
         "rotationPYRDeg": [
@@ -425,13 +659,13 @@
     {
       "id": "r1c2",
       "bounds": [
-        121.49533333333333,
+        121.38297295469911,
         31.195666666666668,
-        121.541,
+        121.42247971602433,
         31.230333333333334
       ],
       "wgs84Origin": {
-        "lon": 121.51816666666667,
+        "lon": 121.40272633536172,
         "lat": 31.213,
         "altM": 0
       },
@@ -442,14 +676,14 @@
         },
         "buildings": {
           "low": "r1c2/buildings/low.glb",
-          "mid": "r1c2/buildings/low.glb"
+          "mid": "r1c2/buildings/mid.glb"
         },
         "water": "r1c2/water/water.glb",
         "roads": "r1c2/roads/roads.glb"
       },
       "threejs": {
         "positionM": [
-          4351.641,
+          -1882.327,
           0.0,
           -0.0
         ],
@@ -462,12 +696,12 @@
       },
       "unity": {
         "positionM": [
-          -4351.641,
+          1882.327,
           0.0,
           -0.0
         ],
         "worldEnuPositionM": [
-          4351.641,
+          -1882.327,
           0.0,
           0.0
         ],
@@ -485,7 +719,241 @@
       "unreal": {
         "locationCm": [
           0.0,
-          435164.05,
+          -188232.73,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r1c3",
+      "bounds": [
+        121.42247971602433,
+        31.195666666666668,
+        121.46198647734956,
+        31.230333333333334
+      ],
+      "wgs84Origin": {
+        "lon": 121.44223309668695,
+        "lat": 31.213,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c3/terrain/terrain-low.glb",
+          "mid": "r1c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c3/buildings/low.glb",
+          "mid": "r1c3/buildings/mid.glb"
+        },
+        "water": "r1c3/water/water.glb",
+        "roads": "r1c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          1882.327,
+          0.0,
+          -0.0
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1882.327,
+          0.0,
+          -0.0
+        ],
+        "worldEnuPositionM": [
+          1882.327,
+          0.0,
+          0.0
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          0.0,
+          188232.73,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r1c4",
+      "bounds": [
+        121.46198647734956,
+        31.195666666666668,
+        121.50149323867478,
+        31.230333333333334
+      ],
+      "wgs84Origin": {
+        "lon": 121.48173985801216,
+        "lat": 31.213,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c4/terrain/terrain-low.glb",
+          "mid": "r1c4/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c4/buildings/low.glb",
+          "mid": "r1c4/buildings/low.glb"
+        },
+        "water": "r1c4/water/water.glb",
+        "roads": "r1c4/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          5646.982,
+          0.0,
+          -0.0
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5646.982,
+          0.0,
+          -0.0
+        ],
+        "worldEnuPositionM": [
+          5646.982,
+          0.0,
+          0.0
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          0.0,
+          564698.18,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r1c5",
+      "bounds": [
+        121.50149323867478,
+        31.195666666666668,
+        121.541,
+        31.230333333333334
+      ],
+      "wgs84Origin": {
+        "lon": 121.52124661933739,
+        "lat": 31.213,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c5/terrain/terrain-low.glb",
+          "mid": "r1c5/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c5/buildings/low.glb",
+          "mid": "r1c5/buildings/low.glb"
+        },
+        "water": "r1c5/water/water.glb",
+        "roads": "r1c5/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          9411.636,
+          0.0,
+          -0.0
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -9411.636,
+          0.0,
+          -0.0
+        ],
+        "worldEnuPositionM": [
+          9411.636,
+          0.0,
+          0.0
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0,
+          1,
+          1.0
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          0.0,
+          941163.63,
           0.0
         ],
         "rotationPYRDeg": [
@@ -503,13 +971,13 @@
     {
       "id": "r2c0",
       "bounds": [
-        121.404,
+        121.30395943204867,
         31.161,
-        121.44966666666666,
+        121.3434661933739,
         31.195666666666668
       ],
       "wgs84Origin": {
-        "lon": 121.42683333333332,
+        "lon": 121.32371281271128,
         "lat": 31.178333333333335,
         "altM": 0
       },
@@ -520,14 +988,14 @@
         },
         "buildings": {
           "low": "r2c0/buildings/low.glb",
-          "mid": "r2c0/buildings/low.glb"
+          "mid": "r2c0/buildings/mid.glb"
         },
         "water": "r2c0/water/water.glb",
         "roads": "r2c0/roads/roads.glb"
       },
       "threejs": {
         "positionM": [
-          -4351.641,
+          -9411.636,
           0.0,
           3843.601
         ],
@@ -540,12 +1008,12 @@
       },
       "unity": {
         "positionM": [
-          4351.641,
+          9411.636,
           0.0,
           3843.601
         ],
         "worldEnuPositionM": [
-          -4351.641,
+          -9411.636,
           0.0,
           -3843.601
         ],
@@ -563,7 +1031,7 @@
       "unreal": {
         "locationCm": [
           -384360.12,
-          -435164.05,
+          -941163.63,
           0.0
         ],
         "rotationPYRDeg": [
@@ -581,13 +1049,13 @@
     {
       "id": "r2c1",
       "bounds": [
-        121.44966666666666,
+        121.3434661933739,
         31.161,
-        121.49533333333333,
+        121.38297295469911,
         31.195666666666668
       ],
       "wgs84Origin": {
-        "lon": 121.4725,
+        "lon": 121.3632195740365,
         "lat": 31.178333333333335,
         "altM": 0
       },
@@ -598,14 +1066,14 @@
         },
         "buildings": {
           "low": "r2c1/buildings/low.glb",
-          "mid": "r2c1/buildings/mid.glb"
+          "mid": "r2c1/buildings/low.glb"
         },
         "water": "r2c1/water/water.glb",
         "roads": "r2c1/roads/roads.glb"
       },
       "threejs": {
         "positionM": [
-          0.0,
+          -5646.982,
           0.0,
           3843.601
         ],
@@ -618,12 +1086,12 @@
       },
       "unity": {
         "positionM": [
-          -0.0,
+          5646.982,
           0.0,
           3843.601
         ],
         "worldEnuPositionM": [
-          0.0,
+          -5646.982,
           0.0,
           -3843.601
         ],
@@ -641,7 +1109,7 @@
       "unreal": {
         "locationCm": [
           -384360.12,
-          0.0,
+          -564698.18,
           0.0
         ],
         "rotationPYRDeg": [
@@ -659,13 +1127,13 @@
     {
       "id": "r2c2",
       "bounds": [
-        121.49533333333333,
+        121.38297295469911,
         31.161,
-        121.541,
+        121.42247971602433,
         31.195666666666668
       ],
       "wgs84Origin": {
-        "lon": 121.51816666666667,
+        "lon": 121.40272633536172,
         "lat": 31.178333333333335,
         "altM": 0
       },
@@ -683,7 +1151,7 @@
       },
       "threejs": {
         "positionM": [
-          4351.641,
+          -1882.327,
           0.0,
           3843.601
         ],
@@ -696,12 +1164,12 @@
       },
       "unity": {
         "positionM": [
-          -4351.641,
+          1882.327,
           0.0,
           3843.601
         ],
         "worldEnuPositionM": [
-          4351.641,
+          -1882.327,
           0.0,
           -3843.601
         ],
@@ -719,7 +1187,241 @@
       "unreal": {
         "locationCm": [
           -384360.12,
-          435164.05,
+          -188232.73,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005393244,
+          0.99963549889,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r2c3",
+      "bounds": [
+        121.42247971602433,
+        31.161,
+        121.46198647734956,
+        31.195666666666668
+      ],
+      "wgs84Origin": {
+        "lon": 121.44223309668695,
+        "lat": 31.178333333333335,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c3/terrain/terrain-low.glb",
+          "mid": "r2c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c3/buildings/low.glb",
+          "mid": "r2c3/buildings/mid.glb"
+        },
+        "water": "r2c3/water/water.glb",
+        "roads": "r2c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          1882.327,
+          0.0,
+          3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1882.327,
+          0.0,
+          3843.601
+        ],
+        "worldEnuPositionM": [
+          1882.327,
+          0.0,
+          -3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -384360.12,
+          188232.73,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005393244,
+          0.99963549889,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r2c4",
+      "bounds": [
+        121.46198647734956,
+        31.161,
+        121.50149323867478,
+        31.195666666666668
+      ],
+      "wgs84Origin": {
+        "lon": 121.48173985801216,
+        "lat": 31.178333333333335,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c4/terrain/terrain-low.glb",
+          "mid": "r2c4/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c4/buildings/low.glb",
+          "mid": "r2c4/buildings/mid.glb"
+        },
+        "water": "r2c4/water/water.glb",
+        "roads": "r2c4/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          5646.982,
+          0.0,
+          3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5646.982,
+          0.0,
+          3843.601
+        ],
+        "worldEnuPositionM": [
+          5646.982,
+          0.0,
+          -3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -384360.12,
+          564698.18,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005393244,
+          0.99963549889,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r2c5",
+      "bounds": [
+        121.50149323867478,
+        31.161,
+        121.541,
+        31.195666666666668
+      ],
+      "wgs84Origin": {
+        "lon": 121.52124661933739,
+        "lat": 31.178333333333335,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c5/terrain/terrain-low.glb",
+          "mid": "r2c5/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c5/buildings/low.glb",
+          "mid": "r2c5/buildings/low.glb"
+        },
+        "water": "r2c5/water/water.glb",
+        "roads": "r2c5/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          9411.636,
+          0.0,
+          3843.601
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -9411.636,
+          0.0,
+          3843.601
+        ],
+        "worldEnuPositionM": [
+          9411.636,
+          0.0,
+          -3843.601
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99963549889,
+          1,
+          1.000005393244
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -384360.12,
+          941163.63,
           0.0
         ],
         "rotationPYRDeg": [
@@ -756,7 +1458,7 @@
       },
       "threejs": {
         "positionM": [
-          1429.371,
+          6195.874,
           0.0,
           -3897.19
         ],
@@ -769,12 +1471,12 @@
       },
       "unity": {
         "positionM": [
-          -1429.371,
+          -6195.874,
           0.0,
           -3897.19
         ],
         "worldEnuPositionM": [
-          1429.371,
+          6195.874,
           0.0,
           3897.19
         ],
@@ -792,7 +1494,7 @@
       "unreal": {
         "locationCm": [
           389718.99,
-          142937.1,
+          619587.38,
           0.0
         ],
         "rotationPYRDeg": [
@@ -827,7 +1529,7 @@
       },
       "threejs": {
         "positionM": [
-          1334.08,
+          6100.582,
           0.0,
           -2993.574
         ],
@@ -840,12 +1542,12 @@
       },
       "unity": {
         "positionM": [
-          -1334.08,
+          -6100.582,
           0.0,
           -2993.574
         ],
         "worldEnuPositionM": [
-          1334.08,
+          6100.582,
           0.0,
           2993.574
         ],
@@ -863,7 +1565,7 @@
       "unreal": {
         "locationCm": [
           299357.4,
-          133407.96,
+          610058.24,
           0.0
         ],
         "rotationPYRDeg": [
@@ -898,7 +1600,7 @@
       },
       "threejs": {
         "positionM": [
-          3096.97,
+          7863.473,
           0.0,
           -2882.701
         ],
@@ -911,12 +1613,12 @@
       },
       "unity": {
         "positionM": [
-          -3096.97,
+          -7863.473,
           0.0,
           -2882.701
         ],
         "worldEnuPositionM": [
-          3096.97,
+          7863.473,
           0.0,
           2882.701
         ],
@@ -934,7 +1636,7 @@
       "unreal": {
         "locationCm": [
           288270.09,
-          309697.04,
+          786347.33,
           0.0
         ],
         "rotationPYRDeg": [
@@ -969,7 +1671,7 @@
       },
       "threejs": {
         "positionM": [
-          -5688.896,
+          -922.394,
           0.0,
           -1081.013
         ],
@@ -982,12 +1684,12 @@
       },
       "unity": {
         "positionM": [
-          5688.896,
+          922.394,
           0.0,
           -1081.013
         ],
         "worldEnuPositionM": [
-          -5688.896,
+          -922.394,
           0.0,
           1081.013
         ],
@@ -1005,7 +1707,7 @@
       "unreal": {
         "locationCm": [
           108101.28,
-          -568889.65,
+          -92239.37,
           0.0
         ],
         "rotationPYRDeg": [
@@ -1040,7 +1742,7 @@
       },
       "threejs": {
         "positionM": [
-          -2811.096,
+          1955.407,
           0.0,
           -1302.759
         ],
@@ -1053,12 +1755,12 @@
       },
       "unity": {
         "positionM": [
-          2811.096,
+          -1955.407,
           0.0,
           -1302.759
         ],
         "worldEnuPositionM": [
-          -2811.096,
+          1955.407,
           0.0,
           1302.759
         ],
@@ -1076,7 +1778,7 @@
       "unreal": {
         "locationCm": [
           130275.91,
-          -281109.63,
+          195540.66,
           0.0
         ],
         "rotationPYRDeg": [
@@ -1111,7 +1813,7 @@
       },
       "threejs": {
         "positionM": [
-          -3239.908,
+          1526.595,
           0.0,
           -4213.178
         ],
@@ -1124,12 +1826,12 @@
       },
       "unity": {
         "positionM": [
-          3239.908,
+          -1526.595,
           0.0,
           -4213.178
         ],
         "worldEnuPositionM": [
-          -3239.908,
+          1526.595,
           0.0,
           4213.178
         ],
@@ -1147,7 +1849,7 @@
       "unreal": {
         "locationCm": [
           421317.82,
-          -323990.75,
+          152659.53,
           0.0
         ],
         "rotationPYRDeg": [
@@ -1182,7 +1884,7 @@
       },
       "threejs": {
         "positionM": [
-          -1048.205,
+          3718.297,
           0.0,
           4102.305
         ],
@@ -1195,12 +1897,12 @@
       },
       "unity": {
         "positionM": [
-          1048.205,
+          -3718.297,
           0.0,
           4102.305
         ],
         "worldEnuPositionM": [
-          -1048.205,
+          3718.297,
           0.0,
           -4102.305
         ],
@@ -1218,7 +1920,7 @@
       "unreal": {
         "locationCm": [
           -410230.51,
-          -104820.54,
+          371829.74,
           0.0
         ],
         "rotationPYRDeg": [
@@ -1253,7 +1955,7 @@
       },
       "threejs": {
         "positionM": [
-          5098.09,
+          9864.593,
           0.0,
           -4756.456
         ],
@@ -1266,12 +1968,12 @@
       },
       "unity": {
         "positionM": [
-          -5098.09,
+          -9864.593,
           0.0,
           -4756.456
         ],
         "worldEnuPositionM": [
-          5098.09,
+          9864.593,
           0.0,
           4756.456
         ],
@@ -1289,7 +1991,7 @@
       "unreal": {
         "locationCm": [
           475645.65,
-          509808.98,
+          986459.26,
           0.0
         ],
         "rotationPYRDeg": [
@@ -1300,6 +2002,82 @@
         "scale": [
           0.999993321155,
           1.000451945824,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/hongqiao-airport",
+      "bounds": [
+        121.3125,
+        31.174,
+        121.349,
+        31.221
+      ],
+      "wgs84Origin": {
+        "lon": 121.33075,
+        "lat": 31.1975,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../hongqiao-airport/buildings/mid.glb"
+        },
+        "airfield": "../hongqiao-airport/airfield/airfield.glb",
+        "airfieldNetwork": "../hongqiao-airport/airfield/network.json",
+        "roads": "../hongqiao-airport/roads/roads.glb",
+        "ambientPaths": "../hongqiao-airport/roads/ambient-paths.json",
+        "roadNetwork": "../hongqiao-airport/roads/network.json"
+      },
+      "threejs": {
+        "positionM": [
+          -8741.053,
+          0.0,
+          1718.533
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unity": {
+        "positionM": [
+          8741.053,
+          0.0,
+          1718.533
+        ],
+        "worldEnuPositionM": [
+          -8741.053,
+          0.0,
+          -1718.533
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -171853.32,
+          -874105.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000002411823,
+          0.999836947832,
           1
         ]
       }
@@ -1319,7 +2097,7 @@
       },
       "threejs": {
         "positionM": [
-          1238.093,
+          6004.595,
           3.04,
           -3694.403
         ],
@@ -1332,12 +2110,12 @@
       },
       "unity": {
         "positionM": [
-          -1238.093,
+          -6004.595,
           3.04,
           -3694.403
         ],
         "worldEnuPositionM": [
-          1238.093,
+          6004.595,
           3.04,
           3694.403
         ],
@@ -1355,7 +2133,7 @@
       "unreal": {
         "locationCm": [
           369440.29,
-          123809.26,
+          600459.54,
           304.0
         ],
         "rotationPYRDeg": [
@@ -1383,7 +2161,7 @@
       },
       "threejs": {
         "positionM": [
-          768.83,
+          5535.333,
           3.44,
           -3711.134
         ],
@@ -1396,12 +2174,12 @@
       },
       "unity": {
         "positionM": [
-          -768.83,
+          -5535.333,
           3.44,
           -3711.134
         ],
         "worldEnuPositionM": [
-          768.83,
+          5535.333,
           3.44,
           3711.134
         ],
@@ -1419,7 +2197,7 @@
       "unreal": {
         "locationCm": [
           371113.37,
-          76883.01,
+          553533.29,
           344.0
         ],
         "rotationPYRDeg": [
@@ -1447,7 +2225,7 @@
       },
       "threejs": {
         "positionM": [
-          2012.783,
+          6779.286,
           2.35,
           -4243.314
         ],
@@ -1460,12 +2238,12 @@
       },
       "unity": {
         "positionM": [
-          -2012.783,
+          -6779.286,
           2.35,
           -4243.314
         ],
         "worldEnuPositionM": [
-          2012.783,
+          6779.286,
           2.35,
           4243.314
         ],
@@ -1483,7 +2261,7 @@
       "unreal": {
         "locationCm": [
           424331.35,
-          201278.3,
+          677928.58,
           235.0
         ],
         "rotationPYRDeg": [
@@ -1511,7 +2289,7 @@
       },
       "threejs": {
         "positionM": [
-          1142.992,
+          5909.495,
           3.79,
           -3116.432
         ],
@@ -1524,12 +2302,12 @@
       },
       "unity": {
         "positionM": [
-          -1142.992,
+          -5909.495,
           3.79,
           -3116.432
         ],
         "worldEnuPositionM": [
-          1142.992,
+          5909.495,
           3.79,
           3116.432
         ],
@@ -1547,7 +2325,7 @@
       "unreal": {
         "locationCm": [
           311643.25,
-          114299.17,
+          590949.45,
           379.0
         ],
         "rotationPYRDeg": [
@@ -1575,7 +2353,7 @@
       },
       "threejs": {
         "positionM": [
-          1232.632,
+          5999.135,
           3.98,
           -2840.015
         ],
@@ -1588,12 +2366,12 @@
       },
       "unity": {
         "positionM": [
-          -1232.632,
+          -5999.135,
           3.98,
           -2840.015
         ],
         "worldEnuPositionM": [
-          1232.632,
+          5999.135,
           3.98,
           2840.015
         ],
@@ -1611,7 +2389,7 @@
       "unreal": {
         "locationCm": [
           284001.47,
-          123263.24,
+          599913.52,
           398.0
         ],
         "rotationPYRDeg": [
@@ -1639,7 +2417,7 @@
       },
       "threejs": {
         "positionM": [
-          1224.857,
+          5991.359,
           3.99,
           -2767.87
         ],
@@ -1652,12 +2430,12 @@
       },
       "unity": {
         "positionM": [
-          -1224.857,
+          -5991.359,
           3.99,
           -2767.87
         ],
         "worldEnuPositionM": [
-          1224.857,
+          5991.359,
           3.99,
           2767.87
         ],
@@ -1675,7 +2453,7 @@
       "unreal": {
         "locationCm": [
           276786.96,
-          122485.66,
+          599135.94,
           399.0
         ],
         "rotationPYRDeg": [
@@ -1703,7 +2481,7 @@
       },
       "threejs": {
         "positionM": [
-          2741.591,
+          7508.094,
           3.02,
           -2500.71
         ],
@@ -1716,12 +2494,12 @@
       },
       "unity": {
         "positionM": [
-          -2741.591,
+          -7508.094,
           3.02,
           -2500.71
         ],
         "worldEnuPositionM": [
-          2741.591,
+          7508.094,
           3.02,
           2500.71
         ],
@@ -1739,7 +2517,7 @@
       "unreal": {
         "locationCm": [
           250070.98,
-          274159.07,
+          750809.35,
           302.0
         ],
         "rotationPYRDeg": [
@@ -1767,7 +2545,7 @@
       },
       "threejs": {
         "positionM": [
-          2910.247,
+          7676.75,
           3.26,
           -2614.033
         ],
@@ -1780,12 +2558,12 @@
       },
       "unity": {
         "positionM": [
-          -2910.247,
+          -7676.75,
           3.26,
           -2614.033
         ],
         "worldEnuPositionM": [
-          2910.247,
+          7676.75,
           3.26,
           2614.033
         ],
@@ -1803,7 +2581,7 @@
       "unreal": {
         "locationCm": [
           261403.32,
-          291024.7,
+          767674.98,
           326.0
         ],
         "rotationPYRDeg": [
@@ -1831,7 +2609,7 @@
       },
       "threejs": {
         "positionM": [
-          2753.483,
+          7519.986,
           3.3,
           -2688.884
         ],
@@ -1844,12 +2622,12 @@
       },
       "unity": {
         "positionM": [
-          -2753.483,
+          -7519.986,
           3.3,
           -2688.884
         ],
         "worldEnuPositionM": [
-          2753.483,
+          7519.986,
           3.3,
           2688.884
         ],
@@ -1867,7 +2645,7 @@
       "unreal": {
         "locationCm": [
           268888.36,
-          275348.31,
+          751998.59,
           330.0
         ],
         "rotationPYRDeg": [
@@ -1895,7 +2673,7 @@
       },
       "threejs": {
         "positionM": [
-          -5767.845,
+          -1001.343,
           3.28,
           -889.657
         ],
@@ -1908,12 +2686,12 @@
       },
       "unity": {
         "positionM": [
-          5767.845,
+          1001.343,
           3.28,
           -889.657
         ],
         "worldEnuPositionM": [
-          -5767.845,
+          -1001.343,
           3.28,
           889.657
         ],
@@ -1931,7 +2709,7 @@
       "unreal": {
         "locationCm": [
           88965.69,
-          -576784.54,
+          -100134.26,
           328.0
         ],
         "rotationPYRDeg": [
@@ -1959,7 +2737,7 @@
       },
       "threejs": {
         "positionM": [
-          -5958.18,
+          -1191.678,
           3.0,
           -556.572
         ],
@@ -1972,12 +2750,12 @@
       },
       "unity": {
         "positionM": [
-          5958.18,
+          1191.678,
           3.0,
           -556.572
         ],
         "worldEnuPositionM": [
-          -5958.18,
+          -1191.678,
           3.0,
           556.572
         ],
@@ -1995,7 +2773,7 @@
       "unreal": {
         "locationCm": [
           55657.19,
-          -595818.04,
+          -119167.76,
           300.0
         ],
         "rotationPYRDeg": [
@@ -2023,7 +2801,7 @@
       },
       "threejs": {
         "positionM": [
-          -5708.155,
+          -941.652,
           4.05,
           -1646.2
         ],
@@ -2036,12 +2814,12 @@
       },
       "unity": {
         "positionM": [
-          5708.155,
+          941.652,
           4.05,
           -1646.2
         ],
         "worldEnuPositionM": [
-          -5708.155,
+          -941.652,
           4.05,
           1646.2
         ],
@@ -2059,7 +2837,7 @@
       "unreal": {
         "locationCm": [
           164619.96,
-          -570815.49,
+          -94165.21,
           405.0
         ],
         "rotationPYRDeg": [
@@ -2087,7 +2865,7 @@
       },
       "threejs": {
         "positionM": [
-          -3034.507,
+          1731.996,
           3.12,
           -1376.312
         ],
@@ -2100,12 +2878,12 @@
       },
       "unity": {
         "positionM": [
-          3034.507,
+          -1731.996,
           3.12,
           -1376.312
         ],
         "worldEnuPositionM": [
-          -3034.507,
+          1731.996,
           3.12,
           1376.312
         ],
@@ -2123,7 +2901,7 @@
       "unreal": {
         "locationCm": [
           137631.23,
-          -303450.69,
+          173199.59,
           312.0
         ],
         "rotationPYRDeg": [
@@ -2151,7 +2929,7 @@
       },
       "threejs": {
         "positionM": [
-          -3074.977,
+          1691.526,
           3.34,
           -1167.206
         ],
@@ -2164,12 +2942,12 @@
       },
       "unity": {
         "positionM": [
-          3074.977,
+          -1691.526,
           3.34,
           -1167.206
         ],
         "worldEnuPositionM": [
-          -3074.977,
+          1691.526,
           3.34,
           1167.206
         ],
@@ -2187,7 +2965,7 @@
       "unreal": {
         "locationCm": [
           116720.56,
-          -307497.72,
+          169152.56,
           334.0
         ],
         "rotationPYRDeg": [
@@ -2215,7 +2993,7 @@
       },
       "threejs": {
         "positionM": [
-          -3150.267,
+          1616.236,
           3.22,
           -1382.022
         ],
@@ -2228,12 +3006,12 @@
       },
       "unity": {
         "positionM": [
-          3150.267,
+          -1616.236,
           3.22,
           -1382.022
         ],
         "worldEnuPositionM": [
-          -3150.267,
+          1616.236,
           3.22,
           1382.022
         ],
@@ -2251,7 +3029,7 @@
       "unreal": {
         "locationCm": [
           138202.22,
-          -315026.69,
+          161623.59,
           322.0
         ],
         "rotationPYRDeg": [
@@ -2279,7 +3057,7 @@
       },
       "threejs": {
         "positionM": [
-          -3012.161,
+          1754.342,
           2.66,
           -4198.82
         ],
@@ -2292,12 +3070,12 @@
       },
       "unity": {
         "positionM": [
-          3012.161,
+          -1754.342,
           2.66,
           -4198.82
         ],
         "worldEnuPositionM": [
-          -3012.161,
+          1754.342,
           2.66,
           4198.82
         ],
@@ -2315,7 +3093,7 @@
       "unreal": {
         "locationCm": [
           419882.02,
-          -301216.11,
+          175434.17,
           266.0
         ],
         "rotationPYRDeg": [
@@ -2343,7 +3121,7 @@
       },
       "threejs": {
         "positionM": [
-          -2677.688,
+          2088.815,
           2.77,
           -4096.761
         ],
@@ -2356,12 +3134,12 @@
       },
       "unity": {
         "positionM": [
-          2677.688,
+          -2088.815,
           2.77,
           -4096.761
         ],
         "worldEnuPositionM": [
-          -2677.688,
+          2088.815,
           2.77,
           4096.761
         ],
@@ -2379,7 +3157,7 @@
       "unreal": {
         "locationCm": [
           409676.15,
-          -267768.83,
+          208881.45,
           277.0
         ],
         "rotationPYRDeg": [
@@ -2407,7 +3185,7 @@
       },
       "threejs": {
         "positionM": [
-          -3783.307,
+          983.196,
           3.17,
           -4015.88
         ],
@@ -2420,12 +3198,12 @@
       },
       "unity": {
         "positionM": [
-          3783.307,
+          -983.196,
           3.17,
           -4015.88
         ],
         "worldEnuPositionM": [
-          -3783.307,
+          983.196,
           3.17,
           4015.88
         ],
@@ -2443,7 +3221,7 @@
       "unreal": {
         "locationCm": [
           401587.95,
-          -378330.67,
+          98319.61,
           317.0
         ],
         "rotationPYRDeg": [
@@ -2471,7 +3249,7 @@
       },
       "threejs": {
         "positionM": [
-          -1170.56,
+          3595.943,
           3.35,
           3002.954
         ],
@@ -2484,12 +3262,12 @@
       },
       "unity": {
         "positionM": [
-          1170.56,
+          -3595.943,
           3.35,
           3002.954
         ],
         "worldEnuPositionM": [
-          -1170.56,
+          3595.943,
           3.35,
           -3002.954
         ],
@@ -2507,7 +3285,7 @@
       "unreal": {
         "locationCm": [
           -300295.39,
-          -117055.95,
+          359594.33,
           335.0
         ],
         "rotationPYRDeg": [
@@ -2535,7 +3313,7 @@
       },
       "threejs": {
         "positionM": [
-          -1257.408,
+          3509.095,
           3.38,
           4817.071
         ],
@@ -2548,12 +3326,12 @@
       },
       "unity": {
         "positionM": [
-          1257.408,
+          -3509.095,
           3.38,
           4817.071
         ],
         "worldEnuPositionM": [
-          -1257.408,
+          3509.095,
           3.38,
           -4817.071
         ],
@@ -2571,7 +3349,7 @@
       "unreal": {
         "locationCm": [
           -481707.08,
-          -125740.81,
+          350909.47,
           338.0
         ],
         "rotationPYRDeg": [
@@ -2599,7 +3377,7 @@
       },
       "threejs": {
         "positionM": [
-          -1253.082,
+          3513.421,
           3.11,
           5138.969
         ],
@@ -2612,12 +3390,12 @@
       },
       "unity": {
         "positionM": [
-          1253.082,
+          -3513.421,
           3.11,
           5138.969
         ],
         "worldEnuPositionM": [
-          -1253.082,
+          3513.421,
           3.11,
           -5138.969
         ],
@@ -2635,7 +3413,7 @@
       "unreal": {
         "locationCm": [
           -513896.87,
-          -125308.19,
+          351342.09,
           311.0
         ],
         "rotationPYRDeg": [
@@ -2663,7 +3441,7 @@
       },
       "threejs": {
         "positionM": [
-          4810.31,
+          9576.813,
           3.902,
           -4601.234
         ],
@@ -2676,12 +3454,12 @@
       },
       "unity": {
         "positionM": [
-          -4810.31,
+          -9576.813,
           3.902,
           -4601.234
         ],
         "worldEnuPositionM": [
-          4810.31,
+          9576.813,
           3.902,
           4601.234
         ],
@@ -2699,7 +3477,7 @@
       "unreal": {
         "locationCm": [
           460123.41,
-          481030.98,
+          957681.26,
           390.2
         ],
         "rotationPYRDeg": [
@@ -2727,7 +3505,7 @@
       },
       "threejs": {
         "positionM": [
-          5778.994,
+          10545.497,
           4.024,
           -4700.632
         ],
@@ -2740,12 +3518,12 @@
       },
       "unity": {
         "positionM": [
-          -5778.994,
+          -10545.497,
           4.024,
           -4700.632
         ],
         "worldEnuPositionM": [
-          5778.994,
+          10545.497,
           4.024,
           4700.632
         ],
@@ -2763,7 +3541,7 @@
       "unreal": {
         "locationCm": [
           470063.19,
-          577899.45,
+          1054549.73,
           402.4
         ],
         "rotationPYRDeg": [
@@ -2791,7 +3569,7 @@
       },
       "threejs": {
         "positionM": [
-          6175.816,
+          10942.319,
           4.548,
           -4979.068
         ],
@@ -2804,12 +3582,12 @@
       },
       "unity": {
         "positionM": [
-          -6175.816,
+          -10942.319,
           4.548,
           -4979.068
         ],
         "worldEnuPositionM": [
-          6175.816,
+          10942.319,
           4.548,
           4979.068
         ],
@@ -2827,7 +3605,7 @@
       "unreal": {
         "locationCm": [
           497906.75,
-          617581.65,
+          1094231.93,
           454.8
         ],
         "rotationPYRDeg": [
@@ -2838,6 +3616,262 @@
         "scale": [
           0.999993321155,
           1.000451945824,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hongqiao-t1-terminal",
+      "districtId": "asia/china/shanghai/shanghai/hongqiao-airport",
+      "file": "../hongqiao-airport/landmarks/hongqiao-t1-terminal.glb",
+      "name": "上海虹桥国际机场1号航站楼",
+      "nameEn": "Shanghai Hongqiao International Airport Terminal 1",
+      "wgs84": {
+        "lon": 121.342256486,
+        "lat": 31.196566898,
+        "baseAltM": 1.738
+      },
+      "threejs": {
+        "positionM": [
+          -7644.584,
+          1.738,
+          1821.989
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7644.584,
+          1.738,
+          1821.989
+        ],
+        "worldEnuPositionM": [
+          -7644.584,
+          1.738,
+          -1821.989
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -182198.91,
+          -764458.38,
+          173.8
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000002411823,
+          0.999836947832,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hongqiao-t2-terminal",
+      "districtId": "asia/china/shanghai/shanghai/hongqiao-airport",
+      "file": "../hongqiao-airport/landmarks/hongqiao-t2-terminal.glb",
+      "name": "上海虹桥国际机场2号航站楼",
+      "nameEn": "Shanghai Hongqiao International Airport Terminal 2",
+      "wgs84": {
+        "lon": 121.323923296,
+        "lat": 31.19620366,
+        "baseAltM": 2.106
+      },
+      "threejs": {
+        "positionM": [
+          -9391.579,
+          2.106,
+          1862.262
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unity": {
+        "positionM": [
+          9391.579,
+          2.106,
+          1862.262
+        ],
+        "worldEnuPositionM": [
+          -9391.579,
+          2.106,
+          -1862.262
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -186226.25,
+          -939157.91,
+          210.6
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000002411823,
+          0.999836947832,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hongqiao-railway-station",
+      "districtId": "asia/china/shanghai/shanghai/hongqiao-airport",
+      "file": "../hongqiao-airport/landmarks/hongqiao-railway-station.glb",
+      "name": "上海虹桥站",
+      "nameEn": "Shanghai Hongqiao Railway Station",
+      "wgs84": {
+        "lon": 121.31621965172722,
+        "lat": 31.196023782345627,
+        "baseAltM": 3.017
+      },
+      "threejs": {
+        "positionM": [
+          -10125.67,
+          3.017,
+          1882.206
+        ],
+        "rotationYDeg": 2.6512411651916277,
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unity": {
+        "positionM": [
+          10125.67,
+          3.017,
+          1882.206
+        ],
+        "worldEnuPositionM": [
+          -10125.67,
+          3.017,
+          -1882.206
+        ],
+        "rotationEulerDeg": [
+          0,
+          -2.6512411651916277,
+          0
+        ],
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -188220.61,
+          -1012567.01,
+          301.7
+        ],
+        "rotationPYRDeg": [
+          0,
+          -2.6512411651916277,
+          0
+        ],
+        "scale": [
+          1.000002411823,
+          0.999836947832,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hongqiao-air-traffic-control-tower",
+      "districtId": "asia/china/shanghai/shanghai/hongqiao-airport",
+      "file": "../hongqiao-airport/landmarks/hongqiao-air-traffic-control-tower.glb",
+      "name": "上海虹桥机场空管塔台（待测）",
+      "nameEn": "Hongqiao air traffic control tower (provisional)",
+      "wgs84": {
+        "lon": 121.34156,
+        "lat": 31.19684,
+        "baseAltM": 1.427
+      },
+      "threejs": {
+        "positionM": [
+          -7710.953,
+          1.427,
+          1791.709
+        ],
+        "rotationYDeg": -2.8,
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7710.953,
+          1.427,
+          1791.709
+        ],
+        "worldEnuPositionM": [
+          -7710.953,
+          1.427,
+          -1791.709
+        ],
+        "rotationEulerDeg": [
+          0,
+          2.8,
+          0
+        ],
+        "scale": [
+          0.999836947832,
+          1,
+          1.000002411823
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -179170.95,
+          -771095.29,
+          142.7
+        ],
+        "rotationPYRDeg": [
+          0,
+          2.8,
+          0
+        ],
+        "scale": [
+          1.000002411823,
+          0.999836947832,
           1
         ]
       }
@@ -2852,7 +3886,7 @@
       "url": "https://www.openstreetmap.org/copyright",
       "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
       "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
-      "notes": "Geofabrik Shanghai, 2026-12-30T21:21:26Z. WGS84 footprints, surface roads, water polygons and Huangpu / Suzhou Creek centerlines. Derived database under ODbL 1.0. See metro/README.md."
+      "notes": "Geofabrik Shanghai snapshot 2026-12-30T21:21:26Z. Expanded central Shanghai and Hongqiao transport precinct. OpenStreetMap derived geometry under ODbL 1.0."
     },
     {
       "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
@@ -2874,7 +3908,7 @@
       "name": "TheWorld Contributors",
       "license": "CC-BY-4.0",
       "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
-      "notes": "Original parametric geometry. See each district's building/ directory for photo credits and metro/provenance.json for tile checksums and deduplication."
+      "notes": "Original parametric geometry. See district building ledgers, airport transport dossier and this metropolitan provenance."
     }
   ]
 }

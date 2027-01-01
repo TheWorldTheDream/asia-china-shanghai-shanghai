@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "airport-6e4703297897",
+  "id": "asia/china/shanghai/shanghai/hongqiao-airport",
+  "adcode": "310100",
+  "name": "上海虹桥国际机场与虹桥交通枢纽",
+  "nameEn": "Shanghai Hongqiao International Airport and Transport Hub",
+  "description": "跨长宁区与闵行区的交通功能区。以真实机场、铁路、交通运输及停车设施地块划界；周边城区由上海都市背景连续覆盖。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 121.33075,
+    "lat": 31.1975,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.3125,
+    31.174,
+    121.349,
+    31.221
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json",
+    "roadNetwork": "roads/network.json",
+    "airfield": "airfield/airfield.glb",
+    "airfieldNetwork": "airfield/network.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "虹桥枢纽与双跑道全景",
+      "lon": 121.33075,
+      "lat": 31.1775,
+      "altM": 1701.72,
+      "headingDeg": 0,
+      "pitchDeg": -34,
+      "distanceM": 3600
+    },
+    "drone": {
+      "name": "航站楼与东侧停机坪上空",
+      "lon": 121.3378,
+      "lat": 31.1954,
+      "altM": 86.44,
+      "headingDeg": 270,
+      "pitchDeg": -13,
+      "endLon": 121.3262,
+      "endLat": 31.1964,
+      "endAltM": 86.34
+    },
+    "drive": {
+      "name": "虹桥路 · T1 高架进场",
+      "lon": 121.3421962,
+      "lat": 31.19582905,
+      "altM": 12.516,
+      "headingDeg": 166,
+      "pitchDeg": 2,
+      "endLon": 121.3424291,
+      "endLat": 31.195032,
+      "endAltM": 12.664
+    },
+    "walk": {
+      "name": "虹桥站西侧 · 申贵路",
+      "lon": 121.313825,
+      "lat": 31.1965539,
+      "altM": 4.59,
+      "headingDeg": 355,
+      "pitchDeg": 2,
+      "endLon": 121.313795,
+      "endLat": 31.196864,
+      "endAltM": 4.59
+    }
+  },
+  "stats": {
+    "buildingsCount": 21,
+    "buildingsMidCount": 18,
+    "landmarkCutouts": 3,
+    "landmarksCount": 4,
+    "landmarkBuildingsCount": 3,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 0,
+      "dsm": 0,
+      "typology": 0,
+      "reference": 21
+    },
+    "buildingArchetypes": {
+      "commercial_mall": 1,
+      "industrial_depot": 13,
+      "civic_arena_hub": 2,
+      "academic_campus": 2
+    },
+    "maxBuildingHeightM": 42.0,
+    "elevationRangeM": [
+      0.953,
+      3.1125
+    ],
+    "bytes": {
+      "terrainLow": 482148,
+      "terrainMid": 1636784,
+      "water": 16732,
+      "roads": 2794928,
+      "buildingsLow": 63344,
+      "buildingsMid": 32772,
+      "airfield": 1394160
+    },
+    "triangles": {
+      "terrainLow": 9478,
+      "terrainMid": 39642,
+      "water": 346,
+      "roads": 47278,
+      "buildingsLow": 690,
+      "buildingsMid": 320,
+      "airfield": 31383
+    },
+    "heightEvidence": {
+      "registered-model": 3,
+      "dsm-estimate": 4,
+      "typology-estimate": 14
+    },
+    "recentPhotoVerifiedLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 3,
+    "legacyPhotoAuditPendingCount": 0,
+    "proceduralLandmarksCount": 1
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Shanghai snapshot 2026-12-30T21:21:26Z. Aerodrome, rail precincts, full footprints, paved surfaces, waterways and transport network."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original geometry and materials; runway grading estimated from the source DSM. Reference photos are linked, with no image redistribution."
+    }
+  ],
+  "waterLevelM": 0.0,
+  "minimumBuildingAreaM2": 0.1,
+  "lighting": {
+    "glassGain": 0.13,
+    "facadeGain": 0.45,
+    "roadGain": 0.2
+  },
+  "maxShipOffsetM": 0.0,
+  "functionalSite": {
+    "kind": "airport-rail-transport-hub",
+    "withinAdministrativeAdcodes": [
+      "310105",
+      "310112"
+    ],
+    "boundary": "building/references/functional-site.geojson",
+    "footprintInventory": "building/references/footprint-inventory.json",
+    "independentBuildings": 21,
+    "rectangleBuildings": 325,
+    "otherContextBuildings": 304
+  },
+  "airportInfrastructure": {
+    "roadNetwork": {
+      "path": "roads/network.json",
+      "sha256": "f4e5b052a8e75c2323083e2524a319eaea02cd612e904f19afd63f4f07b8c3ce",
+      "sourceWays": 1134,
+      "nodes": 1404,
+      "directedGraphEdges": 1782,
+      "ambientRoads": 90,
+      "verifiedRoutes": 98,
+      "assetSHA256": "34c3fd08877eab0659ff4bfc909b21a8ecd49e90178891c67d8a15a0ee978542"
+    },
+    "airfieldNetwork": {
+      "path": "airfield/network.json",
+      "sha256": "752177ce83f6f8c0b43d6e168b43909ed5df013dc9b66b74c4ee0a4940fa23c2",
+      "operationalRunways": 2,
+      "taxiways": 304,
+      "aprons": 4,
+      "parkingPositionFeatures": 625
+    },
+    "groundGrade": {
+      "path": "airfield/grade.json",
+      "sha256": "1c6f572334f94d23fb9364f61bd027c8366b814c1cc52cc9c35e89336aaabda1",
+      "source": "Copernicus GLO-30 derived terrain, robust local plane; EGM2008 approximation"
+    }
+  }
+}

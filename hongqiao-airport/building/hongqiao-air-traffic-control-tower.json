@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310100-hongqiao-air-traffic-control-tower",
+  "slug": "hongqiao-air-traffic-control-tower",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
+  "regionId": "asia/china/shanghai/shanghai/hongqiao-airport",
+  "adcode": "310100",
+  "name": "上海虹桥机场空管塔台（待测）",
+  "nameEn": "Hongqiao air traffic control tower (provisional)",
+  "category": "airport_control_tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.34156,
+    "lat": 31.19684,
+    "baseAltM": 1.427,
+    "yawDeg": -2.8,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "上海虹桥国际机场空管塔台",
+    "officialNameEn": "Shanghai Hongqiao International Airport air traffic control tower",
+    "architecturalHeightM": 46.0,
+    "heightEvidence": "照明工程资料约46m；未经竣工图核实。",
+    "referenceSources": [
+      "https://www.jetphotos.com/photo/12211805",
+      "https://www.sohu.com/a/414786688_774497",
+      "https://portalpasha.ru/charts/filecharts/China/ZSSS.pdf#page=42",
+      "https://www.shairport.com/xwg/info_itemid_19196.html",
+      "https://www.cqlite.com/uploads/42888/files/High-Mast-Light.pdf?rnd=22#page=1",
+      "https://www.openstreetmap.org/way/93184730"
+    ],
+    "keyFeaturesVerified": [
+      "2026-07-24飞机实拍能辨认T1西翼的独立白色塔身和扩张塔冠，与2020年民航图一致。",
+      "原虹桥机场T1改造项目资料明确保留原空管塔台；2024-11-08机场示意图标示Control Tower位于T1转角区域。两座框外OSM不明塔形设施未用作机场塔台。",
+      "华东空管局摄影谭新宇的公开照片展示白色直立窄塔身、外扩倒锥形控制室下部、深蓝色外倾控制室玻璃、浅金属屋沿与杆状设备及栏杆。",
+      "照明工程资料介绍约46m高塔位置。白色塔身与塔头横向估计分别7.5m/17.2m，均来自照片比例，未获得塔身测绘数据。"
+    ],
+    "photoReferences": [
+      {
+        "descriptionUrl": "https://www.jetphotos.com/photo/12211805",
+        "photoUrl": "https://cdn.jetphotos.com/full/6/1565462_1787671067.jpg",
+        "sourceType": "camera-photo",
+        "viewType": "aircraft",
+        "captureDate": "2026-07-24",
+        "dateEvidence": "JetPhotos Photo Date Jul 24, 2026; Leica SL2相机记录。",
+        "author": "Qian",
+        "license": "公开可见摄影作品事实形态核查，不转载照片",
+        "observation": "当前T1转角白色独立塔身可辨认；分辨率不足以独立核实窗格及尺寸，几何细节仍待实拍复核。",
+        "viewHeightEvidence": "飞机相机斜视照片，高度未公开。",
+        "cameraHeightAGLM": null
+      }
+    ],
+    "historicalPhotoReferences": [
+      {
+        "descriptionUrl": "https://www.sohu.com/a/414786688_774497",
+        "photoUrl": "https://p5.itc.cn/q_70/images03/20200825/b72fd56c9b0a43f8bb5116b072c89809.jpeg",
+        "author": "华东空管局 谭新宇",
+        "observation": "官方2020-08-25文章刊出的真实机坪向塔台相机照片，原始拍摄日期未披露；塔冠和窗格清晰。",
+        "publicationDate": "2020-08-25",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "license": "公开可见摄影作品事实形态核查，不转载照片"
+      }
+    ],
+    "recentPhotoVerified": false,
+    "photoReviewDate": "2027-01-01",
+    "geolocationEvidence": {
+      "method": "2024-11-08 10-9公开机场示意图经纬刻度人工读取 Control Tower 指向位置，和2026斜摄中T1西翼塔台相对位置相符。",
+      "estimatedHorizontalUncertaintyM": 40,
+      "source": "https://portalpasha.ru/charts/filecharts/China/ZSSS.pdf#page=42",
+      "parentFootprintOsmId": 93184730,
+      "independentSurveyedFootprint": false
+    },
+    "modelingNotes": "独立附属构筑物，基底位于T1建筑面内、塔体局部被航站楼遮挡，未删除真实航站楼资产。位置、塔头宽度、屋面细设备均为近似，当前摄影分辨率有限，待获得近照和测量再升级。未模拟空管室实际内部设备。",
+    "nightLighting": {
+      "signature": "地标照片显示夜间控制室玻璃微弱光线；室内模拟微光；未测现有光强。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/hongqiao-air-traffic-control-tower.glb",
+    "regionPath": "asia/china/shanghai/shanghai/hongqiao-airport/landmarks/hongqiao-air-traffic-control-tower.glb",
+    "sha256": "e7b108fc15fe04cb4f22ab5b2b816e354aaa07a84312e3840321fffd85c62c86",
+    "bytes": 156784,
+    "vertices": 3844,
+    "triangles": 1916,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_shanghai_hongqiao_atc.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T02:42:53Z"
+  }
+}

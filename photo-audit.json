@@ -4,24 +4,24 @@
   "scope": "Source references recorded by each building modeling team across the detailed blocks in metro.json.",
   "method": "Collect the actual architectural dossier references and observations without copying source photographs or inferring flight heights.",
   "summary": {
-    "districts": 8,
-    "registeredLandmarks": 24,
-    "recentPhotoVerifiedLandmarks": 0,
-    "currentDatedPhotoReferenceRecords": 0,
-    "buildingLandmarks": 24,
-    "registeredModelsWithPhotoReferences": 21,
-    "photoReferenceRecords": 64,
-    "distinctPhotoReferenceUrls": 58
+    "districts": 9,
+    "registeredLandmarks": 28,
+    "recentPhotoVerifiedLandmarks": 3,
+    "currentDatedPhotoReferenceRecords": 10,
+    "buildingLandmarks": 27,
+    "registeredModelsWithPhotoReferences": 25,
+    "photoReferenceRecords": 82,
+    "distinctPhotoReferenceUrls": 73
   },
   "cameraAltitudeEvidence": {
     "method": "Unique source photographs with an explicitly recorded numeric above-ground height at or below 100m. Includes approximate or bounded observations where the source dossier says so; these are not necessarily drone photographs or calibrated measurements.",
     "atOrBelow100m": []
   },
   "metropolitanContext": {
-    "candidateFootprints": 35954,
-    "validCompiledBuildingFootprints": 35953,
-    "detailedBuildingFootprints": 1964,
-    "buildingLandmarkCoveragePercent": 0.06675381748393737,
+    "candidateFootprints": 43422,
+    "validCompiledBuildingFootprints": 43403,
+    "detailedBuildingFootprints": 1985,
+    "buildingLandmarkCoveragePercent": 0.06220768149667074,
     "basis": "All compiled buildings in the continuous city extent, distinct from the coverage requirement for each detailed block."
   },
   "altitudePolicy": "Prefer elevated real cameras and documented drone height at or below 100 m AGL. GPS altitude above sea level is not flight height. Unverified heights remain unknown.",
@@ -1335,6 +1335,381 @@
             "西楼上人屋面有方形采光顶、台阶和突出的楼梯间。两楼临江一端有架在支撑桁架上的高位水箱，东楼屋面有成排平行梁。"
           ],
           "modelAssumptions": []
+        }
+      ]
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/hongqiao-airport",
+      "name": "上海虹桥国际机场与虹桥交通枢纽",
+      "buildingFootprints": 21,
+      "buildingLandmarks": 3,
+      "otherLandmarks": 1,
+      "coveragePercent": 14.285714285714286,
+      "landmarks": [
+        {
+          "id": "hongqiao-t1-terminal",
+          "name": "上海虹桥国际机场1号航站楼",
+          "nameEn": "Shanghai Hongqiao International Airport Terminal 1",
+          "heightM": 16.64,
+          "category": "airport-terminal",
+          "tallBuildingRank": null,
+          "sourceFootprintIds": [
+            "93184730"
+          ],
+          "dossierFile": "hongqiao-airport/building/hongqiao-t1-terminal.json",
+          "modelFile": "hongqiao-airport/landmarks/hongqiao-t1-terminal.glb",
+          "photoReferences": [
+            {
+              "title": "Shanghai Hongqiao International Airport Terminal 1 building May 2026.jpg",
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Hongqiao_International_Airport_Terminal_1_building_May_2026.jpg",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Shanghai_Hongqiao_International_Airport_Terminal_1_building_May_2026.jpg/960px-Shanghai_Hongqiao_International_Airport_Terminal_1_building_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:4300streetcar\" title=\"User:4300streetcar\">4300streetcar</a>",
+              "license": "CC BY 4.0",
+              "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+              "captureDate": "2026-05-06",
+              "dateEvidence": "Wikimedia Commons文件页原始照片时间2026-05-06 12:08:07，Api DateTimeOriginal与文件标题2026年5月一致。",
+              "sourceType": "camera-photo",
+              "viewType": "elevated",
+              "observation": "近距离晴天陆侧实景，长条英文机场名、水平银灰遮阳板逐层排列、深蓝玻璃上部窗带，入口下方连续罩棚与白色斜撑。",
+              "viewHeightEvidence": "从陆侧交通高架或其旁侧视角拍摄，护栏位于前景；离地高度未公布。",
+              "imageSha256": "6ee23c18453d037fc5c9f20a4d80d98f177e0872d1f48cd179fb5afc751e37f5"
+            },
+            {
+              "title": "ZSSS Airport Overview, Qian",
+              "descriptionUrl": "https://www.jetphotos.com/photo/12211805",
+              "imageUrl": "https://cdn.jetphotos.com/full/6/1565462_1787671067.jpg",
+              "artistHtml": "Qian, JetPhotos",
+              "license": "摄影版权保留；仅公开外部事实参照，不再分发。",
+              "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+              "captureDate": "2026-07-24",
+              "dateEvidence": "JetPhotos作者实拍条目明确标出 Photo Date 2026-07-24，机场身份为Shanghai-Hongqiao - ZSSS；照片页面有相机资料及作者署名。",
+              "sourceType": "camera-photo",
+              "viewType": "oblique-aerial",
+              "viewHeightEvidence": "高位斜摄可见机场两条跑道及周边建筑，未公布相机AGL或飞行参数，不能认定为100m以下低空航拍。",
+              "observation": "同帧东航站区可看到T1的L形主楼、较低的延长指廊及西侧机坪停靠位置；主体屋面颜色为浅银灰，航空侧外墙有连续窗带。照片分辨率不足以测定屋面机械设备的确切尺寸和排列。",
+              "imageSha256": "0ecff1fa39d7e1d6bc221896c7030b3a2fbf79c0609c575b6c7819978235db6c"
+            }
+          ],
+          "historicalPhotoReferences": [
+            {
+              "title": "201901 SHA T1 Concourse B and Drop-off Lanes at Concourse A.jpg",
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:201901_SHA_T1_Concourse_B_and_Drop-off_Lanes_at_Concourse_A.jpg",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/201901_SHA_T1_Concourse_B_and_Drop-off_Lanes_at_Concourse_A.jpg/960px-201901_SHA_T1_Concourse_B_and_Drop-off_Lanes_at_Concourse_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:MNXANL\" title=\"User:MNXANL\">MNXANL</a>",
+              "license": "CC BY-SA 4.0",
+              "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+              "captureDate": "2019-01-11",
+              "dateEvidence": "Wikimedia Commons照片时间2019-01-11 14:15:28。",
+              "sourceType": "camera-photo",
+              "viewType": "ground",
+              "observation": "历史照片显示陆侧A/B楼出发层落客道路、连体挑檐、天窗及三角斜撑，可辅助结构形态核查。",
+              "viewHeightEvidence": "地面/出发层步行视角，AGL未测。",
+              "imageSha256": "f5028eaa55a50fdea1eb1605a735225009c96d1d6332b89b296a00c40eddb5b8"
+            }
+          ],
+          "unresolvedPhotoReferences": [],
+          "qualityStatus": "verified-recent",
+          "referenceSources": [
+            "https://www.openstreetmap.org/way/93184730",
+            "https://www.shairport.com/xwg/info_itemid_18948.html",
+            "https://www.shanghaiairport.com/xwg/info_itemid_18913.html",
+            "https://www.shanghaiairport.com/mtjj/info_itemid_20247.html",
+            "https://www.archiposition.com/items/20201215095431",
+            "https://archcy.com/classic_case/anlishangxi/gn_jz/bf1a46fd2666c27b"
+          ],
+          "keyFeaturesVerified": [
+            "2026-05-06近距离陆侧实拍可见虹桥机场中英文字标、蓝灰玻璃、银白水平遮阳鳍片以及连续挑檐下的斜向支撑，模型绘制独立窗梃、遮阳板和入口V形撑。",
+            "2026-07-24斜摄整场实拍可辨识T1两翼分布、总体浅银金属屋盖及西侧停机坪；真实OSM L形源面完整保留。",
+            "机场集团2018年竣工报道确认两层出发/到达、改造保留13个近机位；2017年报道说明A区部分单头桥改为双头桥及改造共13座登机桥。",
+            "机场集团与原设计团队说明既有屋面局部抬高、斜坡大厅、顶部天窗和通风塔，模型表达错层屋盖、多个独立金属屋面分区与采光/通风罩。"
+          ],
+          "modelAssumptions": [
+            "OSM way/93184730 的源标签为 estimation，代表地理源图近似轮廓，不等同竣工测量。航站楼外部实长和分区高差依当前源面、DSM采样和公开设计说明估计，模型最高点不冒充经过工程测量的屋顶标高。",
+            "机坪侧登机桥依据13条距离实际源建筑最近的OSM停车位引导线定位，真实旋转头、伸缩节、支柱及桥端位置采用近似几何；多头桥配置没有逐一确认，不能作为现行机场登机桥数量或泊位导航数据。",
+            "仅在主楼陆侧表达当前实拍遮阳鳍片、玻璃入口、斜撑挑檐和英文立体字；中文书法字标、精确室内布置、天窗位置和部件表面磨损缺少近景测绘。",
+            "建筑内嵌的机场空管塔台由独立设施模型承载；本档只覆盖连续航站楼及附属指廊/桥。"
+          ]
+        },
+        {
+          "id": "hongqiao-t2-terminal",
+          "name": "上海虹桥国际机场2号航站楼",
+          "nameEn": "Shanghai Hongqiao International Airport Terminal 2",
+          "heightM": 26.2,
+          "category": "airport-terminal",
+          "tallBuildingRank": null,
+          "sourceFootprintIds": [
+            "21913345"
+          ],
+          "dossierFile": "hongqiao-airport/building/hongqiao-t2-terminal.json",
+          "modelFile": "hongqiao-airport/landmarks/hongqiao-t2-terminal.glb",
+          "photoReferences": [
+            {
+              "title": "B-2486 at Hongqiao Airport T2.jpg",
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:B-2486_at_Hongqiao_Airport_T2.jpg",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/B-2486_at_Hongqiao_Airport_T2.jpg/960px-B-2486_at_Hongqiao_Airport_T2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:TNLHK\" title=\"User:TNLHK\">TNLHK</a>",
+              "license": "CC BY-SA 4.0",
+              "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+              "captureDate": "2026-01-04",
+              "dateEvidence": "Wikimedia Commons文件页DateTimeOriginal明确标注4 January 2026 (according to Exif data)。",
+              "sourceType": "camera-photo",
+              "viewType": "ground",
+              "observation": "机坪实拍，国航747后方T2主楼顶部SHANGHAI红字、长段深蓝灰玻璃、白色水平装饰/层间带和登机桥。",
+              "viewHeightEvidence": "机坪/飞机窗附近的地面高度视角，AGL未测。",
+              "imageSha256": "802e0838b66a8cc1cce585db642ff7556ec71fc58064875e0d663efc27fb5ae7"
+            },
+            {
+              "title": "ZSSS Airport Overview, Qian",
+              "descriptionUrl": "https://www.jetphotos.com/photo/12211805",
+              "imageUrl": "https://cdn.jetphotos.com/full/6/1565462_1787671067.jpg",
+              "artistHtml": "Qian, JetPhotos",
+              "license": "摄影版权保留；仅公开外部事实参照，不再分发。",
+              "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+              "captureDate": "2026-07-24",
+              "dateEvidence": "JetPhotos作者实拍条目明确标出 Photo Date 2026-07-24，机场身份为Shanghai-Hongqiao - ZSSS；照片页面有相机资料及作者署名。",
+              "sourceType": "camera-photo",
+              "viewType": "oblique-aerial",
+              "viewHeightEvidence": "高位斜摄可见机场两条跑道及周边建筑，未公布相机AGL或飞行参数，不能认定为100m以下低空航拍。",
+              "observation": "西航站区T2从宽阔主楼向南北展开狭长的两大指廊，分别折向东并在外端延伸，机坪侧连续浅色屋面和玻璃围护清楚可辨；西侧与独立铁路站房相接，轮廓比例对应OSM且确认两者独立。",
+              "imageSha256": "0ecff1fa39d7e1d6bc221896c7030b3a2fbf79c0609c575b6c7819978235db6c"
+            },
+            {
+              "title": "China Southern Airlines Boeing 777-300ER parked at Terminal 2 of Shanghai Hongqiao International Airport.jpg",
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:China_Southern_Airlines_Boeing_777-300ER_parked_at_Terminal_2_of_Shanghai_Hongqiao_International_Airport.jpg",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/China_Southern_Airlines_Boeing_777-300ER_parked_at_Terminal_2_of_Shanghai_Hongqiao_International_Airport.jpg/960px-China_Southern_Airlines_Boeing_777-300ER_parked_at_Terminal_2_of_Shanghai_Hongqiao_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "artistHtml": "<a href=\"https://zh.wikipedia.org/wiki/User:SQYDSG\" class=\"extiw\" title=\"zh:User:SQYDSG\">SQYDSG</a>",
+              "license": "CC BY-SA 4.0",
+              "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+              "captureDate": "2026-03-02",
+              "dateEvidence": "Wikimedia Commons文件页记录照片日期2026-03-02。",
+              "sourceType": "camera-photo",
+              "viewType": "elevated",
+              "observation": "T2停放飞机右侧可见银灰色伸缩登机桥端、罩体、保障设备和机坪局部；独立作为桥端形态辅助证据。",
+              "viewHeightEvidence": "透过航站楼或机坪附近窗拍摄，桥端近距离视角，AGL未公布。",
+              "imageSha256": "b99e6c81974dfada678eff71f1587a0bb25efa352e86334ece257fbe1d7f108e"
+            },
+            {
+              "title": "Outside of SHA T2-20260627.jpg",
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Outside_of_SHA_T2-20260627.jpg",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Outside_of_SHA_T2-20260627.jpg/960px-Outside_of_SHA_T2-20260627.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Shwangtianyuan\" title=\"User:Shwangtianyuan\">Shwangtianyuan</a>",
+              "license": "CC BY-SA 4.0",
+              "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+              "captureDate": "2026-06-27",
+              "dateEvidence": "Wikimedia Commons文件页原始照片日期为2026-06-27 22:59:51。",
+              "sourceType": "camera-photo",
+              "viewType": "aircraft",
+              "observation": "夜间飞机窗外的T2远处连续运营灯光和机坪高杆灯，红、蓝标识局部可见；视角过远，不能确认每一台LED尺寸或位置。",
+              "viewHeightEvidence": "已落地的飞机窗视角，实际相机离地高度未公布。",
+              "imageSha256": "310051fd4cc8135ed941b8f8500fb135ec75ebeb449ca3984c4a8098d84a1906"
+            }
+          ],
+          "historicalPhotoReferences": [
+            {
+              "title": "Shanghai HongQiao Airport T2 Terminal.jpg",
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_HongQiao_Airport_T2_Terminal.jpg",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Shanghai_HongQiao_Airport_T2_Terminal.jpg/960px-Shanghai_HongQiao_Airport_T2_Terminal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "artistHtml": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:X.CY.X&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:X.CY.X (page does not exist)\">X.CY.X</a>",
+              "license": "CC BY-SA 3.0",
+              "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+              "captureDate": "2013-02-03",
+              "dateEvidence": "Wikimedia Commons文件页时间2013-02-03 14:41:38。",
+              "sourceType": "camera-photo",
+              "viewType": "elevated",
+              "observation": "历史实拍清楚显示指廊顶部金属檐带、连续玻璃幕墙与独立屋顶风口，及桥身的固定玻璃段、伸缩段。",
+              "viewHeightEvidence": "航站楼窗口/出发楼层视角，AGL未测。",
+              "imageSha256": "b8b8b6ca1c71e1c01e5d4643786f8d931d1c7513f30b70a375ee53af4f0a5212"
+            },
+            {
+              "title": "Shanghai Hongqiao International Airport Terminal 2 20121117.JPG",
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Hongqiao_International_Airport_Terminal_2_20121117.JPG",
+              "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Shanghai_Hongqiao_International_Airport_Terminal_2_20121117.JPG/960px-Shanghai_Hongqiao_International_Airport_Terminal_2_20121117.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Tyg728\" title=\"User:Tyg728\">Tyg728</a>",
+              "license": "CC BY-SA 3.0",
+              "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+              "captureDate": "2012-11-17",
+              "dateEvidence": "Wikimedia Commons文件页原始日期2012-11-17 17:27:46。",
+              "sourceType": "camera-photo",
+              "viewType": "ground",
+              "observation": "历史陆侧实拍显示黑夜中的红色机场屋顶字标与连续出发层入口，作为夜间标识色彩的历史佐证。",
+              "viewHeightEvidence": "陆侧步行/落客区域，AGL未测。",
+              "imageSha256": "be06e30999277652fe4f57fcc6f83471d5b67740cd151c8954df8e786cb4b5ef"
+            }
+          ],
+          "unresolvedPhotoReferences": [],
+          "qualityStatus": "verified-recent",
+          "referenceSources": [
+            "https://www.openstreetmap.org/relation/21913345",
+            "https://www.openstreetmap.org/way/1576050058",
+            "https://www.openstreetmap.org/way/1576050064",
+            "https://www.shanghai.gov.cn/nw9822/20200906/0001-9822_395090.html",
+            "https://www.caac.gov.cn/PHONE/XWZX/MHYW/201003/t20100316_12580.html",
+            "https://www.shairport.com/zhaobiao/info.aspx?itemid=18612",
+            "https://www.gzw.sh.gov.cn/cmsres/26/2610967ad794439c83f75783932e9161/68637cb7f0f9b4fa0f14a822b3a068db.pdf#page=23"
+          ],
+          "keyFeaturesVerified": [
+            "2026-01-04实际机坪照片在飞机后方清楚显示主楼蓝灰玻璃矩形分格、深色上檐、红色SHANGHAI标识、水平白色层间带与登机桥，模型使用真实三维窗梃和构造层间带。",
+            "2026-07-24机场斜摄全景清楚显示T2高主楼与两端折线伸展的南、北指廊、浅银灰屋顶、机坪登机桥及西侧铁路换乘建筑；模型保留源relation的全部连体外缘与真实南侧附属部件。",
+            "2026年上海机场集团招标明确T2的12.15m第三层是陆侧出发厅；官方机场规划资料列示T2约36.3万m²总建筑面积、54个登机桥。模型源平面占地面积约14.34万m²，不能与总建筑面积相混淆。",
+            "2026-03-02实拍近距离照片显示实际银灰色伸缩桥端设备，模型表达独立伸缩段、旋转头、支柱、轮架和地面检修梯。"
+          ],
+          "modelAssumptions": [
+            "源relation/21913345 形状包括连体主楼及所有已映射指廊和西向联络体；两个building:part完整位于其内，按同一实体的屋盖分块表达。独立铁路站房不在模型范围。",
+            "主楼与低层指廊屋面标高、坡度、金属接缝、机械通风罩位置依据真实DSM高差与照片比例近似拟合，未取得工程屋面全量测绘；屋面接缝密度为适应近景实时渲染的近似。",
+            "官方规划列有54个登机桥；本模型仅表达40个由实际OSM近楼停车引导线推定的登机桥位置，每个伸缩/旋转头、支柱及桥端姿态为几何近似，未逐一核对实际多桥头配置和运营编号。不能作为机场运营或航空导航数据。",
+            "主楼的SHANGHAI英文立体字、玻璃分格与灯带为实拍形态表达，中文标志、设备规格、精细室内结构未测绘。"
+          ]
+        },
+        {
+          "id": "hongqiao-railway-station",
+          "name": "上海虹桥站",
+          "nameEn": "Shanghai Hongqiao Railway Station",
+          "heightM": 42.0,
+          "category": "railway_station",
+          "tallBuildingRank": null,
+          "sourceFootprintIds": [
+            70364443
+          ],
+          "dossierFile": "hongqiao-airport/building/hongqiao-railway-station.json",
+          "modelFile": "hongqiao-airport/landmarks/hongqiao-railway-station.glb",
+          "photoReferences": [
+            {
+              "descriptionUrl": "https://www.jetphotos.com/photo/12211805",
+              "photoUrl": "https://cdn.jetphotos.com/full/6/1565462_1787671067.jpg",
+              "sourceType": "camera-photo",
+              "viewType": "aircraft",
+              "captureDate": "2026-07-24",
+              "dateEvidence": "JetPhotos Photo Date Jul 24, 2026; Leica SL2真实相机参数。",
+              "author": "Qian",
+              "license": "公开可见摄影作品事实形态核查，不转载照片",
+              "viewHeightEvidence": "飞机斜视照片，摄影高度未披露、未声明≤100m。",
+              "cameraHeightAGLM": null,
+              "observation": "实拍完整交通枢纽，T2西侧铁路站屋盖、中央银灰采光条及南北两片暗色光伏棚顶清晰可辨；铁路站外部结构与相邻车站独立。"
+            },
+            {
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20260209_Shanghai_Hongqiao_Railway_Station_-_Interior_01.jpg",
+              "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/20260209_Shanghai_Hongqiao_Railway_Station_-_Interior_01.jpg/960px-20260209_Shanghai_Hongqiao_Railway_Station_-_Interior_01.jpg",
+              "sourceType": "camera-photo",
+              "viewType": "interior",
+              "captureDate": "2026-02-09",
+              "dateEvidence": "Commons EXIF data generation 2026-02-09 14:13，作者自拍日期一致。",
+              "author": "Windmemories",
+              "license": "CC BY-SA 4.0",
+              "viewHeightEvidence": "站内高位视角；EXIF 海拔12.55m，室内GPS高度可能存在偏差，未推算实际AGL。",
+              "cameraHeightAGLM": null,
+              "observation": "通高候车大厅中央顶面连续玻璃、横向宽银色钢梁、两侧白色三角桁架和直立支撑柱、两层商业夹层及成排登车口。"
+            },
+            {
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Platform_1_of_Shanghai_Hongqiao_Railway_Station_(20260825104057).jpg",
+              "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Platform_1_of_Shanghai_Hongqiao_Railway_Station_%2820260825104057%29.jpg/960px-Platform_1_of_Shanghai_Hongqiao_Railway_Station_%2820260825104057%29.jpg",
+              "sourceType": "camera-photo",
+              "viewType": "interior",
+              "captureDate": "2026-08-25",
+              "dateEvidence": "Commons 自摄日期2026-08-25 10:40:57。",
+              "author": "N509FZ",
+              "license": "CC BY-SA 4.0",
+              "viewHeightEvidence": "台面行人相机，未获相对于地面高程。",
+              "cameraHeightAGLM": null,
+              "observation": "1站台实拍证明大门厅下方站台、细长低吊顶、机械照明、轨道与高站台齐平车门。"
+            }
+          ],
+          "historicalPhotoReferences": [
+            {
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Hongqiao_Railway_Station_01_2015-09.JPG",
+              "author": "猫猫的日记本",
+              "captureDate": "2015-09-20",
+              "license": "CC BY-SA 4.0",
+              "observation": "西立面夜景通高玻璃幕墙、暖白内部照明与深色金属框。"
+            },
+            {
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Hongqiao_Railway_Station_north_side.JPG",
+              "observation": "北侧水平金属檐线、玻璃入口和高架落客平台、顶部英文红色字样。"
+            },
+            {
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Hongqiao_Railway_Station_west_side.JPG",
+              "observation": "西立面大尺度连续蓝灰玻璃和浅灰石材框、水平玻璃窗条。"
+            },
+            {
+              "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Hongqiao_Railway_Station_20150512_125117.jpg",
+              "observation": "实际站场轨道开敞贯通、中央高层站房和红色地名标识。"
+            }
+          ],
+          "unresolvedPhotoReferences": [],
+          "qualityStatus": "verified-recent",
+          "referenceSources": [
+            "https://www.openstreetmap.org/way/70364443",
+            "https://www.openstreetmap.org/way/558909169",
+            "https://www.openstreetmap.org/way/558909171",
+            "https://m.fx361.com/news/2019/0125/19885446.html",
+            "https://news.sina.cn/sa/2009-11-22/detail-ikftpnny4213613.d.html",
+            "https://www.51wendang.com/doc/47506a0286bb0060f6cdf5f3/2",
+            "https://news.cntv.cn/xwfb/20100628/101624.shtml",
+            "https://m.fx361.com/news/2015/1128/12181832.html",
+            "https://www.jetphotos.com/photo/12211805"
+          ],
+          "keyFeaturesVerified": [
+            "主站房实际OSM way/70364443（完整67406平方米轮廓含附属结构），东侧与市域铁及机场T2结构接口独立。施工报道建筑高度42m，主体412m×162m，近8万吨钢结构。",
+            "2026-07-24真实飞机斜视照片核对东西向站房、中央金属浅灰屋盖、条带采光窗以及南北连续站台光伏雨棚。站房玻璃幕墙及深色水平檐线按历史外观实拍补证。",
+            "2026-02-09实景候车厅可见中央通高团队候车空间、24榀跨向钢梁节奏、两侧钢管柱与钢桁架、天窗分隔及商业夹层。结构工程文献提供+10.10m候车层、+21.85m夹层及62m跨钢桁架参考。",
+            "16个具名站台源面与29条真实轨道way交线，按照站台区实际位置留通道，不以实心盒封闭站场；历史报道30股道/30站台边。站台外部两个原始open roof way558909169/558909171保持真实轮廓且不作独立建筑计数。",
+            "独立原创几何成对光伏面板组件 8779 组，原工程约61000平方米太阳能板、6.68MW。映射屋盖总约10.5万平方米，不将其误称为光伏面积，现场面板分组依实拍比例近似。"
+          ],
+          "modelAssumptions": "来源多边形与经纬坐标实际；屋面分区、幕墙窗格、站台坡度、桁架构件尺寸与光伏间隔根据工程资料及照片比例近似，未用任何照片贴图。仅16个有编号源站台面和29条实际源轨线（部分分段道号重复）建模，不重建缺失轨线。站房与虹桥市域机场联络线站房分别来源，禁止重复切换。"
+        },
+        {
+          "id": "hongqiao-air-traffic-control-tower",
+          "name": "上海虹桥机场空管塔台（待测）",
+          "nameEn": "Hongqiao air traffic control tower (provisional)",
+          "heightM": 46.0,
+          "category": "airport_control_tower",
+          "tallBuildingRank": null,
+          "sourceFootprintIds": [],
+          "dossierFile": "hongqiao-airport/building/hongqiao-air-traffic-control-tower.json",
+          "modelFile": "hongqiao-airport/landmarks/hongqiao-air-traffic-control-tower.glb",
+          "photoReferences": [
+            {
+              "descriptionUrl": "https://www.jetphotos.com/photo/12211805",
+              "photoUrl": "https://cdn.jetphotos.com/full/6/1565462_1787671067.jpg",
+              "sourceType": "camera-photo",
+              "viewType": "aircraft",
+              "captureDate": "2026-07-24",
+              "dateEvidence": "JetPhotos Photo Date Jul 24, 2026; Leica SL2相机记录。",
+              "author": "Qian",
+              "license": "公开可见摄影作品事实形态核查，不转载照片",
+              "observation": "当前T1转角白色独立塔身可辨认；分辨率不足以独立核实窗格及尺寸，几何细节仍待实拍复核。",
+              "viewHeightEvidence": "飞机相机斜视照片，高度未公开。",
+              "cameraHeightAGLM": null
+            }
+          ],
+          "historicalPhotoReferences": [
+            {
+              "descriptionUrl": "https://www.sohu.com/a/414786688_774497",
+              "photoUrl": "https://p5.itc.cn/q_70/images03/20200825/b72fd56c9b0a43f8bb5116b072c89809.jpeg",
+              "author": "华东空管局 谭新宇",
+              "observation": "官方2020-08-25文章刊出的真实机坪向塔台相机照片，原始拍摄日期未披露；塔冠和窗格清晰。",
+              "publicationDate": "2020-08-25",
+              "sourceType": "camera-photo",
+              "viewType": "ground",
+              "license": "公开可见摄影作品事实形态核查，不转载照片"
+            }
+          ],
+          "unresolvedPhotoReferences": [],
+          "qualityStatus": "procedural",
+          "referenceSources": [
+            "https://www.jetphotos.com/photo/12211805",
+            "https://www.sohu.com/a/414786688_774497",
+            "https://portalpasha.ru/charts/filecharts/China/ZSSS.pdf#page=42",
+            "https://www.shairport.com/xwg/info_itemid_19196.html",
+            "https://www.cqlite.com/uploads/42888/files/High-Mast-Light.pdf?rnd=22#page=1",
+            "https://www.openstreetmap.org/way/93184730"
+          ],
+          "keyFeaturesVerified": [
+            "2026-07-24飞机实拍能辨认T1西翼的独立白色塔身和扩张塔冠，与2020年民航图一致。",
+            "原虹桥机场T1改造项目资料明确保留原空管塔台；2024-11-08机场示意图标示Control Tower位于T1转角区域。两座框外OSM不明塔形设施未用作机场塔台。",
+            "华东空管局摄影谭新宇的公开照片展示白色直立窄塔身、外扩倒锥形控制室下部、深蓝色外倾控制室玻璃、浅金属屋沿与杆状设备及栏杆。",
+            "照明工程资料介绍约46m高塔位置。白色塔身与塔头横向估计分别7.5m/17.2m，均来自照片比例，未获得塔身测绘数据。"
+          ],
+          "modelAssumptions": "独立附属构筑物，基底位于T1建筑面内、塔体局部被航站楼遮挡，未删除真实航站楼资产。位置、塔头宽度、屋面细设备均为近似，当前摄影分辨率有限，待获得近照和测量再升级。未模拟空管室实际内部设备。"
         }
       ]
     }

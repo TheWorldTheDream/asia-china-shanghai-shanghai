@@ -1,0 +1,35 @@
+{
+  "source": "Actual shared OSM PBF road topology outside Hongqiao; grade lower envelope propagated from existing airport boundary endpoint heights at 7%.",
+  "corrections": [
+    {
+      "osmWayId": "168706277",
+      "lonLat": [
+        121.34785281,
+        31.221
+      ],
+      "oldAltM": 3.262,
+      "nodeKey": "way/168706277/1630.016/-2605.512",
+      "minimumAltM": 5.079
+    },
+    {
+      "osmWayId": "228175186",
+      "lonLat": [
+        121.3125,
+        31.19947847
+      ],
+      "oldAltM": 3.12,
+      "nodeKey": "way/228175186/-1739.352/-219.359",
+      "minimumAltM": 4.331
+    },
+    {
+      "osmWayId": "228175187",
+      "lonLat": [
+        121.3125,
+        31.19931247
+      ],
+      "oldAltM": 3.115,
+      "nodeKey": "way/228175187/-1739.352/-200.954",
+      "minimumAltM": 6.828
+    }
+  ]
+}

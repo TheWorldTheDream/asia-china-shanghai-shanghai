@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-310100-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/shanghai/shanghai/hongqiao-airport",
+  "adcode": "310100",
+  "name": "上海虹桥国际机场与虹桥交通枢纽 21 栋开源矢量三维化建筑群",
+  "nameEn": "Shanghai Hongqiao International Airport and Transport Hub 21 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    121.3125,
+    31.174,
+    121.349,
+    31.221
+  ],
+  "buildingCounts": {
+    "lod1Total": 21,
+    "lod2WithLandmarkCutouts": 18,
+    "landmarkCutoutsExcluded": 3,
+    "heightInferenceBreakdown": {
+      "osm": 0,
+      "dsm": 0,
+      "typology": 0,
+      "reference": 21
+    },
+    "maxInferredHeightM": 42.0
+  },
+  "sourceLineage": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/shanghai/shanghai-261230.osm.pbf",
+      "sha256": "e5c0866591d107b3bfdf1f715cb6f7e56296a475a469b834c5cd6acc40701b2b",
+      "notes": "Shanghai snapshot 2026-12-30T21:21:26Z. Aerodrome, rail precincts, full footprints, paved surfaces, waterways and transport network."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E120_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original geometry and materials; runway grading estimated from the source DSM. Reference photos are linked, with no image redistribution."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "057e7d086e9bae93bd6d693a1441c977541a318014c227736dee2b0d0312a8ea",
+      "bytes": 63344,
+      "vertices": 1220,
+      "triangles": 690,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "c4bd5ab45ca5cc748a4bd7da183627b2e51503583d8e2dcd4e706f7096650458",
+      "bytes": 32772,
+      "vertices": 628,
+      "triangles": 320,
+      "primitives": 5,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_facade_office_stone",
+        "mat_facade_industrial_metal",
+        "mat_concrete_architectural",
+        "mat_metal_anodized_silver"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2027-01-01T02:40:10Z"
+}

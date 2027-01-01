@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/shanghai/shanghai/hongqiao-airport",
+  "landmarks": [
+    {
+      "id": "hongqiao-t1-terminal",
+      "name": "上海虹桥国际机场1号航站楼",
+      "nameEn": "Shanghai Hongqiao International Airport Terminal 1",
+      "category": "airport-terminal",
+      "file": "landmarks/hongqiao-t1-terminal.glb",
+      "lon": 121.342256486,
+      "lat": 31.196566898,
+      "baseAltM": 1.738,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        "93184730"
+      ],
+      "extentRadiusM": 312.19,
+      "heightM": 16.64,
+      "qualityTier": "photo-reviewed",
+      "focusYawDeg": -110,
+      "focusDistanceM": 620,
+      "focusPitchDeg": 36,
+      "focusAltM": 9,
+      "description": "真实平面、不同标高机坪指廊与城市侧玻璃幕墙；立体登机桥、银色屋面与运营白色灯光。",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_hongqiao_terminals.py",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "stats": {
+        "sha256": "7c750dfddbd7e43edf1472ac1b183c5427bff62685b95fe1932c0be44fb62fd8",
+        "bytes": 3681596,
+        "vertices": 96227,
+        "triangles": 49388,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_led_accent_primary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "hongqiao-t2-terminal",
+      "name": "上海虹桥国际机场2号航站楼",
+      "nameEn": "Shanghai Hongqiao International Airport Terminal 2",
+      "category": "airport-terminal",
+      "file": "landmarks/hongqiao-t2-terminal.glb",
+      "lon": 121.323923296,
+      "lat": 31.19620366,
+      "baseAltM": 2.106,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        "21913345"
+      ],
+      "extentRadiusM": 574.9,
+      "heightM": 26.2,
+      "qualityTier": "photo-reviewed",
+      "focusYawDeg": 120,
+      "focusDistanceM": 1300,
+      "focusPitchDeg": 43,
+      "focusAltM": 14,
+      "description": "真实平面、不同标高机坪指廊与城市侧玻璃幕墙；立体登机桥、银色屋面与运营白色灯光。",
+      "author": "TheWorld Contributors",
+      "generator": "pipeline/build_hongqiao_terminals.py",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+      "stats": {
+        "sha256": "11afe3e7ae7d6c00b12568538fc7d5a6860ca2fb7e4c421f05e41939b8b37068",
+        "bytes": 6688308,
+        "vertices": 174573,
+        "triangles": 90856,
+        "primitives": 9,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_led_accent_primary",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "hongqiao-railway-station",
+      "name": "上海虹桥站",
+      "nameEn": "Shanghai Hongqiao Railway Station",
+      "category": "railway_station",
+      "file": "landmarks/hongqiao-railway-station.glb",
+      "lon": 121.31621965172722,
+      "lat": 31.196023782345627,
+      "baseAltM": 3.017,
+      "heightM": 42.0,
+      "yawDeg": 2.6512411651916277,
+      "scale": 1,
+      "replacesOsmIds": [
+        70364443
+      ],
+      "attachedInfrastructureOsmIds": [
+        558909169,
+        558909171
+      ],
+      "countsTowardBuildingCoverage": true,
+      "qualityTier": "photo-reviewed",
+      "photoVerified": true,
+      "extentRadiusM": 336.9036004625439,
+      "focusAltM": 22,
+      "focusDistanceM": 1080,
+      "focusPitchDeg": 30,
+      "focusYawDeg": 228,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_hongqiao_railway.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 194779,
+        "triangles": 98110,
+        "primitives": 15,
+        "bytes": 7429548
+      },
+      "description": "上海虹桥站真实站房体量、钢桁架与南北来源光伏雨棚；轨线与站台来源几何保持贯通。"
+    },
+    {
+      "id": "hongqiao-air-traffic-control-tower",
+      "name": "上海虹桥机场空管塔台（待测）",
+      "nameEn": "Hongqiao air traffic control tower (provisional)",
+      "category": "airport_control_tower",
+      "file": "landmarks/hongqiao-air-traffic-control-tower.glb",
+      "lon": 121.34156,
+      "lat": 31.19684,
+      "baseAltM": 1.427,
+      "heightM": 46.0,
+      "yawDeg": -2.8,
+      "scale": 1,
+      "replacesOsmIds": [],
+      "cutoutRadiusM": 0,
+      "attachedToOsmId": 93184730,
+      "countsTowardBuildingCoverage": false,
+      "qualityTier": "provisional",
+      "photoVerified": false,
+      "extentRadiusM": 13,
+      "focusAltM": 26,
+      "focusDistanceM": 100,
+      "focusPitchDeg": 13,
+      "focusYawDeg": 280,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_shanghai_hongqiao_atc.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 3844,
+        "triangles": 1916,
+        "primitives": 8,
+        "bytes": 156784
+      },
+      "description": "现有T1实际空管塔台，独立附属设施。位置和塔体尺寸待精确测绘；航空照片及民航历史照片为外观依据。"
+    }
+  ]
+}

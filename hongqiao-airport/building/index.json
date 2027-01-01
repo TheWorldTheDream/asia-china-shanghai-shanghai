@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/shanghai/shanghai/hongqiao-airport",
+  "adcode": "310100",
+  "name": "上海虹桥国际机场与虹桥交通枢纽",
+  "nameEn": "Shanghai Hongqiao International Airport and Transport Hub",
+  "updatedAt": "2027-01-01T02:44:14Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "registeredLandmarksCount": 4,
+    "recentPhotoVerifiedBuildingCount": 3,
+    "qualityCounts": {
+      "verified-recent": 3,
+      "legacy-unverified": 0,
+      "procedural": 1
+    },
+    "photoCaptureCutoff": "2025-01-01",
+    "batchBuildingsCount": 21
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-310100-hongqiao-t1-terminal",
+      "slug": "hongqiao-t1-terminal",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "上海虹桥国际机场1号航站楼",
+      "nameEn": "Shanghai Hongqiao International Airport Terminal 1",
+      "lon": 121.342256486,
+      "lat": 31.196566898,
+      "heightM": 16.64,
+      "triangles": 49388,
+      "bytes": 3681596,
+      "sha256": "7c750dfddbd7e43edf1472ac1b183c5427bff62685b95fe1932c0be44fb62fd8",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hongqiao-t1-terminal.json",
+      "glbFile": "landmarks/hongqiao-t1-terminal.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-310100-hongqiao-t2-terminal",
+      "slug": "hongqiao-t2-terminal",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "上海虹桥国际机场2号航站楼",
+      "nameEn": "Shanghai Hongqiao International Airport Terminal 2",
+      "lon": 121.323923296,
+      "lat": 31.19620366,
+      "heightM": 26.2,
+      "triangles": 90856,
+      "bytes": 6688308,
+      "sha256": "11afe3e7ae7d6c00b12568538fc7d5a6860ca2fb7e4c421f05e41939b8b37068",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hongqiao-t2-terminal.json",
+      "glbFile": "landmarks/hongqiao-t2-terminal.glb",
+      "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)"
+    },
+    {
+      "buildingId": "cn-310100-hongqiao-railway-station",
+      "slug": "hongqiao-railway-station",
+      "tier": "LoD3-Hero",
+      "qualityStatus": "verified-recent",
+      "name": "上海虹桥站",
+      "nameEn": "Shanghai Hongqiao Railway Station",
+      "lon": 121.31621965172722,
+      "lat": 31.196023782345627,
+      "heightM": 42.0,
+      "triangles": 98110,
+      "bytes": 7429548,
+      "sha256": "2ef4589cb850bd104c1c5ab01ee780ba3730587404fa14b1d14edc96cb008d75",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hongqiao-railway-station.json",
+      "glbFile": "landmarks/hongqiao-railway-station.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-310100-hongqiao-air-traffic-control-tower",
+      "slug": "hongqiao-air-traffic-control-tower",
+      "tier": "LoD2-Enhanced",
+      "qualityStatus": "procedural",
+      "name": "上海虹桥机场空管塔台（待测）",
+      "nameEn": "Hongqiao air traffic control tower (provisional)",
+      "lon": 121.34156,
+      "lat": 31.19684,
+      "heightM": 46.0,
+      "triangles": 1916,
+      "bytes": 156784,
+      "sha256": "e7b108fc15fe04cb4f22ab5b2b816e354aaa07a84312e3840321fffd85c62c86",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hongqiao-air-traffic-control-tower.json",
+      "glbFile": "landmarks/hongqiao-air-traffic-control-tower.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-310100-osm-dsm-urban-buildings",
+      "buildingsCount": 21,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

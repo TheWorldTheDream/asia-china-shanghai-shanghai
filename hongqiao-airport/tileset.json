@@ -1,0 +1,280 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        2.117302135,
+        0.544088941,
+        2.117939594,
+        0.544909246,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.854179887,
+      -0.5199776155,
+      0.0,
+      0.0,
+      0.2693430421,
+      -0.442456372,
+      0.8553868625,
+      0.0,
+      -0.4447820211,
+      0.7306542536,
+      0.5179896866,
+      0.0,
+      -2839431.8932,
+      4664403.8928,
+      3284643.4813,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            2.117302135,
+            0.544088941,
+            2.117939594,
+            0.544909246,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.117302135,
+            0.544088941,
+            2.117939594,
+            0.544909246,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.117302135,
+            0.544088941,
+            2.117939594,
+            0.544909246,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.117302135,
+            0.544088941,
+            2.117939594,
+            0.544909246,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "airfield/airfield.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            2.117302135,
+            0.544088941,
+            2.117939594,
+            0.544909246,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                2.117302135,
+                0.544088941,
+                2.117939594,
+                0.544909246,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.117761356,
+                0.544422266,
+                2.117882439,
+                0.544543349,
+                -20.0,
+                48.378
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              1096.648,
+              -103.456,
+              1.738,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/hongqiao-t1-terminal.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.117390435,
+                0.54436498,
+                2.117613411,
+                0.544587956,
+                -20.0,
+                58.306
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -650.632,
+              -143.729,
+              2.106,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/hongqiao-t2-terminal.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.117302135,
+                0.544407994,
+                2.117432803,
+                0.544538663,
+                -20.0,
+                75.017
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              0.9989296,
+              0.04625638,
+              0.0,
+              0.0,
+              -0.04625638,
+              0.9989296,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -1384.843,
+              -163.672,
+              3.017,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/hongqiao-railway-station.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                2.117788798,
+                0.54446663,
+                2.117830685,
+                0.544508518,
+                -20.0,
+                77.42699999999999
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              0.99880614,
+              -0.04884977,
+              0.0,
+              0.0,
+              0.04884977,
+              0.99880614,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              1030.268,
+              -73.176,
+              1.427,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/hongqiao-air-traffic-control-tower.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

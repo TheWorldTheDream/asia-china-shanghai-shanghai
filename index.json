@@ -4,7 +4,7 @@
   "name": "上海市",
   "nameEn": "Shanghai, China",
   "adcode": "310100",
-  "updatedAt": "2027-01-01T02:09:25.749Z",
+  "updatedAt": "2027-01-01T03:01:50.232Z",
   "districts": [
     {
       "id": "asia/china/shanghai/shanghai/changning",
@@ -168,6 +168,97 @@
         "recentPhotoVerifiedBuildingCount": 0,
         "legacyPhotoAuditPendingCount": 3,
         "proceduralLandmarksCount": 0
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/shanghai/shanghai/hongqiao-airport",
+      "name": "上海虹桥国际机场与虹桥交通枢纽",
+      "nameEn": "Shanghai Hongqiao International Airport and Transport Hub",
+      "adcode": "310100",
+      "continent": "asia",
+      "country": "china",
+      "province": "shanghai",
+      "city": "shanghai",
+      "district": "hongqiao-airport",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/shanghai/shanghai/hongqiao-airport",
+      "manifest": "manifest.json",
+      "bounds": [
+        121.3125,
+        31.174,
+        121.349,
+        31.221
+      ],
+      "origin": {
+        "lon": 121.33075,
+        "lat": 31.1975,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 21,
+        "buildingsMidCount": 18,
+        "landmarkCutouts": 3,
+        "landmarksCount": 4,
+        "landmarkBuildingsCount": 3,
+        "unmodeledOver100mCount": 0,
+        "heightSources": {
+          "osm": 0,
+          "dsm": 0,
+          "typology": 0,
+          "reference": 21
+        },
+        "buildingArchetypes": {
+          "commercial_mall": 1,
+          "industrial_depot": 13,
+          "civic_arena_hub": 2,
+          "academic_campus": 2
+        },
+        "maxBuildingHeightM": 42,
+        "elevationRangeM": [
+          0.953,
+          3.1125
+        ],
+        "bytes": {
+          "terrainLow": 482148,
+          "terrainMid": 1636784,
+          "water": 16732,
+          "roads": 2794928,
+          "buildingsLow": 63344,
+          "buildingsMid": 32772,
+          "airfield": 1394160
+        },
+        "triangles": {
+          "terrainLow": 9478,
+          "terrainMid": 39642,
+          "water": 346,
+          "roads": 47278,
+          "buildingsLow": 690,
+          "buildingsMid": 320,
+          "airfield": 31383
+        },
+        "heightEvidence": {
+          "registered-model": 3,
+          "dsm-estimate": 4,
+          "typology-estimate": 14
+        },
+        "recentPhotoVerifiedLandmarksCount": 3,
+        "recentPhotoVerifiedBuildingCount": 3,
+        "legacyPhotoAuditPendingCount": 0,
+        "proceduralLandmarksCount": 1
       },
       "tags": [
         "threejs",

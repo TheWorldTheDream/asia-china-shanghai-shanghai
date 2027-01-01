@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "theworld.reference-scout/v1",
+  "regionId": "asia/china/shanghai/shanghai/hongqiao-airport",
+  "reviewDate": "2027-01-01",
+  "notes": "Photographs visually inspected as a contact sheet. These are context style references and do not independently establish individual LoD3 verification. No image files included.",
+  "photoReferences": [
+    {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Hongqiao_2024_%28cropped%29.jpg",
+      "captureDate": "2024-10-03",
+      "author": "Yuezhi_Huang",
+      "license": "CC-BY-SA-4.0",
+      "dateEvidence": "Page states 3 October 2024.",
+      "viewHeightEvidence": "Elevated aerial view; height unknown. Historical only.",
+      "observation": "Parallel runways, concrete apron fingers, broad elongated terminal and low silver hangar roofs; dense urban housing outside the airport.",
+      "reviewedVisually": true,
+      "usage": "district background style reference",
+      "recent": false
+    },
+    {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:China_Eastern_Airbus_A330-200_B-5952_landing_at_Shanghai_Hongqiao_May_2026.jpg",
+      "captureDate": "2026-05-06",
+      "author": "4300streetcar",
+      "license": "CC-BY-4.0",
+      "dateEvidence": "Commons date 6 May 2026, 14:32:16.",
+      "viewHeightEvidence": "Camera on aircraft at apron level; exact height unknown.",
+      "observation": "Light gray and tan concrete taxi areas, broad grass separation, amber guidance line and grey runway pavement.",
+      "reviewedVisually": true,
+      "usage": "district background style reference",
+      "recent": true
+    },
+    {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:B-2486_at_Hongqiao_Airport_T2.jpg",
+      "captureDate": "2026-01-04",
+      "author": "TNLHK",
+      "license": "CC-BY-SA-4.0",
+      "dateEvidence": "Page specifies 4 January 2026 according to EXIF.",
+      "viewHeightEvidence": "Apron/terminal-side aircraft view; exact height unknown.",
+      "observation": "T2 long grey glazed facade and low silver roof edge behind aircraft, bilingual roof signage.",
+      "reviewedVisually": true,
+      "usage": "district background style reference",
+      "recent": true
+    },
+    {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Minhang-Hongqiao_Bus_Line_2_at_Honhqiao_West_Transport_Hub_in_Shanghai%2C_China_20251122.jpg",
+      "captureDate": "2025-11-22",
+      "author": "4084470 0.smil",
+      "license": "CC-BY-4.0",
+      "dateEvidence": "Commons date 22 November 2025, 15:02:31.",
+      "viewHeightEvidence": "Ground-level curbside photo; exact height unknown.",
+      "observation": "West transport hub broad flat horizontal roof, grey-beige cladding and deep covered bus-platform openings.",
+      "reviewedVisually": true,
+      "usage": "district background style reference",
+      "recent": true
+    }
+  ]
+}

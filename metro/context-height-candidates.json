@@ -1,0 +1,485 @@
+{
+  "schemaVersion": "theworld.context-height-candidates/v1",
+  "thresholdM": 100,
+  "extent": "new western connection strip outside archived central Shanghai",
+  "unverifiedSourceHeightCount": 1,
+  "unverifiedSourceLevelCount": 38,
+  "candidates": [
+    {
+      "osm": "way/1156899170",
+      "centroid": [
+        121.3891691,
+        31.1665043
+      ],
+      "name": "20号楼",
+      "reportedHeight": "120",
+      "reportedLevels": "28",
+      "compilerHeightM": 120.0,
+      "status": "source-height-pending-independent-confirmation",
+      "identifiedSite": "宝石园20号楼（宝石大楼），田林路487号，古美路1595号",
+      "review": "The OSM way gives 120m and 28 storeys. A municipal high-tech enterprise list independently identifies the address as Baoshi Garden Building 20. Commercial listings give 25 or 27 storeys; no independently documented architectural height was found. The reported 120m remains a source-tag candidate requiring verification and individual refinement.",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1156899170",
+        "https://stcsm.sh.gov.cn/cmsres/1b/1bfa5c059a95468d88f64e6b47e1d790/36664caaf6d3584ef48caced4e279920.pdf#page=384",
+        "https://www.lezubangong.com/news/503.html",
+        "https://www.taolouwang.cn/rent/2853/"
+      ]
+    },
+    {
+      "osm": "way/1293387072",
+      "centroid": [
+        121.4039336,
+        31.2517978
+      ],
+      "name": "中海中心A座",
+      "reportedHeight": null,
+      "reportedLevels": "50",
+      "compilerHeightM": 160.0,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548262842",
+      "centroid": [
+        121.4020588,
+        31.2205299
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "37",
+      "compilerHeightM": 118.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548262843",
+      "centroid": [
+        121.4018902,
+        31.2201274
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "37",
+      "compilerHeightM": 118.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548262844",
+      "centroid": [
+        121.4019216,
+        31.219629
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "37",
+      "compilerHeightM": 118.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548693191",
+      "centroid": [
+        121.3919782,
+        31.2183202
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "33",
+      "compilerHeightM": 105.60000000000001,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548693192",
+      "centroid": [
+        121.3918258,
+        31.2188422
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "33",
+      "compilerHeightM": 105.60000000000001,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548693193",
+      "centroid": [
+        121.392779,
+        31.2184875
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "33",
+      "compilerHeightM": 105.60000000000001,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548693194",
+      "centroid": [
+        121.391991,
+        31.2193845
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "33",
+      "compilerHeightM": 105.60000000000001,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548693197",
+      "centroid": [
+        121.3926309,
+        31.2193451
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "33",
+      "compilerHeightM": 105.60000000000001,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548693198",
+      "centroid": [
+        121.3932667,
+        31.2193303
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "33",
+      "compilerHeightM": 105.60000000000001,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548693199",
+      "centroid": [
+        121.3933979,
+        31.2188795
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "33",
+      "compilerHeightM": 105.60000000000001,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/548693201",
+      "centroid": [
+        121.3934836,
+        31.2184025
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "33",
+      "compilerHeightM": 105.60000000000001,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981852",
+      "centroid": [
+        121.3881441,
+        31.2161705
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981853",
+      "centroid": [
+        121.3888124,
+        31.2159963
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981854",
+      "centroid": [
+        121.3883928,
+        31.2168787
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981855",
+      "centroid": [
+        121.388912,
+        31.2173942
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981856",
+      "centroid": [
+        121.388848,
+        31.217991
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981857",
+      "centroid": [
+        121.3890441,
+        31.2187788
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981858",
+      "centroid": [
+        121.3897343,
+        31.2191601
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981860",
+      "centroid": [
+        121.3906104,
+        31.2191392
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981861",
+      "centroid": [
+        121.3906467,
+        31.2184002
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981863",
+      "centroid": [
+        121.3902152,
+        31.2178814
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981864",
+      "centroid": [
+        121.3906608,
+        31.2174172
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981867",
+      "centroid": [
+        121.3903269,
+        31.2164701
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981869",
+      "centroid": [
+        121.389711,
+        31.2158217
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/550981870",
+      "centroid": [
+        121.3904717,
+        31.2157368
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/748621201",
+      "centroid": [
+        121.3983438,
+        31.2104365
+      ],
+      "name": "金虹桥大厦I座",
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/748621202",
+      "centroid": [
+        121.3984664,
+        31.2110719
+      ],
+      "name": "金虹桥大厦II座",
+      "reportedHeight": null,
+      "reportedLevels": "32",
+      "compilerHeightM": 102.4,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868821",
+      "centroid": [
+        121.4039535,
+        31.2577271
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "33",
+      "compilerHeightM": 105.60000000000001,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868843",
+      "centroid": [
+        121.4025575,
+        31.2553625
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "35",
+      "compilerHeightM": 112.0,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868844",
+      "centroid": [
+        121.4027453,
+        31.2554204
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "35",
+      "compilerHeightM": 112.0,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868845",
+      "centroid": [
+        121.4029396,
+        31.2555049
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "35",
+      "compilerHeightM": 112.0,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868846",
+      "centroid": [
+        121.4032995,
+        31.2555725
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "35",
+      "compilerHeightM": 112.0,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868847",
+      "centroid": [
+        121.4037853,
+        31.2555771
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "35",
+      "compilerHeightM": 112.0,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868851",
+      "centroid": [
+        121.4039536,
+        31.2535918
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "35",
+      "compilerHeightM": 112.0,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868853",
+      "centroid": [
+        121.4033942,
+        31.2547599
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "35",
+      "compilerHeightM": 112.0,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868854",
+      "centroid": [
+        121.4028346,
+        31.2551073
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "35",
+      "compilerHeightM": 112.0,
+      "status": "source-levels-estimate-unverified"
+    },
+    {
+      "osm": "way/862868855",
+      "centroid": [
+        121.4031894,
+        31.2540763
+      ],
+      "name": null,
+      "reportedHeight": null,
+      "reportedLevels": "35",
+      "compilerHeightM": 112.0,
+      "status": "source-levels-estimate-unverified"
+    }
+  ]
+}

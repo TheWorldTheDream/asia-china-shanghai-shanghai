@@ -1,0 +1,303 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/shanghai/shanghai/hongqiao-airport",
+  "name": "上海虹桥国际机场与虹桥交通枢纽",
+  "nameEn": "Shanghai Hongqiao International Airport and Transport Hub",
+  "wgs84Origin": {
+    "lon": 121.33075,
+    "lat": 31.1975,
+    "altM": 0.0
+  },
+  "bounds": [
+    121.3125,
+    31.174,
+    121.349,
+    31.221
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json",
+    "roadNetwork": "roads/network.json",
+    "airfield": "airfield/airfield.glb",
+    "airfieldNetwork": "airfield/network.json"
+  },
+  "landmarks": [
+    {
+      "id": "hongqiao-t1-terminal",
+      "name": "上海虹桥国际机场1号航站楼",
+      "nameEn": "Shanghai Hongqiao International Airport Terminal 1",
+      "file": "landmarks/hongqiao-t1-terminal.glb",
+      "wgs84": {
+        "lon": 121.342256486,
+        "lat": 31.196566898,
+        "baseAltM": 1.738
+      },
+      "threejs": {
+        "positionM": [
+          1096.648,
+          1.738,
+          103.456
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1096.648,
+          1.738,
+          103.456
+        ],
+        "worldEnuPositionM": [
+          1096.648,
+          1.738,
+          -103.456
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -10345.57,
+          109664.8,
+          173.8
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hongqiao-t2-terminal",
+      "name": "上海虹桥国际机场2号航站楼",
+      "nameEn": "Shanghai Hongqiao International Airport Terminal 2",
+      "file": "landmarks/hongqiao-t2-terminal.glb",
+      "wgs84": {
+        "lon": 121.323923296,
+        "lat": 31.19620366,
+        "baseAltM": 2.106
+      },
+      "threejs": {
+        "positionM": [
+          -650.632,
+          2.106,
+          143.729
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          650.632,
+          2.106,
+          143.729
+        ],
+        "worldEnuPositionM": [
+          -650.632,
+          2.106,
+          -143.729
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -14372.89,
+          -65063.23,
+          210.6
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hongqiao-railway-station",
+      "name": "上海虹桥站",
+      "nameEn": "Shanghai Hongqiao Railway Station",
+      "file": "landmarks/hongqiao-railway-station.glb",
+      "wgs84": {
+        "lon": 121.31621965172722,
+        "lat": 31.196023782345627,
+        "baseAltM": 3.017
+      },
+      "threejs": {
+        "positionM": [
+          -1384.843,
+          3.017,
+          163.672
+        ],
+        "rotationYDeg": 2.6512411651916277,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1384.843,
+          3.017,
+          163.672
+        ],
+        "worldEnuPositionM": [
+          -1384.843,
+          3.017,
+          -163.672
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -2.651,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -16367.24,
+          -138484.3,
+          301.7
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -2.651,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hongqiao-air-traffic-control-tower",
+      "name": "上海虹桥机场空管塔台（待测）",
+      "nameEn": "Hongqiao air traffic control tower (provisional)",
+      "file": "landmarks/hongqiao-air-traffic-control-tower.glb",
+      "wgs84": {
+        "lon": 121.34156,
+        "lat": 31.19684,
+        "baseAltM": 1.427
+      },
+      "threejs": {
+        "positionM": [
+          1030.268,
+          1.427,
+          73.176
+        ],
+        "rotationYDeg": -2.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1030.268,
+          1.427,
+          73.176
+        ],
+        "worldEnuPositionM": [
+          1030.268,
+          1.427,
+          -73.176
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          2.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -7317.61,
+          103026.8,
+          142.7
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          2.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

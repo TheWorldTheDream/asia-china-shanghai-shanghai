@@ -1,0 +1,421 @@
+{
+  "mesh": {
+    "path": "roads.glb",
+    "sha256": "34c3fd08877eab0659ff4bfc909b21a8ecd49e90178891c67d8a15a0ee978542",
+    "vertices": 69501,
+    "triangles": 47278,
+    "primitives": 2,
+    "textures": 6,
+    "bytes": 2794928,
+    "renderedWays": 1063,
+    "renderedClippedSegments": 1064,
+    "estimatedSupports": 565,
+    "exactNodeJunctionSurfaces": 1037
+  },
+  "stats": {
+    "sourceWays": 1134,
+    "clippedWays": 1135,
+    "renderedWays": 1063,
+    "nodes": 1404,
+    "edges": 1782,
+    "restrictedEdges": 240,
+    "bridges": 246,
+    "tunnels": 69,
+    "maxGradePercent": 7.0,
+    "airportAccess": [
+      {
+        "name": "T1 terminal-front access",
+        "sourceName": "虹桥路",
+        "anchorWayId": 93182227,
+        "anchorEdge": "93182227/38/0",
+        "anchorLengthM": 296.072,
+        "outbound": {
+          "lengthM": 620.3,
+          "boundaryNode": "clip/1028433938/2/0.491313131312",
+          "anchorNode": "osm/3395174082",
+          "wayIds": [
+            1028433935,
+            1238502009,
+            1238502008,
+            1238502008,
+            1238502008,
+            1322475114,
+            1322475113,
+            1028433938
+          ],
+          "tunnelEdges": 0
+        },
+        "inbound": {
+          "lengthM": 773.4,
+          "boundaryNode": "clip/1028433939/5/0.965500246375",
+          "anchorNode": "osm/1080333249",
+          "wayIds": [
+            1028433939,
+            16712389,
+            590426950,
+            590426951,
+            861043487,
+            861043486
+          ],
+          "tunnelEdges": 0
+        }
+      },
+      {
+        "name": "T1 south approach",
+        "sourceName": "迎宾一路",
+        "anchorWayId": 140822895,
+        "anchorEdge": "140822895/63/2",
+        "anchorLengthM": 89.265,
+        "outbound": {
+          "lengthM": 598.0,
+          "boundaryNode": "clip/1028433938/2/0.491313131312",
+          "anchorNode": "osm/1990600696",
+          "wayIds": [
+            861285813,
+            852913187,
+            852913187,
+            1322475113,
+            1028433938
+          ],
+          "tunnelEdges": 0
+        },
+        "inbound": {
+          "lengthM": 690.5,
+          "boundaryNode": "clip/1028433939/5/0.965500246375",
+          "anchorNode": "osm/13243575876",
+          "wayIds": [
+            1028433939,
+            1238502007,
+            670513179,
+            670513179,
+            861285813,
+            140822895
+          ],
+          "tunnelEdges": 0
+        }
+      },
+      {
+        "name": "T2 departure",
+        "sourceName": "2号航站楼出发",
+        "anchorWayId": 183941702,
+        "anchorEdge": "183941702/119/0",
+        "anchorLengthM": 580.546,
+        "outbound": {
+          "lengthM": 1283.6,
+          "boundaryNode": "clip/449206564/12/0.801645429918",
+          "anchorNode": "osm/828672120",
+          "wayIds": [
+            1177563662,
+            1177563662,
+            1177563665,
+            449206564
+          ],
+          "tunnelEdges": 0
+        },
+        "inbound": {
+          "lengthM": 1393.4,
+          "boundaryNode": "clip/1207458818/0/0.375949658510",
+          "anchorNode": "osm/3399660531",
+          "wayIds": [
+            1207458818,
+            1293479674,
+            183941269,
+            183941269,
+            449206563,
+            1177563668,
+            1206873283
+          ],
+          "tunnelEdges": 0
+        }
+      },
+      {
+        "name": "T2 arrival and parking",
+        "sourceName": "到达/停车库",
+        "anchorWayId": 449059613,
+        "anchorEdge": "449059613/285/0",
+        "anchorLengthM": 371.709,
+        "outbound": {
+          "lengthM": 2379.4,
+          "boundaryNode": "clip/419822828/3/0.127760626936",
+          "anchorNode": "osm/4460309382",
+          "wayIds": [
+            861266681,
+            449059612,
+            861266679,
+            449206555,
+            861266680,
+            861266682,
+            449206556,
+            1100640223,
+            1207226494,
+            1207226493,
+            228190803,
+            228190803,
+            1207226492,
+            228176835,
+            449054638,
+            449054630,
+            449054628,
+            419822828,
+            419822828,
+            419822828
+          ],
+          "tunnelEdges": 1
+        },
+        "inbound": {
+          "lengthM": 2511.5,
+          "boundaryNode": "clip/1207458818/0/0.375949658510",
+          "anchorNode": "osm/4460309366",
+          "wayIds": [
+            1207458818,
+            1293479674,
+            183941269,
+            183941269,
+            228190800,
+            228190800,
+            449059611,
+            861266929,
+            861266929,
+            228190796,
+            1290456013,
+            1207226495,
+            1207226495,
+            1255195552,
+            1100640234,
+            1255195551,
+            1100640223,
+            1100640223,
+            1100640223,
+            1207226494,
+            1207226493,
+            71897758
+          ],
+          "tunnelEdges": 5
+        }
+      },
+      {
+        "name": "Hongqiao railway station departure",
+        "sourceName": "虹桥火车站出发",
+        "anchorWayId": 449211390,
+        "anchorEdge": "449211390/310/0",
+        "anchorLengthM": 386.806,
+        "outbound": {
+          "lengthM": 801.8,
+          "boundaryNode": "clip/1207398120/2/0.652792413067",
+          "anchorNode": "osm/832381518",
+          "wayIds": [
+            449211389,
+            449211389,
+            183941280,
+            456606908,
+            456606909,
+            1207398120
+          ],
+          "tunnelEdges": 0
+        },
+        "inbound": {
+          "lengthM": 1167.3,
+          "boundaryNode": "clip/1207458818/0/0.375949658510",
+          "anchorNode": "osm/832381513",
+          "wayIds": [
+            1207458818,
+            1177563661,
+            1177563667,
+            1207458817
+          ],
+          "tunnelEdges": 0
+        }
+      },
+      {
+        "name": "North airport arterial",
+        "sourceName": "虹翟高架路",
+        "anchorWayId": 70684461,
+        "anchorEdge": "70684461/25/1",
+        "anchorLengthM": 1126.542,
+        "outbound": {
+          "lengthM": 231.1,
+          "boundaryNode": "clip/70684461/13/0.299284395198",
+          "anchorNode": "osm/1799517452",
+          "wayIds": [
+            70684461
+          ],
+          "tunnelEdges": 0
+        },
+        "inbound": {
+          "lengthM": 2063.7,
+          "boundaryNode": "clip/1149398420/2/0.019079292840",
+          "anchorNode": "osm/842038019",
+          "wayIds": [
+            1149398420,
+            1293479670,
+            1293479670,
+            523582656,
+            523582656,
+            185031876,
+            185031849,
+            185031849,
+            185031848,
+            1160321786,
+            70684461
+          ],
+          "tunnelEdges": 1
+        }
+      },
+      {
+        "name": "South airport arterial",
+        "sourceName": "虹渝高架路",
+        "anchorWayId": 69549477,
+        "anchorEdge": "69549477/13/1",
+        "anchorLengthM": 812.827,
+        "outbound": {
+          "lengthM": 2197.1,
+          "boundaryNode": "clip/228175187/8/0.525850640747",
+          "anchorNode": "osm/769856721",
+          "wayIds": [
+            228190794,
+            228190802,
+            456606911,
+            456606910,
+            228190819,
+            228190819,
+            1293479635,
+            228190817,
+            449059622,
+            1293479671,
+            1293580573,
+            1293580574,
+            1293580575,
+            1293580576,
+            1293479651,
+            1293479650,
+            449059621,
+            523582652,
+            523582652,
+            523582658,
+            228175187
+          ],
+          "tunnelEdges": 1
+        },
+        "inbound": {
+          "lengthM": 918.6,
+          "boundaryNode": "clip/1206873284/1/0.188462799082",
+          "anchorNode": "osm/4986350557",
+          "wayIds": [
+            1206873284,
+            69549477
+          ],
+          "tunnelEdges": 0
+        }
+      },
+      {
+        "name": "West airport arterial",
+        "sourceName": "建虹高架路",
+        "anchorWayId": 228190794,
+        "anchorEdge": "228190794/176/0",
+        "anchorLengthM": 501.887,
+        "outbound": {
+          "lengthM": 1695.3,
+          "boundaryNode": "clip/228175187/8/0.525850640747",
+          "anchorNode": "osm/2368247254",
+          "wayIds": [
+            228190802,
+            456606911,
+            456606910,
+            228190819,
+            228190819,
+            1293479635,
+            228190817,
+            449059622,
+            1293479671,
+            1293580573,
+            1293580574,
+            1293580575,
+            1293580576,
+            1293479651,
+            1293479650,
+            449059621,
+            523582652,
+            523582652,
+            523582658,
+            228175187
+          ],
+          "tunnelEdges": 1
+        },
+        "inbound": {
+          "lengthM": 1731.4,
+          "boundaryNode": "clip/1206873284/1/0.188462799082",
+          "anchorNode": "osm/769856721",
+          "wayIds": [
+            1206873284,
+            69549477,
+            69549477
+          ],
+          "tunnelEdges": 0
+        }
+      }
+    ],
+    "publicConnectedComponentSizes": [
+      1127,
+      54,
+      8,
+      6,
+      6,
+      5,
+      4,
+      4,
+      4,
+      4,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "visiblePublicComponentSizes": [
+      427,
+      348,
+      288,
+      54,
+      10,
+      8,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "ambientRoads": 90,
+    "boundaryNodes": 134
+  }
+}

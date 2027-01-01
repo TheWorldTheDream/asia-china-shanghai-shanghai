@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-310100-hongqiao-t1-terminal",
+  "slug": "hongqiao-t1-terminal",
+  "tier": "LoD3-Hero",
+  "qualityStatus": "verified-recent",
+  "regionId": "asia/china/shanghai/shanghai/hongqiao-airport",
+  "adcode": "310100",
+  "name": "上海虹桥国际机场1号航站楼",
+  "nameEn": "Shanghai Hongqiao International Airport Terminal 1",
+  "category": "airport-terminal",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 121.342256486,
+    "lat": 31.196566898,
+    "baseAltM": 1.738,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      "93184730"
+    ]
+  },
+  "architecturalAudit": {
+    "architect": "2014–2018年改造：华东建筑设计研究院有限公司",
+    "floors": 2,
+    "structuralSystem": "既有多期钢筋混凝土楼体连成一体，大跨钢屋盖局部抬升，出发大厅立面与悬挑罩棚联合受力。航空侧以玻璃幕墙和登机廊桥为主，陆侧设金属水平遮阳构件及斜撑挑檐。",
+    "keyFeaturesVerified": [
+      "2026-05-06近距离陆侧实拍可见虹桥机场中英文字标、蓝灰玻璃、银白水平遮阳鳍片以及连续挑檐下的斜向支撑，模型绘制独立窗梃、遮阳板和入口V形撑。",
+      "2026-07-24斜摄整场实拍可辨识T1两翼分布、总体浅银金属屋盖及西侧停机坪；真实OSM L形源面完整保留。",
+      "机场集团2018年竣工报道确认两层出发/到达、改造保留13个近机位；2017年报道说明A区部分单头桥改为双头桥及改造共13座登机桥。",
+      "机场集团与原设计团队说明既有屋面局部抬高、斜坡大厅、顶部天窗和通风塔，模型表达错层屋盖、多个独立金属屋面分区与采光/通风罩。"
+    ],
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/93184730",
+      "https://www.shairport.com/xwg/info_itemid_18948.html",
+      "https://www.shanghaiairport.com/xwg/info_itemid_18913.html",
+      "https://www.shanghaiairport.com/mtjj/info_itemid_20247.html",
+      "https://www.archiposition.com/items/20201215095431",
+      "https://archcy.com/classic_case/anlishangxi/gn_jz/bf1a46fd2666c27b"
+    ],
+    "photoReferences": [
+      {
+        "title": "Shanghai Hongqiao International Airport Terminal 1 building May 2026.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Hongqiao_International_Airport_Terminal_1_building_May_2026.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Shanghai_Hongqiao_International_Airport_Terminal_1_building_May_2026.jpg/960px-Shanghai_Hongqiao_International_Airport_Terminal_1_building_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:4300streetcar\" title=\"User:4300streetcar\">4300streetcar</a>",
+        "license": "CC BY 4.0",
+        "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+        "captureDate": "2026-05-06",
+        "dateEvidence": "Wikimedia Commons文件页原始照片时间2026-05-06 12:08:07，Api DateTimeOriginal与文件标题2026年5月一致。",
+        "sourceType": "camera-photo",
+        "viewType": "elevated",
+        "observation": "近距离晴天陆侧实景，长条英文机场名、水平银灰遮阳板逐层排列、深蓝玻璃上部窗带，入口下方连续罩棚与白色斜撑。",
+        "viewHeightEvidence": "从陆侧交通高架或其旁侧视角拍摄，护栏位于前景；离地高度未公布。",
+        "imageSha256": "6ee23c18453d037fc5c9f20a4d80d98f177e0872d1f48cd179fb5afc751e37f5"
+      },
+      {
+        "title": "ZSSS Airport Overview, Qian",
+        "descriptionUrl": "https://www.jetphotos.com/photo/12211805",
+        "imageUrl": "https://cdn.jetphotos.com/full/6/1565462_1787671067.jpg",
+        "artistHtml": "Qian, JetPhotos",
+        "license": "摄影版权保留；仅公开外部事实参照，不再分发。",
+        "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+        "captureDate": "2026-07-24",
+        "dateEvidence": "JetPhotos作者实拍条目明确标出 Photo Date 2026-07-24，机场身份为Shanghai-Hongqiao - ZSSS；照片页面有相机资料及作者署名。",
+        "sourceType": "camera-photo",
+        "viewType": "oblique-aerial",
+        "viewHeightEvidence": "高位斜摄可见机场两条跑道及周边建筑，未公布相机AGL或飞行参数，不能认定为100m以下低空航拍。",
+        "observation": "同帧东航站区可看到T1的L形主楼、较低的延长指廊及西侧机坪停靠位置；主体屋面颜色为浅银灰，航空侧外墙有连续窗带。照片分辨率不足以测定屋面机械设备的确切尺寸和排列。",
+        "imageSha256": "0ecff1fa39d7e1d6bc221896c7030b3a2fbf79c0609c575b6c7819978235db6c"
+      }
+    ],
+    "historicalPhotoReferences": [
+      {
+        "title": "201901 SHA T1 Concourse B and Drop-off Lanes at Concourse A.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:201901_SHA_T1_Concourse_B_and_Drop-off_Lanes_at_Concourse_A.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/201901_SHA_T1_Concourse_B_and_Drop-off_Lanes_at_Concourse_A.jpg/960px-201901_SHA_T1_Concourse_B_and_Drop-off_Lanes_at_Concourse_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:MNXANL\" title=\"User:MNXANL\">MNXANL</a>",
+        "license": "CC BY-SA 4.0",
+        "usage": "公开实拍仅用于独立建筑事实核对和目视比例观察；无照片像素、视频或第三方模型进入资产。",
+        "captureDate": "2019-01-11",
+        "dateEvidence": "Wikimedia Commons照片时间2019-01-11 14:15:28。",
+        "sourceType": "camera-photo",
+        "viewType": "ground",
+        "observation": "历史照片显示陆侧A/B楼出发层落客道路、连体挑檐、天窗及三角斜撑，可辅助结构形态核查。",
+        "viewHeightEvidence": "地面/出发层步行视角，AGL未测。",
+        "imageSha256": "f5028eaa55a50fdea1eb1605a735225009c96d1d6332b89b296a00c40eddb5b8"
+      }
+    ],
+    "modelAssumptions": [
+      "OSM way/93184730 的源标签为 estimation，代表地理源图近似轮廓，不等同竣工测量。航站楼外部实长和分区高差依当前源面、DSM采样和公开设计说明估计，模型最高点不冒充经过工程测量的屋顶标高。",
+      "机坪侧登机桥依据13条距离实际源建筑最近的OSM停车位引导线定位，真实旋转头、伸缩节、支柱及桥端位置采用近似几何；多头桥配置没有逐一确认，不能作为现行机场登机桥数量或泊位导航数据。",
+      "仅在主楼陆侧表达当前实拍遮阳鳍片、玻璃入口、斜撑挑檐和英文立体字；中文书法字标、精确室内布置、天窗位置和部件表面磨损缺少近景测绘。",
+      "建筑内嵌的机场空管塔台由独立设施模型承载；本档只覆盖连续航站楼及附属指廊/桥。"
+    ],
+    "nightLighting": {
+      "signature": "运营白色檐下灯带、入口标识及暖色候机区窗光；节目变色由标准引擎模式提供。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "officialName": "上海虹桥国际机场1号航站楼",
+    "officialNameEn": "Shanghai Hongqiao International Airport Terminal 1",
+    "architecturalHeightM": 16.64,
+    "heightSource": "Estimated model maximum above local EGM2008 ground, based on source OSM plan, coarse DSM relative height samples and observed roof profile; not a surveyed roof elevation.",
+    "modelMaximumY": 16.64,
+    "photoReviewDate": "2027-01-01",
+    "recentPhotoVerified": true,
+    "coordinateAudit": {
+      "sourceOsmIds": [
+        "93184730"
+      ],
+      "sourceType": "OpenStreetMap ODbL 1.0; independently inspected original PBF area geometry",
+      "sourceFootprintAreaM2": 54355.41,
+      "sourceInternalParts": [],
+      "parkingPositionSourceOsmIds": [
+        "327473855",
+        "327473835",
+        "327473830",
+        "327473838",
+        "327473841",
+        "327473833",
+        "327473842",
+        "327473850",
+        "327473848",
+        "326911426",
+        "327473845",
+        "326911443",
+        "923867942"
+      ],
+      "roofZoneAreasM2": {
+        "North hall sloping roof": 22111.62,
+        "North landside hall": 5248.58,
+        "South terminal hall": 14969.2,
+        "Secondary south pier": 4372.64,
+        "Narrow southern pier tip": 1208.39,
+        "Northern covered connection": 5064.52,
+        "Eastern diagonal connection": 1380.47
+      },
+      "pivotWGS84": [
+        121.342256486,
+        31.196566898
+      ],
+      "baseAltM": 1.738,
+      "verticalDatum": "EGM2008",
+      "yawDeg": 0,
+      "dsmRelativeHeightSampleM": {
+        "p50": 8.06,
+        "p90": 12.58,
+        "p98": 14.08,
+        "max": 15.69
+      },
+      "method": "Geographic source area converted to local ENU Y-up meters, full mapped outline maintained, internal 2.7deg working rotation undone into vertex coordinates; actual low terrain sampled at source centroid and foundation extends -2.7m.",
+      "sourceHashes": {
+        "osmScanGeoJSON": "4b30182f7c1b4e2ed24978e8fa44184d046fa7b1ef971bcbd921462c598b3549",
+        "groundJSON": "c169dca8a06770ea3b9c77efc30f9c1bdd50ca41b3ff267d56e099f49fda458f",
+        "dsmJSON": "cc6010de1d90355363273d2556f80d730069bcb1436e9b7b279082344b7c5cbd"
+      }
+    },
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_primary",
+      "mat_metal_anodized_silver"
+    ],
+    "photoReviewedSha256": "7c750dfddbd7e43edf1472ac1b183c5427bff62685b95fe1932c0be44fb62fd8"
+  },
+  "modelArtifact": {
+    "file": "landmarks/hongqiao-t1-terminal.glb",
+    "regionPath": "asia/china/shanghai/shanghai/hongqiao-airport/landmarks/hongqiao-t1-terminal.glb",
+    "sha256": "7c750dfddbd7e43edf1472ac1b183c5427bff62685b95fe1932c0be44fb62fd8",
+    "bytes": 3681596,
+    "vertices": 96227,
+    "triangles": 49388,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_hongqiao_terminals.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2027-01-01T00:00:00Z"
+  }
+}
