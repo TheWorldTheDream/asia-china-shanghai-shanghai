@@ -4,16 +4,25 @@
   "adcode": "310107",
   "name": "上海市普陀区（苏州河 · 莫干山路 · 梦清园）",
   "nameEn": "Putuo, Shanghai (Suzhou Creek · M50 Arts District · Mengqing Garden)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 235
   },
   "landmarks": [
     {
       "buildingId": "cn-310107-1000-trees",
       "slug": "1000-trees",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "天安千树一期",
       "nameEn": "Tian An 1000 Trees Phase I",
       "lon": 121.44089,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-310107-m50-creative-park",
       "slug": "m50-creative-park",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "M50 创意园入口厂房组",
       "nameEn": "M50 Creative Park Historic Entry Buildings",
       "lon": 121.4444,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-310107-yichang-fire-station",
       "slug": "yichang-fire-station",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "宜昌路救火会大楼旧址",
       "nameEn": "Former Yichang Road Fire Station",
       "lon": 121.4327975,

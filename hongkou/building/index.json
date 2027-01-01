@@ -4,16 +4,25 @@
   "adcode": "310109",
   "name": "上海市虹口区（北外滩 · 苏州河口）",
   "nameEn": "Hongkou, Shanghai (North Bund · Suzhou Creek)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 280
   },
   "landmarks": [
     {
       "buildingId": "cn-310109-broadway-mansions",
       "slug": "broadway-mansions",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "上海大厦",
       "nameEn": "Broadway Mansions",
       "lon": 121.4854927,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-310109-shanghai-general-post-office",
       "slug": "shanghai-general-post-office",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "上海邮政总局大楼",
       "nameEn": "Shanghai General Post Office Building",
       "lon": 121.4805682,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-310109-white-magnolia-plaza",
       "slug": "white-magnolia-plaza",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "白玉兰广场·金光中心主塔",
       "nameEn": "White Magnolia Plaza / Sinar Mas Center",
       "lon": 121.4936224,

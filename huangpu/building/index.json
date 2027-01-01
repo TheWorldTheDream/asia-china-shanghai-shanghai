@@ -4,16 +4,25 @@
   "adcode": "310101",
   "name": "上海市黄浦区（外滩 · 苏州河口）",
   "nameEn": "Huangpu, Shanghai (The Bund and Suzhou Creek)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 228
   },
   "landmarks": [
     {
       "buildingId": "cn-310101-peace-hotel-north",
       "slug": "peace-hotel-north",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "和平饭店北楼",
       "nameEn": "Peace Hotel (Sassoon House)",
       "lon": 121.4844947,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-310101-customs-house",
       "slug": "customs-house",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "江海关大楼",
       "nameEn": "Shanghai Custom House",
       "lon": 121.4854354,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-310101-hsbc-building",
       "slug": "hsbc-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "汇丰银行大楼旧址",
       "nameEn": "Former HSBC Building",
       "lon": 121.4853538,

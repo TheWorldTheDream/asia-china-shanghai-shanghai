@@ -4,16 +4,25 @@
   "adcode": "310110",
   "name": "上海市杨浦区（杨树浦 · 百年工业滨江）",
   "nameEn": "Yangpu District, Shanghai (Yangshupu Industrial Riverfront)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 215
   },
   "landmarks": [
     {
       "buildingId": "cn-310110-yangshupu-waterworks",
       "slug": "yangshupu-waterworks",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "杨树浦水厂 · 历史沿街建筑群",
       "nameEn": "Yangshupu Waterworks – historic streetfront",
       "lon": 121.52298,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-310110-ren-ren-exhibition-hall",
       "slug": "ren-ren-exhibition-hall",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "人人馆 · 杨浦滨江人民城市建设展示馆",
       "nameEn": "Ren Ren Exhibition Hall",
       "lon": 121.5331455,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-310110-worldskills-museum",
       "slug": "worldskills-museum",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "世界技能博物馆（永安栈房）",
       "nameEn": "WorldSkills Museum (Wing On Warehouses)",
       "lon": 121.5373098,

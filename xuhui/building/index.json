@@ -4,16 +4,25 @@
   "adcode": "310104",
   "name": "上海市徐汇区（徐汇滨江 · 西岸美术馆大道）",
   "nameEn": "Xuhui District, Shanghai (West Bund Art Corridor)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 287
   },
   "landmarks": [
     {
       "buildingId": "cn-310104-long-museum-west-bund",
       "slug": "long-museum-west-bund",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "龙美术馆（西岸馆）",
       "nameEn": "Long Museum West Bund",
       "lon": 121.460216,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-310104-west-bund-museum",
       "slug": "west-bund-museum",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "西岸美术馆",
       "nameEn": "West Bund Museum",
       "lon": 121.4593046,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-310104-tank-shanghai",
       "slug": "tank-shanghai",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "上海油罐艺术中心",
       "nameEn": "TANK Shanghai",
       "lon": 121.45935,

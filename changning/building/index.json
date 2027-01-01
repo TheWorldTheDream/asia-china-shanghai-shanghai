@@ -4,16 +4,25 @@
   "adcode": "310105",
   "name": "上海市长宁区（中山公园 · 苏州河）",
   "nameEn": "Zhongshan Park and Suzhou Creek, Changning, Shanghai",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 270
   },
   "landmarks": [
     {
       "buildingId": "cn-310105-cloud-nine",
       "slug": "cloud-nine",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "中山公园龙之梦",
       "nameEn": "Cloud Nine, Shanghai",
       "lon": 121.4119715,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-310105-st-marys-hall",
       "slug": "st-marys-hall",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "圣玛利亚女中旧址钟楼与礼堂",
       "nameEn": "St. Mary's Hall, Shanghai",
       "lon": 121.4099741,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-310105-siyan-hall",
       "slug": "siyan-hall",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "思颜堂",
       "nameEn": "Yen Hall",
       "lon": 121.4125979,

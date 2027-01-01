@@ -145,7 +145,11 @@
       "roads": 788,
       "buildingsLow": 4776,
       "buildingsMid": 16107
-    }
+    },
+    "recentPhotoVerifiedLandmarksCount": 0,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "legacyPhotoAuditPendingCount": 3,
+    "proceduralLandmarksCount": 0
   },
   "license": "ODbL-1.0 + CC-BY-4.0 (assets) / MIT (pipeline & SDK)",
   "attribution": [

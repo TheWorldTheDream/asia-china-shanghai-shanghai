@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-310101-peace-hotel-north",
   "slug": "peace-hotel-north",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/shanghai/shanghai/huangpu",
   "adcode": "310101",
   "name": "和平饭店北楼",
@@ -63,7 +64,10 @@
       "https://commons.wikimedia.org/wiki/File:Peace_Hotel_and_Bank_of_China_Building_Shanghai_at_night_20260417.jpg",
       "https://commons.wikimedia.org/wiki/File:2010_Shanghai_Bund%2C_Viewed_from_Oriental_Pearl_Tower_08.jpg"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "modelingNotes": "77m高度按官方推荐路线说明。屋面下部标高、窗洞尺度、孔雀绿雨篷及细部按照片比例近似。南京东路与临江端造型不完全相同，长侧内院保留，室内与历史精雕不复原。",
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "source": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_-_Sassoon_House_20251127.jpg",
         "author": "Supanut Arunoprayote",
@@ -82,8 +86,7 @@
         "license": "CC0-1.0",
         "observation": "和平饭店尖顶位于临江端，长侧屋面部分为红瓦及庭院；中山东一路与滨水人行平台连续，海关与银行屋顶相邻。"
       }
-    ],
-    "modelingNotes": "77m高度按官方推荐路线说明。屋面下部标高、窗洞尺度、孔雀绿雨篷及细部按照片比例近似。南京东路与临江端造型不完全相同，长侧内院保留，室内与历史精雕不复原。"
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/peace-hotel-north.glb",
@@ -115,6 +118,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:35:04Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

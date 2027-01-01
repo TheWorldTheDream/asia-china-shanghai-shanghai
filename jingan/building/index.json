@@ -4,16 +4,25 @@
   "adcode": "310106",
   "name": "上海市静安区（静安寺 · 南京西路）",
   "nameEn": "Jing'an District, Shanghai (Jing'an Temple · West Nanjing Road)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 207
   },
   "landmarks": [
     {
       "buildingId": "cn-310106-jingan-temple",
       "slug": "jingan-temple",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "静安寺",
       "nameEn": "Jing'an Temple",
       "lon": 121.4406555,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-310106-wheelock-square",
       "slug": "wheelock-square",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "会德丰国际广场",
       "nameEn": "Wheelock Square",
       "lon": 121.4402308,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-310106-paramount-ballroom",
       "slug": "paramount-ballroom",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "百乐门",
       "nameEn": "The Paramount Ballroom",
       "lon": 121.4394407,

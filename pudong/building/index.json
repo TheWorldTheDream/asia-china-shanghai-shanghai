@@ -4,16 +4,25 @@
   "adcode": "310115",
   "name": "上海市浦东新区（陆家嘴 · 黄浦江岸）",
   "nameEn": "Pudong Lujiazui, Shanghai (Huangpu Riverfront)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 290
   },
   "landmarks": [
     {
       "buildingId": "cn-310115-shanghai-tower",
       "slug": "shanghai-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "上海中心大厦",
       "nameEn": "Shanghai Tower",
       "lon": 121.5012706,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-310115-shanghai-world-financial-center",
       "slug": "shanghai-world-financial-center",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "上海环球金融中心",
       "nameEn": "Shanghai World Financial Center",
       "lon": 121.5030405,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-310115-jin-mao-tower",
       "slug": "jin-mao-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "金茂大厦",
       "nameEn": "Jin Mao Tower",
       "lon": 121.5013954,

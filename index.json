@@ -4,7 +4,7 @@
   "name": "上海市",
   "nameEn": "Shanghai, China",
   "adcode": "310100",
-  "updatedAt": "2026-12-31T14:35:05.317Z",
+  "updatedAt": "2027-01-01T02:09:25.749Z",
   "districts": [
     {
       "id": "asia/china/shanghai/shanghai/changning",
@@ -77,7 +77,11 @@
           "roads": 788,
           "buildingsLow": 4776,
           "buildingsMid": 16107
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -159,7 +163,11 @@
           "roads": 1560,
           "buildingsLow": 4666,
           "buildingsMid": 16404
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -240,7 +248,11 @@
           "roads": 946,
           "buildingsLow": 3414,
           "buildingsMid": 12243
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -319,7 +331,11 @@
           "roads": 1028,
           "buildingsLow": 3222,
           "buildingsMid": 10679
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -401,7 +417,11 @@
           "roads": 4916,
           "buildingsLow": 6711,
           "buildingsMid": 24995
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -482,7 +502,11 @@
           "roads": 1660,
           "buildingsLow": 5485,
           "buildingsMid": 19456
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -564,7 +588,11 @@
           "roads": 1918,
           "buildingsLow": 6341,
           "buildingsMid": 20843
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -647,7 +675,11 @@
           "roads": 1494,
           "buildingsLow": 3557,
           "buildingsMid": 14272
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
